@@ -9,7 +9,8 @@ export const INITIAL_STORE: SiteStore = {
     whatsappNumber: "+44-7411496767",
     email: "contact@punjabbhangracrew.com",
     corporateEmail: "contact@punjabbhangracrew.com",
-    officeAddress: "28 Chelleston Road, DE24 9AE, Derby, Derbyshire",
+    officeAddress:
+      "28 Chelleston Road, DE24 9AE, Derby, Derbyshire, England, United Kingdom",
     companyRegistrationNote:
       "Punjab Bhangra Crew — Official UK website: punjabbhangracrew.com. Business registration details configurable in Admin.",
     insuranceNote:
