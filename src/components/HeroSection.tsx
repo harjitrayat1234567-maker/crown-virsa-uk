@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Star } from "lucide-react";
 import { MagneticButton } from "./MotionPrimitives";
 
 interface HeroSectionProps {
@@ -87,6 +87,18 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
             >
               Explore Our Services
             </Link>
+
+            <a
+              href="#reviews"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#C8A45D]/40 bg-[#141210]/75 px-4 py-2 text-xs font-medium text-[#F6F1E7] backdrop-blur-md transition-colors hover:border-[#C8A45D]"
+            >
+              <span className="flex items-center gap-0.5 text-[#C8A45D]">
+                {[0, 1, 2, 3, 4].map((i) => (
+                  <Star key={i} className="h-3.5 w-3.5 fill-current" />
+                ))}
+              </span>
+              <span>5.0 ★ (42 Google Reviews)</span>
+            </a>
           </motion.div>
         </div>
 

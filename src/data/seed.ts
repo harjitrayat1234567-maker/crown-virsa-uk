@@ -924,6 +924,150 @@ export const INITIAL_STORE: SiteStore = {
       seoDescription:
         "Book Punjab Bhangra Crew in Bristol for dhol players, Bhangra performances, and workshops.",
     },
+    {
+      slug: "sheffield",
+      city: "Sheffield",
+      region: "South Yorkshire",
+      active: true,
+      headline: "Punjab Bhangra Crew in Sheffield",
+      description:
+        "Bringing live Punjabi dhol players, Bhangra performers, and interactive workshops to weddings and corporate events in Sheffield.",
+      highlights: [
+        "Weddings, receptions, and university events in Sheffield",
+        "Corporate team-building Bhangra workshops",
+        "Direct South Yorkshire coverage from Derby",
+      ],
+      travelNote: "Direct East Midlands to South Yorkshire coverage.",
+      seoTitle: "Dhol Players & Bhangra Performances Sheffield | Punjab Bhangra Crew",
+      seoDescription:
+        "Hire Punjab Bhangra Crew in Sheffield for dhol players, Bhangra dancers, and corporate workshops.",
+    },
+    {
+      slug: "bradford",
+      city: "Bradford",
+      region: "West Yorkshire",
+      active: true,
+      headline: "Punjab Bhangra Crew in Bradford",
+      description:
+        "Authentic Punjabi wedding entertainment, Baraat Band Baja, and Bhangra showcases across Bradford and West Yorkshire.",
+      highlights: [
+        "Asian wedding Baraats and grand reception entrances",
+        "Synchronised Bhangra dance showcases",
+        "Live vocalists and dhol fusion",
+      ],
+      travelNote: "West Yorkshire coverage.",
+      seoTitle: "Asian Wedding Entertainment & Dhol Players Bradford | Punjab Bhangra Crew",
+      seoDescription:
+        "Book Punjab Bhangra Crew in Bradford for dhol players, Bhangra performances, and Band Baja.",
+    },
+    {
+      slug: "wembley",
+      city: "Wembley",
+      region: "North West London",
+      active: true,
+      headline: "Punjab Bhangra Crew in Wembley",
+      description:
+        "Delivering high-impact Bhangra performances, dhol percussion, and Band Baja processions for Wembley's premier wedding and event venues.",
+      highlights: [
+        "Banqueting suites & luxury reception entrances",
+        "Morning Baraat and Milni dhol ensembles",
+        "Live Punjabi vocalists & DJ fusion",
+      ],
+      travelNote: "London & Home Counties coverage.",
+      seoTitle: "Dhol Players & Bhangra Performances Wembley | Punjab Bhangra Crew",
+      seoDescription:
+        "Hire Punjab Bhangra Crew in Wembley for wedding dhol players, Bhangra dancers, and Band Baja.",
+    },
+    {
+      slug: "southall",
+      city: "Southall",
+      region: "West London",
+      active: true,
+      headline: "Punjab Bhangra Crew in Southall",
+      description:
+        "Celebrating Punjabi heritage in Southall with traditional dhol players, Band Baja processions, and energetic Bhangra showcases.",
+      highlights: [
+        "Gurdwara Baraat arrivals and Milni fanfare",
+        "Sangeet choreography and reception showcases",
+        "Authentic traditional wardis and folk rhythm",
+      ],
+      travelNote: "West London coverage.",
+      seoTitle: "Punjabi Dhol Players & Bhangra Southall | Punjab Bhangra Crew",
+      seoDescription:
+        "Book Punjab Bhangra Crew in Southall for authentic dhol players, Bhangra performances, and Band Baja.",
+    },
+    {
+      slug: "slough",
+      city: "Slough",
+      region: "Berkshire",
+      active: true,
+      headline: "Punjab Bhangra Crew in Slough & Berkshire",
+      description:
+        "Serving Slough, Windsor, and Berkshire luxury hotel venues with coordinated dhol players, Bhangra dancers, and Band Baja.",
+      highlights: [
+        "Berkshire manor & hotel wedding entrances",
+        "Corporate cultural and Diwali events",
+        "Full evening dancefloor sets",
+      ],
+      travelNote: "Berkshire & Thames Valley coverage.",
+      seoTitle: "Dhol Players & Bhangra Entertainment Slough | Punjab Bhangra Crew",
+      seoDescription:
+        "Hire Punjab Bhangra Crew in Slough and Berkshire for weddings, dhol players, and Bhangra shows.",
+    },
+    {
+      slug: "milton-keynes",
+      city: "Milton Keynes",
+      region: "Buckinghamshire",
+      active: true,
+      headline: "Punjab Bhangra Crew in Milton Keynes",
+      description:
+        "Providing Bhangra performances, dhol players, and corporate workshops across Milton Keynes and Buckinghamshire.",
+      highlights: [
+        "Corporate away days and team-building workshops",
+        "Wedding Baraats and reception entrances",
+        "Live Punjabi singing and acoustic duos",
+      ],
+      travelNote: "Midlands to South East corridor coverage.",
+      seoTitle: "Bhangra & Dhol Players Milton Keynes | Punjab Bhangra Crew",
+      seoDescription:
+        "Book Punjab Bhangra Crew in Milton Keynes for weddings, corporate workshops, and dhol players.",
+    },
+    {
+      slug: "glasgow",
+      city: "Glasgow",
+      region: "Scotland",
+      active: true,
+      headline: "Punjab Bhangra Crew in Glasgow",
+      description:
+        "Bringing vibrant Punjabi Bhangra performances, dhol drummers, and cultural showcases to Glasgow weddings and festivals.",
+      highlights: [
+        "Scottish Asian wedding entrances & receptions",
+        "Corporate & university cultural programmes",
+        "Nationwide touring crew",
+      ],
+      travelNote: "Scheduled Scottish bookings.",
+      seoTitle: "Dhol Players & Bhangra Performances Glasgow | Punjab Bhangra Crew",
+      seoDescription:
+        "Hire Punjab Bhangra Crew in Glasgow, Scotland for Punjabi weddings, dhol players, and Bhangra shows.",
+    },
+    {
+      slug: "edinburgh",
+      city: "Edinburgh",
+      region: "Scotland",
+      active: true,
+      headline: "Punjab Bhangra Crew in Edinburgh",
+      description:
+        "Pairing Edinburgh's historic venues with authentic Punjabi dhol percussion, Bhangra choreography, and live music.",
+      highlights: [
+        "Hotel & historic hall wedding receptions",
+        "Corporate conference energisers & cultural nights",
+        "Nationwide touring ensemble",
+      ],
+      travelNote: "Scheduled Scottish bookings.",
+      seoTitle: "Punjabi Entertainment & Dhol Players Edinburgh | Punjab Bhangra Crew",
+      seoDescription:
+        "Book Punjab Bhangra Crew in Edinburgh for luxury weddings, dhol players, and Bhangra performances.",
+    },
   ],
   gallery: [
     {
@@ -1307,6 +1451,55 @@ export const INITIAL_STORE: SiteStore = {
       publishedAt: "2026-12-04",
       readTime: "4 min read",
       coverImage: "/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg",
+      published: true,
+    },
+    {
+      id: "art-6",
+      slug: "how-much-do-dhol-players-and-bhangra-dancers-cost-uk",
+      title: "How Much Do Dhol Players & Bhangra Dancers Cost in the UK?",
+      excerpt:
+        "A transparent GBP guide to budgeting for solo dhol players, synchronised duos, Bhangra ensembles, and Band Baja in the United Kingdom.",
+      content: [
+        "One of the most common questions couples and corporate organisers ask is how much it costs to hire dhol players or Bhangra dancers in the UK.",
+        "Guide pricing depends on cast size, travel distance, and event duration: solo dhol appearances typically start from £350, synchronised dhol duos from £650, corporate Bhangra workshops from £550, Bhangra performance quartets from £950, and ceremonial Band Baja ensembles from £1,350.",
+        "Final quotations are confirmed directly based on your date, venue location, and exact running order via our 5-step booking form or WhatsApp (+44-7411496767).",
+      ],
+      category: "UK Pricing Guide",
+      publishedAt: "2026-12-06",
+      readTime: "4 min read",
+      coverImage: "/images/authentic/c064c5e8-970a-46f3-ad0f-ea8c61e63725.jpg",
+      published: true,
+    },
+    {
+      id: "art-7",
+      slug: "asian-punjabi-wedding-entertainment-derby-nottingham-midlands",
+      title: "Asian & Punjabi Wedding Entertainment in Derby, Nottingham & the Midlands",
+      excerpt:
+        "How East Midlands couples combine Band Baja, dhol entrances, and Bhangra showcases across Derby, Nottingham, Burton upon Trent, and Leicester.",
+      content: [
+        "Operating directly from 28 Chelleston Road, Derby, Derbyshire, Punjab Bhangra Crew serves couples across Derby, Nottingham, Burton upon Trent, Mansfield, Stoke-on-Trent, and Leicester with minimal travel overhead.",
+        "Rated 5.0 stars across 42 verified Google Reviews, our team coordinates morning Baraat processions, Sangeet family dances, and high-energy reception entrances.",
+      ],
+      category: "East Midlands Weddings",
+      publishedAt: "2026-12-07",
+      readTime: "3 min read",
+      coverImage: "/images/authentic/a96c02ae-8081-45d9-8038-67eb6b7f2400.jpg",
+      published: true,
+    },
+    {
+      id: "art-8",
+      slug: "live-punjabi-and-sufi-singers-for-uk-wedding-receptions",
+      title: "Live Punjabi & Sufi Singers for UK Wedding Receptions & Sangeets",
+      excerpt:
+        "Choosing between acoustic Sufi duos, live Punjabi vocalists with dhol, and full live bands for your UK celebration.",
+      content: [
+        "Live vocal entertainment creates an emotional arc that recorded tracks cannot replicate — from soulful Sufi melodies during drinks receptions to celebratory Punjabi anthems that pack the dancefloor.",
+        "Consult with our musical team beforehand to align song choices, microphone/PA logistics, and DJ handover cues.",
+      ],
+      category: "Live Music UK",
+      publishedAt: "2026-12-08",
+      readTime: "3 min read",
+      coverImage: "/images/authentic/45bd24dc-d495-4eb3-ad46-1268090484a8.jpg",
       published: true,
     },
   ],

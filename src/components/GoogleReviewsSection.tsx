@@ -33,7 +33,7 @@ export function GoogleReviewsSection({
   }, []);
 
   return (
-    <div className="mt-14 border-t border-white/10 pt-12">
+    <div id="reviews" className="mt-14 scroll-mt-24 border-t border-white/10 pt-12">
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-[#C8A45D]/40 bg-[#171513] px-3.5 py-1.5 text-xs font-semibold text-[#C8A45D]">

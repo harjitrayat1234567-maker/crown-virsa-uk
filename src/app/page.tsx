@@ -15,9 +15,10 @@ export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const store = await readStore();
-  const { settings, services, gallery, locations, testimonials, faqs } = store;
+  const { settings, services, gallery, locations, testimonials, faqs, articles } = store;
   const activeLocations = locations.filter((l) => l.active);
   const authenticGallery = gallery.filter((g) => g.isAuthentic).slice(0, 6);
+  const featuredArticles = articles.filter((a) => a.published).slice(0, 3);
   const telHref = `tel:${settings.phone.replace(/[^+\d]/g, "")}`;
 
   const faqSchema = {
@@ -333,7 +334,65 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 9. FAQs (#171513) */}
+      {/* 9. Latest UK Guides & Blog (#0E0D0C) */}
+      <section className="border-t border-white/10 bg-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <p className="eyebrow text-[#C8A45D]">UK Event &amp; Culture Blog</p>
+              <h2 className="display-section mt-2 text-[#F6F1E7]">
+                Latest Guides &amp; Planning Notes
+              </h2>
+            </div>
+            <Link
+              href="/journal"
+              className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D] hover:underline"
+            >
+              Read All Articles
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <div className="mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3 no-scrollbar lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible lg:pb-0">
+            {featuredArticles.map((art) => (
+              <Link
+                key={art.id}
+                href={`/journal/${art.slug}`}
+                className="group flex w-[82vw] max-w-[340px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#171513] transition-colors hover:border-[#C8A45D]/50 lg:w-full lg:max-w-none"
+              >
+                <div className="relative aspect-[3/2] overflow-hidden">
+                  <Image
+                    src={art.coverImage}
+                    alt={art.title}
+                    fill
+                    sizes="(max-width: 768px) 82vw, 33vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col justify-between p-6">
+                  <div>
+                    <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#C8A45D]">
+                      {art.category} &bull; {art.readTime}
+                    </p>
+                    <h3 className="mt-2 font-editorial text-2xl leading-snug text-[#F6F1E7] group-hover:text-[#C8A45D]">
+                      {art.title}
+                    </h3>
+                    <p className="mt-2.5 line-clamp-3 text-xs leading-relaxed text-[#F6F1E7]/70 sm:text-sm">
+                      {art.excerpt}
+                    </p>
+                  </div>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-[#C8A45D]">
+                    Read Guide
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 10. FAQs (#171513) */}
       <section className="border-t border-white/10 bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-10">
           <p className="eyebrow text-[#C8A45D]">Before You Book</p>

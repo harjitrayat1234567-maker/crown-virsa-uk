@@ -46,7 +46,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
     { label: "Corporate", href: "/corporate-events" },
     { label: "Weddings", href: "/weddings" },
     { label: "Gallery", href: "/gallery" },
-    { label: "About", href: "/about" },
+    { label: "Blog", href: "/journal" },
     { label: "Contact", href: "/contact" },
   ];
 
