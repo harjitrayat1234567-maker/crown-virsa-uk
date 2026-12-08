@@ -1,7 +1,16 @@
 export function isValidUkPhone(phone: string): boolean {
   const cleaned = phone.replace(/[\s()-]/g, "");
-  // UK numbers: +44 followed by 9-10 digits, or 0 followed by 9-10 digits
-  return /^(\+44\d{9,10}|0\d{9,10})$/.test(cleaned);
+  if (/^(\+44\d{9,10}|0\d{9,10})$/.test(cleaned)) {
+    // Reject obvious repeating dummy numbers like 0000000000
+    const digits = cleaned.replace(/^\+44|^0/, "");
+    return !/^(\d)\1+$/.test(digits);
+  }
+  // Support international format +<countryCode><8-12 digits>
+  if (/^\+[1-9]\d{8,14}$/.test(cleaned)) {
+    const digits = cleaned.slice(3);
+    return !/^(\d)\1+$/.test(digits);
+  }
+  return false;
 }
 
 export function isValidUkPostcode(postcode: string): boolean {

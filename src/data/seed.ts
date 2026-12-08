@@ -9,7 +9,7 @@ export const INITIAL_STORE: SiteStore = {
     whatsappNumber: "+44-7411496767",
     email: "contact@punjabbhangracrew.com",
     corporateEmail: "contact@punjabbhangracrew.com",
-    officeAddress: "United Kingdom (Nationwide Event Coverage)",
+    officeAddress: "28 Chelleston Road, DE24 9AE, Derby, Derbyshire",
     companyRegistrationNote:
       "Punjab Bhangra Crew — Official UK website: punjabbhangracrew.com. Business registration details configurable in Admin.",
     insuranceNote:
@@ -687,6 +687,60 @@ export const INITIAL_STORE: SiteStore = {
     },
   ],
   locations: [
+    {
+      slug: "stoke-on-trent",
+      city: "Stoke-on-Trent",
+      region: "Staffordshire",
+      active: true,
+      headline: "Punjab Bhangra Crew in Stoke-on-Trent",
+      description:
+        "Delivering vibrant Bhangra performances, dhol players, live singing, and wedding entertainment across Stoke-on-Trent and Staffordshire.",
+      highlights: [
+        "Weddings, Baraats, and evening reception showcases",
+        "Corporate team-building and cultural workshops",
+        "Quick travel from our Derby base",
+      ],
+      travelNote: "Direct Midlands & Staffordshire coverage from Derby.",
+      seoTitle: "Bhangra & Dhol Players Stoke-on-Trent | Punjab Bhangra Crew",
+      seoDescription:
+        "Book Punjab Bhangra Crew in Stoke-on-Trent for dhol players, Bhangra performances, weddings, and corporate events.",
+    },
+    {
+      slug: "burton-upon-trent",
+      city: "Burton upon Trent",
+      region: "Staffordshire",
+      active: true,
+      headline: "Punjab Bhangra Crew in Burton upon Trent",
+      description:
+        "Serving Burton upon Trent and East Staffordshire with authentic Punjabi dhol players, Bhangra performances, and Band Baja processions.",
+      highlights: [
+        "Local wedding Baraats and Milni welcomes",
+        "Reception dancefloor showcases and Sangeet nights",
+        "Community and private celebrations",
+      ],
+      travelNote: "Minutes from our Derby base.",
+      seoTitle: "Dhol Players & Bhangra Burton upon Trent | Punjab Bhangra Crew",
+      seoDescription:
+        "Hire Punjab Bhangra Crew in Burton upon Trent for authentic dhol players, Bhangra dances, and wedding entertainment.",
+    },
+    {
+      slug: "mansfield",
+      city: "Mansfield",
+      region: "Nottinghamshire",
+      active: true,
+      headline: "Punjab Bhangra Crew in Mansfield",
+      description:
+        "Bringing authentic Punjabi rhythm, dhol percussion, and Bhangra showcases to weddings, corporate events, and celebrations in Mansfield.",
+      highlights: [
+        "Weddings, receptions, and family celebrations",
+        "Interactive Bhangra workshops for groups and schools",
+        "Direct coverage across Nottinghamshire",
+      ],
+      travelNote: "Direct East Midlands coverage from Derby.",
+      seoTitle: "Bhangra & Dhol Players Mansfield | Punjab Bhangra Crew",
+      seoDescription:
+        "Book Punjab Bhangra Crew in Mansfield for dhol players, Bhangra performances, and cultural workshops.",
+    },
     {
       slug: "london",
       city: "London",

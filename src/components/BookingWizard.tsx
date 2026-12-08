@@ -36,6 +36,14 @@ const EVENT_TYPES = [
   "Private Celebration",
 ];
 
+const COUNTRY_CODES = [
+  { code: "+44", label: "UK (+44)" },
+  { code: "+91", label: "India (+91)" },
+  { code: "+1", label: "US / Canada (+1)" },
+  { code: "+61", label: "Australia (+61)" },
+  { code: "+971", label: "UAE (+971)" },
+];
+
 const TIME_SLOTS = [
   { label: "08:00 – 09:00", tag: "Morning Arrival" },
   { label: "08:00 – 12:00", tag: "Morning Baraat" },
@@ -44,15 +52,6 @@ const TIME_SLOTS = [
   { label: "18:00 – 23:00", tag: "Evening Reception" },
   { label: "20:00 – 00:00", tag: "Night Showcase" },
   { label: "Full Day Programme (08:00 – 23:00)", tag: "All-Day Coverage" },
-];
-
-const BUDGET_OPTIONS = [
-  "£500 – £1,000",
-  "£1,000 – £2,000",
-  "£2,000 – £4,000",
-  "£4,000 – £7,500",
-  "£7,500+",
-  "Request Bespoke Quotation",
 ];
 
 const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
@@ -106,7 +105,8 @@ export function BookingWizard({
       : ""
   );
   const [contactName, setContactName] = useState("");
-  const [phone, setPhone] = useState("");
+  const [countryCode, setCountryCode] = useState("+44");
+  const [localPhone, setLocalPhone] = useState("");
   const [email, setEmail] = useState("");
   const [companyName, setCompanyName] = useState("");
   const [requirements, setRequirements] = useState("");
@@ -116,10 +116,7 @@ export function BookingWizard({
   const [customTime, setCustomTime] = useState("");
   const [useCustomTime, setUseCustomTime] = useState(false);
 
-  const [guestCount, setGuestCount] = useState("");
-  const [budgetGbp, setBudgetGbp] = useState("Request Bespoke Quotation");
   const [website, setWebsite] = useState("");
-
   const [error, setError] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [confirmation, setConfirmation] = useState<{
@@ -127,6 +124,14 @@ export function BookingWizard({
     acknowledgementNote: string;
     waUrl: string;
   } | null>(null);
+
+  const fullPhone = useMemo(() => {
+    const cleanCode = countryCode.trim().startsWith("+")
+      ? countryCode.trim()
+      : `+${countryCode.trim()}`;
+    const digitsOnly = localPhone.replace(/[^\d]/g, "").replace(/^0+/, "");
+    return `${cleanCode}${digitsOnly}`;
+  }, [countryCode, localPhone]);
 
   const activeTimeSlot = useCustomTime
     ? customTime.trim() || "Custom Time (To be confirmed)"
@@ -176,15 +181,13 @@ export function BookingWizard({
       ``,
       `Reference: ${refCode}`,
       `Name: ${contactName}`,
-      `Phone: ${phone}`,
+      `Phone: ${fullPhone}`,
       email ? `Email: ${email}` : null,
       companyName ? `Company / Family: ${companyName}` : null,
       `Services: ${selectedServices.join(", ")}`,
       `Event Type: ${eventType}`,
       `Event Date: ${formatUkDate(eventDate)}`,
       `Time Slot: ${activeTimeSlot}`,
-      `Guests: ${guestCount || "To be confirmed"}`,
-      `Budget: ${budgetGbp}`,
       requirements ? `Notes: ${requirements}` : null,
     ]
       .filter(Boolean)
@@ -208,9 +211,13 @@ export function BookingWizard({
         setError("Please enter your full name.");
         return false;
       }
-      if (!isValidUkPhone(phone)) {
+      if (!/^\+[1-9]\d{0,3}$/.test(countryCode.trim())) {
+        setError("Please enter a valid country code starting with + (e.g. +44 or +91).");
+        return false;
+      }
+      if (!isValidUkPhone(fullPhone)) {
         setError(
-          "Please enter a valid UK phone number (starting with 0 or +44)."
+          `Please enter a valid phone number after ${countryCode} (for UK +44 enter 9–10 digits without leading 0, e.g. 7411496767).`
         );
         return false;
       }
@@ -229,16 +236,12 @@ export function BookingWizard({
         return false;
       }
     }
-    if (currentStep === 5 && !guestCount.trim()) {
-      setError("Please enter your approximate guest count.");
-      return false;
-    }
     return true;
   };
 
   const nextStep = () => {
     if (validateStep(step)) {
-      setStep((s) => Math.min(6, s + 1));
+      setStep((s) => Math.min(5, s + 1));
     }
   };
 
@@ -272,11 +275,11 @@ export function BookingWizard({
           preferredTime: activeTimeSlot,
           location: "UK Event",
           postcode: "",
-          guestCount,
-          budgetGbp,
+          guestCount: "To be discussed",
+          budgetGbp: "Direct Quote",
           contactName,
           email: email.trim(),
-          phone,
+          phone: fullPhone,
           companyName: companyName || undefined,
           requirements,
           website,
@@ -332,7 +335,7 @@ export function BookingWizard({
             <strong className="text-[#F6F1E7]">Customer:</strong> {contactName}
           </p>
           <p>
-            <strong className="text-[#F6F1E7]">Phone:</strong> {phone}
+            <strong className="text-[#F6F1E7]">Phone:</strong> {fullPhone}
           </p>
         </div>
 
@@ -379,13 +382,13 @@ export function BookingWizard({
       {/* Progress Bar */}
       <div className="mb-8">
         <div className="flex items-center justify-between text-xs font-semibold text-[#C8A45D]">
-          <span>Step {step} of 6</span>
+          <span>Step {step} of 5</span>
           <span>UK Booking Enquiry</span>
         </div>
         <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
           <div
             className="h-full bg-[#C8A45D] transition-all duration-300"
-            style={{ width: `${(step / 6) * 100}%` }}
+            style={{ width: `${(step / 5) * 100}%` }}
           />
         </div>
       </div>
@@ -461,39 +464,60 @@ export function BookingWizard({
         </div>
       )}
 
-      {/* Step 3: Name & Phone Number FIRST */}
+      {/* Step 3: Name & Phone with Country Code */}
       {step === 3 && (
         <div className="space-y-4">
           <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Your Name &amp; Contact Number
           </h2>
           <p className="text-xs text-[#F6F1E7]/65">
-            Enter your name and UK phone number so we can confirm availability
-            and send your booking directly on WhatsApp.
+            Select your country code (e.g. +44 for UK, +91 for India) and enter
+            your valid phone number.
           </p>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                Full Name *
-              </label>
+
+          <div>
+            <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
+              Full Name *
+            </label>
+            <input
+              required
+              value={contactName}
+              onChange={(e) => setContactName(e.target.value)}
+              placeholder="Your full name"
+              className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
+              Phone / WhatsApp Number (Country Code Required) *
+            </label>
+            <div className="flex flex-col gap-2.5 sm:flex-row">
+              <select
+                aria-label="Country code"
+                value={countryCode}
+                onChange={(e) => setCountryCode(e.target.value)}
+                className="min-h-[48px] rounded-lg border border-white/15 bg-[#0E0D0C] px-3 text-sm text-[#C8A45D] focus:border-[#C8A45D] focus:outline-none sm:w-44"
+              >
+                {COUNTRY_CODES.map((c) => (
+                  <option key={c.code} value={c.code}>
+                    {c.label}
+                  </option>
+                ))}
+              </select>
               <input
+                type="tel"
                 required
-                value={contactName}
-                onChange={(e) => setContactName(e.target.value)}
-                placeholder="Your full name"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                UK Phone / WhatsApp Number *
-              </label>
-              <input
-                required
-                value={phone}
-                onChange={(e) => setPhone(e.target.value)}
-                placeholder="e.g. 07411 496767 or +44 7411 496767"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
+                value={localPhone}
+                onChange={(e) => setLocalPhone(e.target.value)}
+                placeholder={
+                  countryCode === "+44"
+                    ? "7411 496767"
+                    : countryCode === "+91"
+                    ? "98765 43210"
+                    : "Phone number"
+                }
+                className="min-h-[48px] flex-1 rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
               />
             </div>
           </div>
@@ -682,57 +706,8 @@ export function BookingWizard({
         </div>
       )}
 
-      {/* Step 5: Guest Count, Budget & Notes */}
+      {/* Step 5: Review & Submit to WhatsApp */}
       {step === 5 && (
-        <div className="space-y-5">
-          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
-            Expected Attendance &amp; Estimated Budget (GBP)
-          </h2>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                Expected Guest Count *
-              </label>
-              <input
-                value={guestCount}
-                onChange={(e) => setGuestCount(e.target.value)}
-                placeholder="e.g. 200 guests"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                Estimated Budget (GBP)
-              </label>
-              <select
-                value={budgetGbp}
-                onChange={(e) => setBudgetGbp(e.target.value)}
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              >
-                {BUDGET_OPTIONS.map((opt) => (
-                  <option key={opt}>{opt}</option>
-                ))}
-              </select>
-            </div>
-          </div>
-
-          <div>
-            <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-              Additional Requirements (Optional)
-            </label>
-            <textarea
-              rows={3}
-              value={requirements}
-              onChange={(e) => setRequirements(e.target.value)}
-              placeholder="Performance timings, music notes, or special requests..."
-              className="w-full rounded-lg border border-white/15 bg-[#0E0D0C] p-3.5 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-            />
-          </div>
-        </div>
-      )}
-
-      {/* Step 6: Review & Submit to WhatsApp */}
-      {step === 6 && (
         <div className="space-y-5">
           <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Review &amp; Send to WhatsApp
@@ -740,7 +715,7 @@ export function BookingWizard({
           <div className="space-y-2.5 rounded-xl border border-white/10 bg-[#0E0D0C] p-5 text-sm text-[#F6F1E7]">
             <p>
               <strong className="text-[#C8A45D]">Customer:</strong> {contactName}{" "}
-              &bull; {phone}
+              &bull; {fullPhone}
               {email ? ` • ${email}` : ""}
             </p>
             <p>
@@ -754,16 +729,21 @@ export function BookingWizard({
               <strong className="text-[#C8A45D]">Date &amp; Time Slot:</strong>{" "}
               {formatUkDate(eventDate)} &bull; {activeTimeSlot}
             </p>
-            <p>
-              <strong className="text-[#C8A45D]">Guests &amp; Budget:</strong>{" "}
-              {guestCount} &bull; {budgetGbp}
-            </p>
-            {requirements && (
-              <p>
-                <strong className="text-[#C8A45D]">Notes:</strong> {requirements}
-              </p>
-            )}
           </div>
+
+          <div>
+            <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
+              Additional Notes (Optional)
+            </label>
+            <textarea
+              rows={2}
+              value={requirements}
+              onChange={(e) => setRequirements(e.target.value)}
+              placeholder="Any special requests or song preferences..."
+              className="w-full rounded-lg border border-white/15 bg-[#0E0D0C] p-3.5 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
+            />
+          </div>
+
           <p className="flex items-start gap-2 text-xs text-[#F6F1E7]/65">
             <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A45D]" />
             Clicking below logs your reference number and opens WhatsApp with
@@ -794,7 +774,7 @@ export function BookingWizard({
           <div />
         )}
 
-        {step < 6 ? (
+        {step < 5 ? (
           <button
             type="button"
             onClick={nextStep}

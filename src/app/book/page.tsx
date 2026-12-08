@@ -28,9 +28,9 @@ export default async function BookPage({
           Enquire About Your Event
         </h1>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#F6F1E7]/75 sm:text-base">
-          Complete the seven-step brief below. You will receive a unique
-          reference number immediately, and final availability and timings will
-          be confirmed directly with you.
+          Complete the five-step brief below. You will receive a unique
+          reference number immediately, and your booking details will open
+          directly in WhatsApp.
         </p>
 
         <div className="mt-10">

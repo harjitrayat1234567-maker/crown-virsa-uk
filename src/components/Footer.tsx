@@ -74,16 +74,15 @@ export function Footer({ settings, services, locations }: FooterProps) {
                   {settings.email}
                 </a>
               </p>
-              <p className="flex items-center gap-2.5">
-                <MapPin className="h-4 w-4 shrink-0 text-[#C8A45D]" />
+              <p className="flex items-start gap-2.5">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A45D]" />
                 <span>{settings.officeAddress}</span>
               </p>
             </div>
           </div>
 
-          {/* Collapsible Dropdowns: Entertainment Services, Explore, Verified UK Cities */}
-          <div className="space-y-4 lg:col-span-5">
-            {/* Dropdown 1: Entertainment Services */}
+          {/* MOBILE-ONLY Collapsible Dropdowns (< lg) */}
+          <div className="space-y-3 lg:hidden">
             <div className="rounded-2xl border border-white/10 bg-white/[0.02]">
               <button
                 type="button"
@@ -116,7 +115,6 @@ export function Footer({ settings, services, locations }: FooterProps) {
               )}
             </div>
 
-            {/* Dropdown 2: Explore */}
             <div className="rounded-2xl border border-white/10 bg-white/[0.02]">
               <button
                 type="button"
@@ -172,7 +170,6 @@ export function Footer({ settings, services, locations }: FooterProps) {
               )}
             </div>
 
-            {/* Dropdown 3: Verified UK Cities */}
             <div className="rounded-2xl border border-white/10 bg-white/[0.02]">
               <button
                 type="button"
@@ -205,9 +202,82 @@ export function Footer({ settings, services, locations }: FooterProps) {
             </div>
           </div>
 
-          {/* Booking Card */}
+          {/* DESKTOP Always-Open Columns (lg+) */}
+          <div className="hidden lg:col-span-3 lg:block">
+            <p className="eyebrow text-[#C8A45D]">Entertainment Services</p>
+            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
+              {services.map((srv) => (
+                <li key={srv.slug}>
+                  <Link
+                    href={`/services/${srv.slug}`}
+                    className="inline-flex items-center gap-1 transition-colors hover:text-[#C8A45D]"
+                  >
+                    {srv.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="hidden lg:col-span-2 lg:block">
+            <p className="eyebrow text-[#C8A45D]">Explore</p>
+            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
+              <li>
+                <Link href="/corporate-events" className="hover:text-[#C8A45D]">
+                  Corporate Events
+                </Link>
+              </li>
+              <li>
+                <Link href="/weddings" className="hover:text-[#C8A45D]">
+                  Weddings
+                </Link>
+              </li>
+              <li>
+                <Link href="/gallery" className="hover:text-[#C8A45D]">
+                  Image Gallery
+                </Link>
+              </li>
+              <li>
+                <Link href="/gallery#videos" className="hover:text-[#C8A45D]">
+                  Video Gallery
+                </Link>
+              </li>
+              <li>
+                <Link href="/locations" className="hover:text-[#C8A45D]">
+                  UK Locations
+                </Link>
+              </li>
+              <li>
+                <Link href="/about" className="hover:text-[#C8A45D]">
+                  About Us
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="hover:text-[#C8A45D]">
+                  Contact
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Verified UK Cities (Desktop) + Booking Card */}
           <div className="lg:col-span-3">
-            <div className="rounded-2xl border border-[#C8A45D]/25 bg-white/[0.04] p-5 backdrop-blur-md">
+            <div className="hidden lg:block">
+              <p className="eyebrow text-[#C8A45D]">Verified UK Cities</p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {locations.slice(0, 10).map((loc) => (
+                  <Link
+                    key={loc.slug}
+                    href={`/locations/${loc.slug}`}
+                    className="rounded-full border border-white/15 bg-white/[0.03] px-3 py-1 text-xs text-[#F6F1E7]/75 transition-colors hover:border-[#C8A45D] hover:text-[#C8A45D]"
+                  >
+                    {loc.city}
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-2xl border border-[#C8A45D]/25 bg-white/[0.04] p-5 backdrop-blur-md lg:mt-6">
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
                 <ShieldCheck className="h-4 w-4" />
                 UK Bookings

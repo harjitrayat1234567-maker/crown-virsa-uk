@@ -92,7 +92,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           error:
-            "Please enter a valid UK phone number (starting with 0 or +44).",
+            "Please enter a valid phone number with country code (e.g. +44 7411 496767).",
         },
         { status: 400 }
       );
