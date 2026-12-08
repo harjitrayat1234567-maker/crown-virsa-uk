@@ -14,7 +14,7 @@ export function CorporateEnquiryForm() {
   const [guestCount, setGuestCount] = useState("");
   const [requirements, setRequirements] = useState("");
   const [partnershipInterest, setPartnershipInterest] = useState(false);
-  const [website, setWebsite] = useState(""); // honeypot
+  const [website, setWebsite] = useState("");
 
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
@@ -64,19 +64,19 @@ export function CorporateEnquiryForm() {
 
   if (reference) {
     return (
-      <div className="rounded-2xl border border-[#D4AF37]/40 bg-[#141418] p-8 text-[#F8F5EE]">
-        <CheckCircle2 className="h-10 w-10 text-[#D4AF37]" />
-        <h3 className="mt-4 font-editorial text-3xl text-[#F8F5EE]">
+      <div className="rounded-2xl border border-[#B39765]/40 bg-[#FAF7F0] p-8 text-[#252525]">
+        <CheckCircle2 className="h-10 w-10 text-[#722F37]" />
+        <h3 className="mt-4 font-editorial text-3xl text-[#252525]">
           Corporate Enquiry Logged
         </h3>
-        <p className="mt-2 text-sm text-[#F8F5EE]/75">
+        <p className="mt-2 text-sm text-[#625D55]">
           Reference Number:{" "}
-          <span className="font-semibold text-[#D4AF37]">{reference}</span>
+          <span className="font-semibold text-[#722F37]">{reference}</span>
         </p>
-        <p className="mt-4 text-sm leading-relaxed text-[#F8F5EE]/75">
-          Thank you, {contactName}. Our B2B accounts desk has received your brief
-          for {companyName || "your organisation"} and will respond with a
-          tailored GBP proposal and compliance pack within one working day.
+        <p className="mt-4 text-sm leading-relaxed text-[#625D55]">
+          Thank you, {contactName}. We have received your corporate enquiry for{" "}
+          {companyName || "your organisation"} and will respond promptly with
+          availability and a tailored GBP quotation.
         </p>
       </div>
     );
@@ -85,7 +85,7 @@ export function CorporateEnquiryForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-5 rounded-2xl border border-[#D4AF37]/25 bg-[#141418] p-6 sm:p-8 text-[#F8F5EE]"
+      className="space-y-4 rounded-2xl border border-[#252525]/12 bg-[#FAF7F0] p-6 text-[#252525] sm:p-8 editorial-shadow"
     >
       <input
         type="text"
@@ -102,7 +102,7 @@ export function CorporateEnquiryForm() {
         <div>
           <label
             htmlFor="corp-company"
-            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+            className="mb-1.5 block text-xs font-medium text-[#625D55]"
           >
             Company / Organisation *
           </label>
@@ -112,14 +112,14 @@ export function CorporateEnquiryForm() {
             required
             value={companyName}
             onChange={(e) => setCompanyName(e.target.value)}
-            placeholder="e.g. Acme UK Holdings Ltd"
-            className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+            placeholder="e.g. Acme UK Ltd"
+            className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
           />
         </div>
         <div>
           <label
             htmlFor="corp-contact"
-            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+            className="mb-1.5 block text-xs font-medium text-[#625D55]"
           >
             Contact Person *
           </label>
@@ -130,7 +130,7 @@ export function CorporateEnquiryForm() {
             value={contactName}
             onChange={(e) => setContactName(e.target.value)}
             placeholder="Full name"
-            className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+            className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
           />
         </div>
       </div>
@@ -139,7 +139,7 @@ export function CorporateEnquiryForm() {
         <div>
           <label
             htmlFor="corp-email"
-            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+            className="mb-1.5 block text-xs font-medium text-[#625D55]"
           >
             Business Email *
           </label>
@@ -151,13 +151,13 @@ export function CorporateEnquiryForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="name@company.co.uk"
-            className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+            className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
           />
         </div>
         <div>
           <label
             htmlFor="corp-phone"
-            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+            className="mb-1.5 block text-xs font-medium text-[#625D55]"
           >
             UK Phone Number *
           </label>
@@ -167,94 +167,119 @@ export function CorporateEnquiryForm() {
             required
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder="+44 20 7946 0000"
-            className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+            placeholder="+44 7411 496767"
+            className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
           />
         </div>
       </div>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+          <label
+            htmlFor="corp-location"
+            className="mb-1.5 block text-xs font-medium text-[#625D55]"
+          >
             Event City / Venue *
           </label>
           <input
+            id="corp-location"
+            name="location"
             required
             value={location}
             onChange={(e) => setLocation(e.target.value)}
-            placeholder="e.g. Canary Wharf, London"
-            className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+            placeholder="e.g. London"
+            className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
           />
         </div>
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+          <label
+            htmlFor="corp-postcode"
+            className="mb-1.5 block text-xs font-medium text-[#625D55]"
+          >
             UK Postcode
           </label>
           <input
+            id="corp-postcode"
+            name="postcode"
             value={postcode}
             onChange={(e) => setPostcode(e.target.value)}
             placeholder="e.g. E14 5AB"
-            className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm uppercase text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+            className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm uppercase text-[#252525] focus:border-[#722F37] focus:outline-none"
           />
         </div>
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+          <label
+            htmlFor="corp-date"
+            className="mb-1.5 block text-xs font-medium text-[#625D55]"
+          >
             Event Date *
           </label>
           <input
+            id="corp-date"
+            name="eventDate"
             type="date"
             required
             value={eventDate}
             onChange={(e) => setEventDate(e.target.value)}
-            className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+            className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
           />
         </div>
       </div>
 
       <div>
-        <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+        <label
+          htmlFor="corp-guests"
+          className="mb-1.5 block text-xs font-medium text-[#625D55]"
+        >
           Expected Attendance
         </label>
         <input
+          id="corp-guests"
+          name="guestCount"
           value={guestCount}
           onChange={(e) => setGuestCount(e.target.value)}
-          placeholder="e.g. 150 delegates"
-          className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#0B0B0D] px-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+          placeholder="e.g. 120 delegates"
+          className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-white px-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
         />
       </div>
 
       <div>
-        <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+        <label
+          htmlFor="corp-req"
+          className="mb-1.5 block text-xs font-medium text-[#625D55]"
+        >
           Event Brief &amp; Requirements *
         </label>
         <textarea
+          id="corp-req"
+          name="requirements"
           required
           rows={4}
           value={requirements}
           onChange={(e) => setRequirements(e.target.value)}
-          placeholder="Tell us about your programme, workshop goals, AV setup, or preferred performance format..."
-          className="w-full rounded-lg border border-white/15 bg-[#0B0B0D] p-3.5 text-sm text-[#F8F5EE] focus:border-[#D4AF37] focus:outline-none"
+          placeholder="Share your workplace celebration, workshop objectives, or preferred performance format..."
+          className="w-full rounded-lg border border-[#252525]/20 bg-white p-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
         />
       </div>
 
-      <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-white/10 bg-[#0B0B0D]/60 p-3.5 text-sm text-[#F8F5EE]/80">
+      <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-[#252525]/10 bg-[#F5F0E7] p-3.5 text-sm text-[#252525]">
         <input
           type="checkbox"
           checked={partnershipInterest}
           onChange={(e) => setPartnershipInterest(e.target.checked)}
-          className="mt-1 h-4 w-4 accent-[#D4AF37]"
+          className="mt-1 h-4 w-4 accent-[#722F37]"
         />
         <span>
-          We are interested in an ongoing{" "}
-          <strong className="text-[#D4AF37]">
+          Interested in an ongoing{" "}
+          <strong className="text-[#722F37]">
             Corporate or Agency Partnership
           </strong>{" "}
-          for recurring events, DEI programmes, or preferred supplier status.
+          for recurring workplace celebrations or workshops.
         </span>
       </label>
 
       {error && (
-        <p className="rounded-lg border border-red-400/30 bg-red-950/40 px-4 py-2.5 text-xs text-red-200">
+        <p className="rounded-lg border border-red-300 bg-red-50 px-4 py-2.5 text-xs text-red-800">
           {error}
         </p>
       )}
@@ -262,16 +287,16 @@ export function CorporateEnquiryForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-[#D4AF37] px-7 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0B0B0D] transition-colors hover:bg-[#e5c458] disabled:opacity-60"
+        className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-[#252525] px-7 py-3 text-xs font-semibold text-[#FAF7F0] transition-colors hover:bg-[#722F37] disabled:opacity-60"
       >
         {submitting ? (
           <>
             <Loader2 className="h-4 w-4 animate-spin" />
-            Submitting Enquiry...
+            Submitting...
           </>
         ) : (
           <>
-            Submit Corporate Enquiry
+            Request a Corporate Quote
             <ArrowUpRight className="h-4 w-4" />
           </>
         )}

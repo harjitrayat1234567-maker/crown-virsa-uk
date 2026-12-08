@@ -1,13 +1,13 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { readStore } from "@/lib/store";
 
 export const metadata: Metadata = {
-  title: "Contact Us | UK Bookings & Corporate Desk",
+  title: "Contact & Booking | Punjab Bhangra Crew",
   description:
-    "Contact Crown & Virsa for luxury Punjabi entertainment bookings, wedding enquiries, and corporate partnerships across the United Kingdom.",
+    "Contact Punjab Bhangra Crew on +44-7411496767 or contact@punjabbhangracrew.com for UK weddings, corporate events, and cultural celebrations.",
   alternates: { canonical: "/contact" },
 };
 
@@ -17,54 +17,108 @@ export default async function ContactPage() {
   const store = await readStore();
   const { settings } = store;
 
+  const telHref = `tel:${settings.phone.replace(/[^+\d]/g, "")}`;
+  const mailHref = `mailto:${settings.email}`;
+  const cleanWa = settings.whatsappNumber
+    ? settings.whatsappNumber.replace(/[^\d]/g, "")
+    : "";
+  const waHref = cleanWa
+    ? `https://wa.me/${cleanWa}?text=${encodeURIComponent(
+        "Hello Punjab Bhangra Crew, I would like to enquire about entertainment services for my upcoming event. Please share further information."
+      )}`
+    : "";
+
   return (
-    <section className="bg-[#0B0B0D] pt-32 pb-24 text-[#F8F5EE]">
+    <section className="bg-[#FAF7F0] pt-28 pb-24 text-[#252525] sm:pt-32">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-10">
-        <p className="eyebrow text-[#D4AF37]">Get In Touch</p>
-        <h1 className="display-hero mt-3 text-[#F8F5EE]">
-          Direct Bookings &amp; Partnerships
+        <p className="eyebrow">Contact &amp; Booking</p>
+        <h1 className="display-hero mt-3 text-[#252525]">
+          Bring Punjab Bhangra Crew to Your Event
         </h1>
-        <p className="mt-4 max-w-2xl text-base text-[#F8F5EE]/75">
-          All contact details below are editable in the Admin Dashboard. For the
-          fastest quote, use our 7-step booking form.
+        <p className="mt-4 max-w-2xl text-base text-[#625D55]">
+          For availability, cast size, and performance enquiries across the
+          United Kingdom, reach us directly below or complete our 7-step booking
+          enquiry form.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
-          <div className="rounded-2xl border border-white/10 bg-[#141418] p-7">
-            <Phone className="h-5 w-5 text-[#D4AF37]" />
-            <p className="mt-4 font-editorial text-2xl">Telephone</p>
-            <p className="mt-2 text-sm text-[#F8F5EE]/75">{settings.phone}</p>
-          </div>
-          <div className="rounded-2xl border border-white/10 bg-[#141418] p-7">
-            <Mail className="h-5 w-5 text-[#D4AF37]" />
-            <p className="mt-4 font-editorial text-2xl">Email Desks</p>
-            <p className="mt-2 text-sm text-[#F8F5EE]/75">
-              General: {settings.email}
+          <a
+            href={telHref}
+            className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-7 transition-colors hover:border-[#722F37]"
+          >
+            <Phone className="h-5 w-5 text-[#722F37]" />
+            <p className="mt-4 font-editorial text-2xl text-[#252525]">
+              Click to Call
             </p>
-            <p className="mt-1 text-sm text-[#F8F5EE]/75">
-              Corporate: {settings.corporateEmail}
+            <p className="mt-2 text-sm font-medium text-[#722F37]">
+              {settings.phone}
             </p>
-          </div>
-          <div className="rounded-2xl border border-white/10 bg-[#141418] p-7">
-            <MapPin className="h-5 w-5 text-[#D4AF37]" />
-            <p className="mt-4 font-editorial text-2xl">Representation</p>
-            <p className="mt-2 text-sm text-[#F8F5EE]/75">
+            <p className="mt-1 text-xs text-[#625D55]">
+              Direct telephone enquiries
+            </p>
+          </a>
+
+          <a
+            href={mailHref}
+            className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-7 transition-colors hover:border-[#722F37]"
+          >
+            <Mail className="h-5 w-5 text-[#722F37]" />
+            <p className="mt-4 font-editorial text-2xl text-[#252525]">
+              Email Enquiry
+            </p>
+            <p className="mt-2 break-all text-sm font-medium text-[#722F37]">
+              {settings.email}
+            </p>
+            <p className="mt-1 text-xs text-[#625D55]">
+              Weddings, corporate &amp; general enquiries
+            </p>
+          </a>
+
+          <div className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-7">
+            <MapPin className="h-5 w-5 text-[#722F37]" />
+            <p className="mt-4 font-editorial text-2xl text-[#252525]">
+              Service Coverage
+            </p>
+            <p className="mt-2 text-sm text-[#625D55]">
               {settings.officeAddress}
             </p>
+            {waHref ? (
+              <a
+                href={waHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#722F37] hover:underline"
+              >
+                <MessageCircle className="h-3.5 w-3.5" />
+                WhatsApp Enquiry
+              </a>
+            ) : (
+              <p className="mt-2 text-xs text-[#625D55]">
+                Instagram:{" "}
+                <a
+                  href={settings.instagramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-[#722F37] hover:underline"
+                >
+                  @punjab_bhangra_crew
+                </a>
+              </p>
+            )}
           </div>
         </div>
 
         <div className="mt-12 flex flex-wrap gap-4">
           <Link
             href="/book"
-            className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#D4AF37] px-7 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0B0B0D]"
+            className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#252525] px-7 py-3 text-xs font-semibold text-[#FAF7F0] hover:bg-[#722F37]"
           >
             Open 7-Step Booking Form
             <ArrowUpRight className="h-4 w-4" />
           </Link>
           <Link
             href="/corporate-events#corporate-enquiry"
-            className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-white/25 px-7 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#F8F5EE]"
+            className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#B39765] bg-[#F5F0E7] px-7 py-3 text-xs font-semibold text-[#252525] hover:border-[#722F37]"
           >
             Corporate Enquiry Form
           </Link>

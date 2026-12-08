@@ -79,6 +79,7 @@ export interface GalleryItem {
   location: string;
   aspect: "tall" | "wide" | "square";
   featured?: boolean;
+  isAuthentic?: boolean;
 }
 
 export interface TestimonialItem {
@@ -141,7 +142,9 @@ export interface EnquiryRecord {
 export interface SiteSettings {
   brandName: string;
   tagline: string;
+  founderName: string;
   phone: string;
+  whatsappNumber: string;
   email: string;
   corporateEmail: string;
   officeAddress: string;
@@ -152,6 +155,7 @@ export interface SiteSettings {
   brandIntroTitle: string;
   brandIntroBody: string;
   instagramUrl: string;
+  facebookUrl: string;
   youtubeUrl: string;
   linkedinUrl: string;
 }

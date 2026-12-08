@@ -8,16 +8,16 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <section className="bg-[#0B0B0D] pt-32 pb-24 text-[#F8F5EE]">
+    <section className="bg-[#FAF7F0] pt-28 pb-24 text-[#252525] sm:pt-32">
       <div className="mx-auto max-w-4xl space-y-6 px-4 sm:px-6 lg:px-10">
-        <p className="eyebrow text-[#D4AF37]">Agency Terms</p>
-        <h1 className="display-hero text-[#F8F5EE]">Terms &amp; Conditions</h1>
-        <p className="text-sm leading-relaxed text-[#F8F5EE]/75">
-          All enquiries submitted through this website are requests for
-          availability and quotation. No booking is confirmed until a written
-          service agreement is executed and the agreed deposit is received.
+        <p className="eyebrow">Agency Terms</p>
+        <h1 className="display-hero text-[#252525]">Terms &amp; Conditions</h1>
+        <p className="text-sm leading-relaxed text-[#625D55]">
+          All enquiries submitted through punjabbhangracrew.com are requests for
+          availability and quotation. No booking is confirmed until agreed
+          directly in writing with Punjab Bhangra Crew.
         </p>
-        <p className="text-sm leading-relaxed text-[#F8F5EE]/75">
+        <p className="text-sm leading-relaxed text-[#625D55]">
           These terms are governed by the laws of England and Wales.
         </p>
       </div>

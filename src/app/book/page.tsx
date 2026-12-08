@@ -4,9 +4,9 @@ import { readStore } from "@/lib/store";
 import { BookingWizard } from "@/components/BookingWizard";
 
 export const metadata: Metadata = {
-  title: "Book Your Event | Multi-Step UK Enquiry",
+  title: "Enquire Now | Multi-Step UK Booking",
   description:
-    "Request a bespoke GBP quotation for dhol players, Bhangra dancers, live Punjabi singers, Band Baja, or corporate workshops across the United Kingdom.",
+    "Submit your event enquiry to Punjab Bhangra Crew for weddings, dhol players, Bhangra performances, live singers, Band Baja, or corporate workshops.",
   alternates: { canonical: "/book" },
 };
 
@@ -21,14 +21,16 @@ export default async function BookPage({
   const store = await readStore();
 
   return (
-    <section className="bg-[#0B0B0D] pt-32 pb-24 text-[#F8F5EE]">
+    <section className="bg-[#FAF7F0] pt-28 pb-24 text-[#252525] sm:pt-32">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-10">
-        <p className="eyebrow text-[#D4AF37]">Bespoke UK Quotations</p>
-        <h1 className="display-hero mt-3 text-[#F8F5EE]">Book Your Event</h1>
-        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#F8F5EE]/75 sm:text-base">
+        <p className="eyebrow">Booking Enquiry</p>
+        <h1 className="display-hero mt-2 text-[#252525]">
+          Enquire About Your Event
+        </h1>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#625D55] sm:text-base">
           Complete the seven-step brief below. You will receive a unique
-          reference number immediately, followed by a tailored GBP proposal
-          within 24 hours.
+          reference number immediately, and final availability and timings will
+          be confirmed directly with you.
         </p>
 
         <div className="mt-10">

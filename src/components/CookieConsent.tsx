@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Shield } from "lucide-react";
 
-const CONSENT_KEY = "cv_uk_cookie_consent";
+const CONSENT_KEY = "pbc_uk_cookie_consent";
 
 export function CookieConsent() {
   const [visible, setVisible] = useState(false);
@@ -42,38 +42,38 @@ export function CookieConsent() {
     <div
       role="dialog"
       aria-label="Cookie Preferences"
-      className="fixed bottom-20 left-4 right-4 z-50 mx-auto max-w-xl rounded-2xl border border-[#D4AF37]/35 bg-[#141418]/95 p-5 text-[#F8F5EE] shadow-2xl backdrop-blur-xl lg:bottom-6 lg:left-auto lg:right-6"
+      className="fixed bottom-20 left-3 right-3 z-50 mx-auto max-w-lg rounded-2xl border border-[#B39765]/40 bg-[#FAF7F0] p-5 text-[#252525] shadow-xl lg:bottom-6 lg:left-auto lg:right-6"
     >
       <div className="flex items-start gap-3">
-        <Shield className="mt-0.5 h-5 w-5 shrink-0 text-[#D4AF37]" />
+        <Shield className="mt-0.5 h-5 w-5 shrink-0 text-[#722F37]" />
         <div className="space-y-2">
-          <p className="font-editorial text-lg text-[#F8F5EE]">
-            Your Privacy &amp; Cookie Preferences (UK GDPR / PECR)
+          <p className="font-editorial text-xl font-semibold text-[#252525]">
+            Privacy &amp; Cookie Preferences
           </p>
-          <p className="text-xs leading-relaxed text-[#F8F5EE]/75">
-            We use essential cookies for security and enquiry form protection.
-            Optional analytics cookies remain disabled unless you choose to
-            accept them. Read our{" "}
+          <p className="text-xs leading-relaxed text-[#625D55]">
+            We use strictly necessary cookies for security and enquiry form
+            protection. Non-essential analytics cookies remain disabled unless
+            you accept them. Read our{" "}
             <Link
               href="/cookie-policy"
-              className="text-[#D4AF37] underline underline-offset-2"
+              className="font-medium text-[#722F37] underline underline-offset-2"
             >
               Cookie Policy
             </Link>
             .
           </p>
-          <div className="flex flex-wrap gap-2.5 pt-2">
+          <div className="flex flex-wrap gap-2.5 pt-1.5">
             <button
               type="button"
               onClick={() => saveChoice(true)}
-              className="min-h-[40px] rounded-full bg-[#D4AF37] px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#0B0B0D] transition-colors hover:bg-[#e3c356]"
+              className="min-h-[40px] rounded-full bg-[#252525] px-4 py-2 text-xs font-semibold text-[#FAF7F0] transition-colors hover:bg-[#722F37]"
             >
               Accept All
             </button>
             <button
               type="button"
               onClick={() => saveChoice(false)}
-              className="min-h-[40px] rounded-full border border-white/25 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#F8F5EE] transition-colors hover:border-[#D4AF37]"
+              className="min-h-[40px] rounded-full border border-[#252525]/20 bg-[#F5F0E7] px-4 py-2 text-xs font-semibold text-[#252525] transition-colors hover:border-[#722F37]"
             >
               Essential Only
             </button>

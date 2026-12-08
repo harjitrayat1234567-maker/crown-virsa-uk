@@ -8,26 +8,25 @@ export const metadata: Metadata = {
 
 export default function BookingPolicyPage() {
   return (
-    <section className="bg-[#0B0B0D] pt-32 pb-24 text-[#F8F5EE]">
+    <section className="bg-[#FAF7F0] pt-28 pb-24 text-[#252525] sm:pt-32">
       <div className="mx-auto max-w-4xl space-y-6 px-4 sm:px-6 lg:px-10">
-        <p className="eyebrow text-[#D4AF37]">Clear Commitments</p>
-        <h1 className="display-hero text-[#F8F5EE]">
+        <p className="eyebrow">Clear Commitments</p>
+        <h1 className="display-hero text-[#252525]">
           Booking &amp; Cancellation Policy
         </h1>
-        <p className="text-sm leading-relaxed text-[#F8F5EE]/75">
+        <p className="text-sm leading-relaxed text-[#625D55]">
           1. Provisional Enquiries: Submitting an enquiry assigns a unique
           reference number and places no obligation on either party until a
-          formal GBP proposal is accepted.
+          formal quotation is accepted.
         </p>
-        <p className="text-sm leading-relaxed text-[#F8F5EE]/75">
-          2. Date Reservation: Dates are reserved exclusively upon receipt of a
-          signed booking schedule and booking deposit, with the remaining balance
-          payable prior to the event date as stated in your agreement.
+        <p className="text-sm leading-relaxed text-[#625D55]">
+          2. Date Reservation: Dates are reserved upon direct written
+          confirmation and deposit settlement as agreed with Punjab Bhangra
+          Crew.
         </p>
-        <p className="text-sm leading-relaxed text-[#F8F5EE]/75">
-          3. Rescheduling &amp; Cancellation: Notice periods, postponement terms,
-          and refund schedules are set out transparently in your individual
-          booking contract prior to payment.
+        <p className="text-sm leading-relaxed text-[#625D55]">
+          3. Rescheduling &amp; Cancellation: Notice periods and postponement
+          terms are set out transparently in your individual booking confirmation.
         </p>
       </div>
     </section>

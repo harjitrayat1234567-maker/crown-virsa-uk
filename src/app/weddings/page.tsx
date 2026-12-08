@@ -2,13 +2,12 @@ import React from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, CheckCircle2, Heart } from "lucide-react";
-import { Reveal } from "@/components/MotionPrimitives";
+import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Luxury Asian & Punjabi Wedding Entertainment UK",
+  title: "Asian & Punjabi Wedding Entertainment UK",
   description:
-    "Bespoke wedding entertainment for Asian, Punjabi, Indian, and multicultural weddings across the UK. Baraat Band Baja, dhol players, Sangeet shows, and live singers.",
+    "Bespoke wedding entertainment across the UK: Baraat Band Baja, dhol players, Mehndi & Sangeet choreography, live singers, and Bhangra performances.",
   alternates: { canonical: "/weddings" },
 };
 
@@ -17,95 +16,97 @@ export default function WeddingsPage() {
     {
       moment: "The Morning Baraat & Band Baja",
       detail:
-        "Ceremonial brass and synchronised dhol drummers leading the groom's procession with regal poise to the Gurdwara, Mandir, or manor courtyard.",
+        "Ceremonial brass musicians and live dhol players leading the groom's arrival to the Gurdwara, Mandir, or country estate.",
     },
     {
       moment: "Mehndi & Sangeet Nights",
       detail:
-        "Acoustic folk vocalists, high-spirited dhol sets, and private family dance choreography that turn pre-wedding evenings into cherished memories.",
+        "Live folk vocals, upbeat dhol sets, and private family dance choreography tailored for your Sangeet stage.",
     },
     {
       moment: "Bride & Groom Grand Entrance",
       detail:
-        "Precision-timed dhol fanfare and choreographed Bhangra escorts announcing your arrival into the reception ballroom.",
+        "Precision-timed dhol fanfare and choreographed Bhangra performers announcing your arrival into the reception.",
     },
     {
-      moment: "Reception Headline & Dancefloor",
+      moment: "Reception Showcases & Dancefloor",
       detail:
-        "Live Punjabi singers, stage-crafted Bhangra showcases, and DJ-dhol fusion sets keeping every generation on the floor.",
+        "High-energy Bhangra performances and DJ-dhol fusion sets bringing every generation onto the floor.",
     },
   ];
 
   return (
     <>
-      <section className="relative flex min-h-[75svh] items-end overflow-hidden bg-[#0B0B0D] pt-28 pb-16">
-        <Image
-          src="/images/wedding-entrance.jpg"
-          alt="Bride and groom grand reception entrance flanked by Punjabi dhol players"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover opacity-75"
-        />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0B0D] via-[#0B0B0D]/55 to-[#0B0B0D]/35" />
+      <section className="bg-[#FAF7F0] pt-28 pb-16 text-[#252525] sm:pt-32 sm:pb-20">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
+          <div className="lg:col-span-6">
+            <p className="eyebrow">Asian, Punjabi &amp; Multicultural Weddings</p>
+            <h1 className="display-hero mt-3 text-[#252525]">
+              Celebrate Every Chapter with Rhythm, Colour &amp; Grace.
+            </h1>
+            <p className="mt-5 text-base leading-relaxed text-[#625D55] sm:text-lg">
+              From the morning Baraat to the final reception encore, Punjab
+              Bhangra Crew brings authentic Punjabi music, dance, and
+              ceremonial presence to weddings across the United Kingdom.
+            </p>
+            <div className="mt-8">
+              <Link
+                href="/book?type=wedding"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#722F37] px-7 py-3 text-xs font-semibold text-[#FAF7F0] hover:bg-[#252525]"
+              >
+                Request Custom Wedding Package
+                <ArrowUpRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
-          <p className="eyebrow text-[#D4AF37]">
-            Asian, Punjabi &amp; Multicultural Weddings • UK
-          </p>
-          <h1 className="display-hero mt-4 max-w-4xl text-[#F8F5EE]">
-            Celebrate Every Chapter with Honour, Rhythm &amp; Elegance.
-          </h1>
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#F8F5EE]/85 sm:text-lg">
-            From the first morning beat of the Baraat to the final encore of your
-            reception, we craft cohesive wedding entertainment tailored to your
-            family, venue, and heritage.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <Link
-              href="/book?type=wedding"
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#D4AF37] px-7 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0B0B0D] hover:bg-[#e5c458]"
-            >
-              Request Custom Wedding Package
-              <ArrowUpRight className="h-4 w-4" />
-            </Link>
+          <div className="lg:col-span-6">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#B39765]/30 editorial-shadow">
+              <Image
+                src="/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg"
+                alt="Punjab Bhangra Crew in traditional wedding celebration attire"
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Storytelling Chapters (Ivory) */}
-      <section className="bg-[#F8F5EE] py-20 text-[#0B0B0D] sm:py-28">
+      <section className="bg-[#F5F0E7] py-16 text-[#252525] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
-          <Reveal>
-            <p className="eyebrow text-[#681D2C]">Your Wedding Journey</p>
-            <h2 className="display-section mt-3 max-w-3xl text-[#0B0B0D]">
-              Curated Across Every Ceremony &amp; Celebration
-            </h2>
-          </Reveal>
+          <p className="eyebrow">Your Wedding Journey</p>
+          <h2 className="display-section mt-2 max-w-3xl text-[#252525]">
+            Curated Across Every Ceremony &amp; Celebration
+          </h2>
 
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
             {weddingMoments.map((item, idx) => (
-              <Reveal key={item.moment} delay={idx * 0.06}>
-                <div className="h-full rounded-2xl border border-[#0B0B0D]/12 bg-white p-8 ivory-shadow">
-                  <Heart className="h-5 w-5 text-[#681D2C]" />
-                  <h3 className="mt-4 font-editorial text-3xl text-[#0B0B0D]">
-                    {item.moment}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[#0B0B0D]/75 sm:text-base">
-                    {item.detail}
-                  </p>
-                </div>
-              </Reveal>
+              <div
+                key={item.moment}
+                className="rounded-2xl border border-[#252525]/10 bg-[#FAF7F0] p-7"
+              >
+                <span className="font-editorial text-2xl text-[#B39765]">
+                  0{idx + 1}
+                </span>
+                <h3 className="mt-2 font-editorial text-3xl text-[#252525]">
+                  {item.moment}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#625D55] sm:text-base">
+                  {item.detail}
+                </p>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Bespoke Wedding Combinations (Luxury Black) */}
-      <section className="bg-[#0B0B0D] py-20 text-[#F8F5EE] sm:py-24">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-10">
+      <section className="bg-[#EDE5D8] py-16 text-[#252525] sm:py-24">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-10">
           <div className="lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#D4AF37]/30">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#252525]/10 editorial-shadow">
               <Image
                 src="/images/service-band-baja.jpg"
                 alt="Traditional Band Baja procession outside an English country estate"
@@ -117,33 +118,33 @@ export default function WeddingsPage() {
           </div>
 
           <div className="lg:col-span-6">
-            <p className="eyebrow text-[#D4AF37]">Multi-Day Coordination</p>
-            <h2 className="display-section mt-3 text-[#F8F5EE]">
-              One Agency. Seamless Wedding Continuity.
+            <p className="eyebrow">Multi-Event Coordination</p>
+            <h2 className="display-section mt-2 text-[#252525]">
+              Seamless Continuity Across Your Wedding Weekend
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-[#F8F5EE]/75 sm:text-base">
+            <p className="mt-4 text-sm leading-relaxed text-[#625D55] sm:text-base">
               Combine Band Baja, Dhol Players, Sangeet Choreography, Live
-              Singing, and Bhangra Performers under one dedicated bookings
-              director — ensuring consistent wardrobe, punctual arrivals, and
-              harmonised running orders with your wedding planner.
+              Singing, and Bhangra Performers under one coordinated enquiry —
+              ensuring consistent wardrobe and smooth timing with your wedding
+              planner and DJ.
             </p>
-            <ul className="mt-6 space-y-2.5 text-sm text-[#F8F5EE]/85">
+            <ul className="mt-6 space-y-2.5 text-sm text-[#252525]">
               {[
-                "Customisable multi-service wedding bundles in GBP",
-                "Colour-matched sherwanis & wardis to your wedding palette",
+                "Customisable multi-service wedding enquiries in GBP",
+                "Traditional outfits coordinated to your wedding palette",
                 "Direct liaison with your toastmaster, DJ, and venue",
               ].map((pt) => (
                 <li key={pt} className="flex items-center gap-2.5">
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-[#D4AF37]" />
+                  <CheckCircle2 className="h-4 w-4 shrink-0 text-[#722F37]" />
                   <span>{pt}</span>
                 </li>
               ))}
             </ul>
             <Link
               href="/book?type=wedding"
-              className="mt-8 inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#D4AF37] px-7 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0B0B0D] hover:bg-[#e5c458]"
+              className="mt-8 inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#252525] px-7 py-3 text-xs font-semibold text-[#FAF7F0] hover:bg-[#722F37]"
             >
-              Build Your Wedding Package
+              Build Your Wedding Enquiry
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>

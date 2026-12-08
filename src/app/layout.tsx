@@ -22,52 +22,51 @@ const manrope = Manrope({
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://www.crownandvirsa.co.uk";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://punjabbhangracrew.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Crown & Virsa | Luxury Punjabi Entertainment Agency UK",
-    template: "%s | Crown & Virsa UK",
+    default: "Punjab Bhangra Crew | Authentic Punjabi Entertainment UK",
+    template: "%s | Punjab Bhangra Crew",
   },
   description:
-    "Premier British luxury Punjabi entertainment agency. Book professional dhol players, Bhangra dancers, live singers, Band Baja, and corporate workshops across London and the UK.",
+    "Punjab Bhangra Crew — authentic Punjabi entertainment across the United Kingdom. Book Bhangra performances, dhol players, live singers, Band Baja, Bhangra classes, and corporate workshops.",
   keywords: [
+    "Punjab Bhangra Crew",
     "Dhol Players UK",
-    "Dhol Players London",
+    "Bhangra Entertainment UK",
     "Bhangra Classes UK",
     "Bhangra Workshops UK",
     "Corporate Bhangra Workshops",
     "Punjabi Wedding Entertainment UK",
-    "Indian Wedding Entertainment London",
     "Live Punjabi Singers UK",
-    "Wedding Band Baja UK",
+    "Band Baja UK",
     "Asian Wedding Entertainment UK",
-    "Corporate Entertainment UK",
   ],
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: siteUrl,
-    siteName: "Crown & Virsa",
-    title: "Crown & Virsa | Luxury Punjabi Entertainment Agency UK",
+    siteName: "Punjab Bhangra Crew",
+    title: "Punjab Bhangra Crew | Authentic Punjabi Entertainment UK",
     description:
-      "Bringing the vibrant energy of Punjabi culture to weddings, corporate events and celebrations across the United Kingdom.",
+      "Discover authentic Punjabi entertainment for weddings, corporate events, cultural celebrations and unforgettable experiences across the United Kingdom.",
     images: [
       {
-        url: "/images/hero-luxury-dhol.jpg",
-        width: 1408,
-        height: 768,
-        alt: "Crown & Virsa — Luxury Punjabi Entertainment in London",
+        url: "/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg",
+        width: 2048,
+        height: 1536,
+        alt: "Punjab Bhangra Crew performing in traditional Punjabi attire",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Crown & Virsa | Luxury Punjabi Entertainment UK",
+    title: "Punjab Bhangra Crew | Authentic Punjabi Entertainment UK",
     description:
-      "Extraordinary Entertainment. Unforgettable Experiences. Across London and the UK.",
-    images: ["/images/hero-luxury-dhol.jpg"],
+      "Tradition. Energy. Extraordinary Experiences. Across the United Kingdom.",
+    images: ["/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg"],
   },
   alternates: {
     canonical: "/",
@@ -90,16 +89,16 @@ export default async function RootLayout({
     name: store.settings.brandName,
     description: store.settings.brandIntroBody,
     url: siteUrl,
-    areaServed: "United Kingdom",
-    address: {
-      "@type": "PostalAddress",
-      addressCountry: "GB",
-      addressLocality: "London",
+    telephone: store.settings.phone,
+    email: store.settings.email,
+    founder: {
+      "@type": "Person",
+      name: store.settings.founderName,
     },
+    areaServed: "United Kingdom",
     sameAs: [
       store.settings.instagramUrl,
-      store.settings.youtubeUrl,
-      store.settings.linkedinUrl,
+      store.settings.facebookUrl,
     ].filter(Boolean),
   };
 
@@ -108,7 +107,7 @@ export default async function RootLayout({
       lang="en-GB"
       className={`${cormorant.variable} ${manrope.variable}`}
     >
-      <body className="min-h-screen bg-[#0E0D0C] text-[#F6F1E7] antialiased selection:bg-[#C8A45D] selection:text-[#0E0D0C]">
+      <body className="min-h-screen bg-[#FAF7F0] text-[#252525] antialiased selection:bg-[#B39765]/30 selection:text-[#252525]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -117,15 +116,19 @@ export default async function RootLayout({
         />
         <Header
           brandName={store.settings.brandName}
+          phone={store.settings.phone}
           services={store.services}
         />
-        <main className="pb-20 lg:pb-0">{children}</main>
+        <main>{children}</main>
         <Footer
           settings={store.settings}
           services={store.services}
           locations={activeLocations}
         />
-        <MobileStickyCTA />
+        <MobileStickyCTA
+          phone={store.settings.phone}
+          whatsappNumber={store.settings.whatsappNumber}
+        />
         <CookieConsent />
       </body>
     </html>

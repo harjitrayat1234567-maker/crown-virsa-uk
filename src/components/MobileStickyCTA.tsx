@@ -3,23 +3,61 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CalendarCheck } from "lucide-react";
+import { CalendarCheck, Phone, MessageCircle } from "lucide-react";
 
-export function MobileStickyCTA() {
+interface MobileStickyCTAProps {
+  phone: string;
+  whatsappNumber?: string;
+}
+
+export function MobileStickyCTA({
+  phone,
+  whatsappNumber,
+}: MobileStickyCTAProps) {
   const pathname = usePathname();
   if (pathname === "/book" || pathname.startsWith("/admin")) {
     return null;
   }
 
+  const telHref = `tel:${phone.replace(/[^+\d]/g, "")}`;
+  const cleanWa = whatsappNumber ? whatsappNumber.replace(/[^\d]/g, "") : "";
+  const waHref = cleanWa
+    ? `https://wa.me/${cleanWa}?text=${encodeURIComponent(
+        "Hello Punjab Bhangra Crew, I would like to enquire about entertainment services for my upcoming event. Please share further information."
+      )}`
+    : "";
+
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 px-4 pb-safe lg:hidden">
-      <div className="pointer-events-auto mx-auto max-w-md rounded-full border border-[#C8A45D]/40 bg-[#141210]/85 p-1.5 shadow-[0_14px_35px_rgba(0,0,0,0.55)] backdrop-blur-2xl">
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#B39765]/30 bg-[#FAF7F0]/95 px-3 pt-2.5 pb-safe shadow-[0_-8px_28px_rgba(37,37,37,0.08)] backdrop-blur-md lg:hidden">
+      <div className="mx-auto flex max-w-md items-center gap-2">
+        <a
+          href={telHref}
+          aria-label={`Call ${phone}`}
+          className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-full border border-[#252525]/20 bg-[#F5F0E7] px-4 text-xs font-semibold text-[#252525]"
+        >
+          <Phone className="h-4 w-4 text-[#722F37]" />
+          <span>Call</span>
+        </a>
+
+        {waHref && (
+          <a
+            href={waHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp Enquiry"
+            className="flex min-h-[44px] items-center justify-center gap-1.5 rounded-full border border-[#252525]/20 bg-[#F5F0E7] px-4 text-xs font-semibold text-[#252525]"
+          >
+            <MessageCircle className="h-4 w-4 text-[#722F37]" />
+            <span>WhatsApp</span>
+          </a>
+        )}
+
         <Link
           href="/book"
-          className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#C8A45D] px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0E0D0C]"
+          className="flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-full bg-[#252525] px-5 text-xs font-semibold text-[#FAF7F0]"
         >
-          <CalendarCheck className="h-4 w-4" />
-          Book Your Event — Get Quote
+          <CalendarCheck className="h-4 w-4 text-[#B39765]" />
+          <span>Enquire Now</span>
         </Link>
       </div>
     </div>

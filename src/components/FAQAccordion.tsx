@@ -8,12 +8,18 @@ interface FAQAccordionProps {
   theme?: "dark" | "ivory";
 }
 
-export function FAQAccordion({ items, theme = "dark" }: FAQAccordionProps) {
+export function FAQAccordion({ items, theme = "ivory" }: FAQAccordionProps) {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   const isDark = theme === "dark";
 
   return (
-    <div className="divide-y divide-current/15 border-y border-current/15">
+    <div
+      className={`divide-y border-y ${
+        isDark
+          ? "divide-white/15 border-white/15"
+          : "divide-[#252525]/15 border-[#252525]/15"
+      }`}
+    >
       {items.map((item, idx) => {
         const isOpen = openIdx === idx;
         return (
@@ -26,7 +32,7 @@ export function FAQAccordion({ items, theme = "dark" }: FAQAccordionProps) {
             >
               <span
                 className={`font-editorial text-xl sm:text-2xl ${
-                  isDark ? "text-[#F8F5EE]" : "text-[#0B0B0D]"
+                  isDark ? "text-[#FAF7F0]" : "text-[#252525]"
                 }`}
               >
                 {item.question}
@@ -34,10 +40,10 @@ export function FAQAccordion({ items, theme = "dark" }: FAQAccordionProps) {
               <span
                 className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-colors ${
                   isOpen
-                    ? "border-[#D4AF37] bg-[#D4AF37] text-[#0B0B0D]"
+                    ? "border-[#722F37] bg-[#722F37] text-[#FAF7F0]"
                     : isDark
-                    ? "border-white/20 text-[#D4AF37]"
-                    : "border-[#0B0B0D]/20 text-[#681D2C]"
+                    ? "border-white/20 text-[#B39765]"
+                    : "border-[#252525]/20 text-[#722F37]"
                 }`}
               >
                 {isOpen ? (
@@ -50,7 +56,7 @@ export function FAQAccordion({ items, theme = "dark" }: FAQAccordionProps) {
             {isOpen && (
               <p
                 className={`mt-3 max-w-3xl text-sm leading-relaxed sm:text-base ${
-                  isDark ? "text-[#F8F5EE]/75" : "text-[#0B0B0D]/75"
+                  isDark ? "text-[#FAF7F0]/80" : "text-[#625D55]"
                 }`}
               >
                 {item.answer}
