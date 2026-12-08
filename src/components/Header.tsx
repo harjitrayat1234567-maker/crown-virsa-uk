@@ -46,7 +46,6 @@ export function Header({ brandName, phone, services }: HeaderProps) {
     { label: "Corporate", href: "/corporate-events" },
     { label: "Weddings", href: "/weddings" },
     { label: "Gallery", href: "/gallery" },
-    { label: "Videos", href: "/gallery#videos" },
     { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
   ];
@@ -60,39 +59,34 @@ export function Header({ brandName, phone, services }: HeaderProps) {
         className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4"
       >
         <div
-          className={`mx-auto flex h-16 max-w-7xl items-center justify-between rounded-full border px-4 transition-all duration-500 sm:h-[68px] sm:px-6 ${
+          className={`mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 rounded-full border px-4 transition-all duration-500 sm:px-6 ${
             scrolled || megaOpen
-              ? "border-[#C8A45D]/35 bg-[#141210]/88 shadow-[0_18px_45px_rgba(0,0,0,0.48)] backdrop-blur-2xl"
-              : "border-white/15 bg-[#141210]/60 shadow-[0_10px_30px_rgba(0,0,0,0.28)] backdrop-blur-xl"
+              ? "border-[#C8A45D]/35 bg-[#141210]/90 shadow-[0_18px_45px_rgba(0,0,0,0.48)] backdrop-blur-2xl"
+              : "border-white/15 bg-[#141210]/70 shadow-[0_10px_30px_rgba(0,0,0,0.28)] backdrop-blur-xl"
           }`}
         >
-          {/* Official Punjab Bhangra Crew Logo in Crisp Ivory Badge */}
+          {/* Official Punjab Bhangra Crew Logo — Single-line crisp alignment */}
           <Link
             href="/"
-            className="flex items-center gap-3 focus:outline-none"
+            className="flex shrink-0 items-center gap-3 focus:outline-none"
             aria-label={`${brandName} Home`}
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FAF7F0] p-1 shadow-sm">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#FAF7F0] p-1">
               <Image
                 src="/images/pbc-logo.png"
-                alt="Punjab Bhangra Crew official logo"
-                width={34}
-                height={38}
+                alt="Punjab Bhangra Crew logo"
+                width={32}
+                height={36}
                 priority
-                className="h-8 w-auto object-contain"
+                className="h-7 w-auto object-contain"
               />
             </span>
-            <div className="flex flex-col">
-              <span className="font-editorial text-lg tracking-wide text-[#F6F1E7] sm:text-xl">
-                {brandName}
-              </span>
-              <span className="text-[9px] uppercase tracking-[0.26em] text-[#C8A45D]">
-                United Kingdom
-              </span>
-            </div>
+            <span className="whitespace-nowrap font-editorial text-lg font-medium tracking-wide text-[#F6F1E7] sm:text-xl">
+              {brandName}
+            </span>
           </Link>
 
-          {/* Desktop Navigation */}
+          {/* Desktop Navigation — Clean centered single row */}
           <nav
             aria-label="Primary Navigation"
             className="hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.03] px-2 py-1 lg:flex"
@@ -103,7 +97,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                   ? pathname === "/"
                   : item.hasMega
                   ? pathname.startsWith("/services")
-                  : pathname === item.href.split("#")[0];
+                  : pathname === item.href;
 
               if (item.hasMega) {
                 return (
@@ -113,7 +107,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                     onMouseEnter={() => setMegaOpen(true)}
                     onClick={() => setMegaOpen((v) => !v)}
                     aria-expanded={megaOpen}
-                    className={`flex items-center gap-1 rounded-full px-3 py-2 text-[11px] font-medium uppercase tracking-[0.14em] transition-all ${
+                    className={`flex items-center gap-1 rounded-full px-3.5 py-2 text-xs font-medium tracking-wide transition-all ${
                       isActive || megaOpen
                         ? "bg-white/10 text-[#C8A45D]"
                         : "text-[#F6F1E7]/85 hover:bg-white/5 hover:text-[#C8A45D]"
@@ -134,7 +128,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                   key={item.label}
                   href={item.href}
                   onMouseEnter={() => setMegaOpen(false)}
-                  className={`rounded-full px-3 py-2 text-[11px] font-medium uppercase tracking-[0.14em] transition-all ${
+                  className={`rounded-full px-3.5 py-2 text-xs font-medium tracking-wide transition-all ${
                     isActive
                       ? "bg-white/10 text-[#C8A45D]"
                       : "text-[#F6F1E7]/85 hover:bg-white/5 hover:text-[#C8A45D]"
@@ -146,21 +140,12 @@ export function Header({ brandName, phone, services }: HeaderProps) {
             })}
           </nav>
 
-          {/* Desktop CTAs + Mobile Menu Button */}
-          <div className="flex items-center gap-2.5">
-            <a
-              href={telHref}
-              aria-label={`Call ${brandName} on ${phone}`}
-              className="hidden min-h-[40px] items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3.5 py-2 text-[11px] font-medium text-[#F6F1E7] transition-colors hover:border-[#C8A45D] hover:text-[#C8A45D] xl:inline-flex"
-            >
-              <Phone className="h-3.5 w-3.5 text-[#C8A45D]" />
-              <span>{phone}</span>
-            </a>
-
+          {/* Right CTA / Mobile Menu Button */}
+          <div className="flex shrink-0 items-center gap-2">
             <MagneticButton className="hidden lg:inline-block">
               <Link
                 href="/book"
-                className="inline-flex min-h-[42px] items-center gap-2 rounded-full bg-[#C8A45D] px-5 py-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0E0D0C] transition-all hover:bg-[#dcc084]"
+                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-[#C8A45D] px-5 py-2 text-xs font-semibold tracking-wide text-[#0E0D0C] transition-all hover:bg-[#dcc084]"
               >
                 Enquire Now
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -171,7 +156,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/10 text-[#F6F1E7] backdrop-blur-md transition-colors hover:border-[#C8A45D] lg:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/10 text-[#F6F1E7] transition-colors hover:border-[#C8A45D] lg:hidden"
             >
               <Menu className="h-5 w-5" />
             </button>
@@ -186,7 +171,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -8, scale: 0.99 }}
               transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-              className="mx-auto mt-2.5 hidden max-w-7xl rounded-3xl border border-[#C8A45D]/25 bg-[#141210]/92 p-7 shadow-[0_28px_70px_rgba(0,0,0,0.6)] backdrop-blur-2xl lg:block"
+              className="mx-auto mt-2.5 hidden max-w-7xl rounded-3xl border border-[#C8A45D]/25 bg-[#141210]/94 p-7 shadow-[0_28px_70px_rgba(0,0,0,0.6)] backdrop-blur-2xl lg:block"
             >
               <div className="grid grid-cols-12 gap-8">
                 <div className="col-span-3 flex flex-col justify-between border-r border-white/10 pr-6">
@@ -202,7 +187,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                   </div>
                   <Link
                     href="/book"
-                    className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#C8A45D] hover:underline"
+                    className="mt-6 inline-flex items-center gap-2 text-xs font-semibold text-[#C8A45D] hover:underline"
                   >
                     Enquire Now
                     <ArrowUpRight className="h-3.5 w-3.5" />
@@ -242,7 +227,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
         </AnimatePresence>
       </header>
 
-      {/* Glassy Rounded Mobile Navigation Drawer */}
+      {/* Mobile Navigation Drawer */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -250,12 +235,12 @@ export function Header({ brandName, phone, services }: HeaderProps) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-50 flex flex-col bg-[#0E0D0C]/85 p-3 backdrop-blur-2xl lg:hidden"
+            className="fixed inset-0 z-50 flex flex-col bg-[#0E0D0C]/90 p-3 backdrop-blur-2xl lg:hidden"
             role="dialog"
             aria-modal="true"
             aria-label="Mobile Navigation"
           >
-            <div className="flex h-full flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#171513]/92 text-[#F6F1E7] shadow-2xl">
+            <div className="flex h-full flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#171513] text-[#F6F1E7] shadow-2xl">
               <div className="flex h-16 items-center justify-between border-b border-white/10 px-5">
                 <div className="flex items-center gap-2.5">
                   <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#FAF7F0] p-1">
@@ -267,7 +252,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                       className="h-7 w-auto object-contain"
                     />
                   </span>
-                  <span className="font-editorial text-xl text-[#C8A45D]">
+                  <span className="font-editorial text-xl text-[#F6F1E7]">
                     {brandName}
                   </span>
                 </div>
@@ -336,7 +321,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                 </a>
                 <Link
                   href="/book"
-                  className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-[#C8A45D] px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0E0D0C]"
+                  className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-[#C8A45D] px-6 py-3 text-xs font-semibold text-[#0E0D0C]"
                 >
                   Enquire Now
                   <ArrowUpRight className="h-4 w-4" />

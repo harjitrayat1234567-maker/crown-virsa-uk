@@ -37,14 +37,14 @@ export default function WeddingsPage() {
 
   return (
     <>
-      <section className="bg-[#FAF7F0] pt-28 pb-16 text-[#252525] sm:pt-32 sm:pb-20">
+      <section className="bg-[#0E0D0C] pt-28 pb-16 text-[#F6F1E7] sm:pt-32 sm:pb-20">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
           <div className="lg:col-span-6">
             <p className="eyebrow">Asian, Punjabi &amp; Multicultural Weddings</p>
-            <h1 className="display-hero mt-3 text-[#252525]">
+            <h1 className="display-hero mt-3 text-[#F6F1E7]">
               Celebrate Every Chapter with Rhythm, Colour &amp; Grace.
             </h1>
-            <p className="mt-5 text-base leading-relaxed text-[#625D55] sm:text-lg">
+            <p className="mt-5 text-base leading-relaxed text-[#F6F1E7]/75 sm:text-lg">
               From the morning Baraat to the final reception encore, Punjab
               Bhangra Crew brings authentic Punjabi music, dance, and
               ceremonial presence to weddings across the United Kingdom.
@@ -61,7 +61,7 @@ export default function WeddingsPage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#B39765]/30 editorial-shadow">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#C8A45D]/30 editorial-shadow">
               <Image
                 src="/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg"
                 alt="Punjab Bhangra Crew in traditional wedding celebration attire"
@@ -75,10 +75,10 @@ export default function WeddingsPage() {
         </div>
       </section>
 
-      <section className="bg-[#F5F0E7] py-16 text-[#252525] sm:py-24">
+      <section className="bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <p className="eyebrow">Your Wedding Journey</p>
-          <h2 className="display-section mt-2 max-w-3xl text-[#252525]">
+          <h2 className="display-section mt-2 max-w-3xl text-[#F6F1E7]">
             Curated Across Every Ceremony &amp; Celebration
           </h2>
 
@@ -86,15 +86,15 @@ export default function WeddingsPage() {
             {weddingMoments.map((item, idx) => (
               <div
                 key={item.moment}
-                className="rounded-2xl border border-[#252525]/10 bg-[#FAF7F0] p-7"
+                className="rounded-2xl border border-white/10 bg-[#0E0D0C] p-7"
               >
                 <span className="font-editorial text-2xl text-[#B39765]">
                   0{idx + 1}
                 </span>
-                <h3 className="mt-2 font-editorial text-3xl text-[#252525]">
+                <h3 className="mt-2 font-editorial text-3xl text-[#F6F1E7]">
                   {item.moment}
                 </h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-[#625D55] sm:text-base">
+                <p className="mt-2.5 text-sm leading-relaxed text-[#F6F1E7]/75 sm:text-base">
                   {item.detail}
                 </p>
               </div>
@@ -103,12 +103,12 @@ export default function WeddingsPage() {
         </div>
       </section>
 
-      <section className="bg-[#EDE5D8] py-16 text-[#252525] sm:py-24">
+      <section className="bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-10">
           <div className="lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#252525]/10 editorial-shadow">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-white/10 editorial-shadow">
               <Image
-                src="/images/service-band-baja.jpg"
+                src="/images/authentic/bb91d37e-c7b6-48d8-becf-5d51824fcd16.jpg"
                 alt="Traditional Band Baja procession outside an English country estate"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -119,23 +119,23 @@ export default function WeddingsPage() {
 
           <div className="lg:col-span-6">
             <p className="eyebrow">Multi-Event Coordination</p>
-            <h2 className="display-section mt-2 text-[#252525]">
+            <h2 className="display-section mt-2 text-[#F6F1E7]">
               Seamless Continuity Across Your Wedding Weekend
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-[#625D55] sm:text-base">
+            <p className="mt-4 text-sm leading-relaxed text-[#F6F1E7]/75 sm:text-base">
               Combine Band Baja, Dhol Players, Sangeet Choreography, Live
               Singing, and Bhangra Performers under one coordinated enquiry —
               ensuring consistent wardrobe and smooth timing with your wedding
               planner and DJ.
             </p>
-            <ul className="mt-6 space-y-2.5 text-sm text-[#252525]">
+            <ul className="mt-6 space-y-2.5 text-sm text-[#F6F1E7]">
               {[
                 "Customisable multi-service wedding enquiries in GBP",
                 "Traditional outfits coordinated to your wedding palette",
                 "Direct liaison with your toastmaster, DJ, and venue",
               ].map((pt) => (
                 <li key={pt} className="flex items-center gap-2.5">
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-[#722F37]" />
+                  <CheckCircle2 className="h-4 w-4 shrink-0 text-[#C8A45D]" />
                   <span>{pt}</span>
                 </li>
               ))}

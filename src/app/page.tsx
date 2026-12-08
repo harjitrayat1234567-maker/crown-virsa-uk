@@ -21,21 +21,21 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* 1. Cinematic Hero (Obsidian Black + Champagne Gold) */}
+      {/* 1. Hero (#0E0D0C) */}
       <HeroSection
         headline={settings.heroHeadline}
         subheadline={settings.heroSubheadline}
       />
 
-      {/* 2. Seamless Infinite Authentic Performance Marquee */}
+      {/* 2. Seamless Authentic Performance Marquee (#171513) */}
       <SeamlessMarquee />
 
-      {/* 3. Brand Introduction (Alabaster Ivory) */}
-      <section className="bg-[#F6F1E7] py-16 text-[#1A1816] sm:py-24">
+      {/* 3. Brand Introduction (#0E0D0C) */}
+      <section className="bg-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
           <div className="lg:col-span-5">
             <Reveal>
-              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-[#1A1816]/10 ivory-shadow">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-white/10 luxury-shadow">
                 <Image
                   src="/images/authentic/bb91d37e-c7b6-48d8-becf-5d51824fcd16.jpg"
                   alt="Punjab Bhangra Crew performing outdoors in Derby"
@@ -49,30 +49,30 @@ export default async function HomePage() {
 
           <div className="lg:col-span-7">
             <Reveal delay={0.08}>
-              <p className="eyebrow text-[#5B1824]">Punjab to the UK Stage</p>
-              <h2 className="display-section mt-3 text-[#1A1816]">
+              <p className="eyebrow text-[#C8A45D]">Punjab to the UK Stage</p>
+              <h2 className="display-section mt-3 text-[#F6F1E7]">
                 {settings.brandIntroTitle}
               </h2>
-              <p className="mt-5 text-base leading-relaxed text-[#5C564F] sm:text-lg">
+              <p className="mt-5 text-base leading-relaxed text-[#F6F1E7]/75 sm:text-lg">
                 {settings.brandIntroBody}
               </p>
 
-              <div className="mt-8 grid grid-cols-1 gap-6 border-t border-[#1A1816]/15 pt-7 sm:grid-cols-2">
+              <div className="mt-8 grid grid-cols-1 gap-6 border-t border-white/10 pt-7 sm:grid-cols-2">
                 <div>
-                  <p className="font-editorial text-2xl text-[#5B1824]">
+                  <p className="font-editorial text-2xl text-[#C8A45D]">
                     Led by {settings.founderName}
                   </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#5C564F]">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#F6F1E7]/70">
                     Rooted in Punjab and performing across Britain with
                     traditional dress, live dhol timing, and coordinated stage
                     formations.
                   </p>
                 </div>
                 <div>
-                  <p className="font-editorial text-2xl text-[#5B1824]">
+                  <p className="font-editorial text-2xl text-[#C8A45D]">
                     Tailored to Your Occasion
                   </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#5C564F]">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#F6F1E7]/70">
                     Every appearance is adapted to your venue, schedule, and
                     audience — from intimate Sangeets to corporate galas.
                   </p>
@@ -82,7 +82,7 @@ export default async function HomePage() {
               <div className="mt-8">
                 <Link
                   href="/about"
-                  className="inline-flex min-h-[44px] items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#5B1824] hover:text-[#1A1816]"
+                  className="inline-flex min-h-[44px] items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#C8A45D] hover:underline"
                 >
                   Read Our Story
                   <ArrowUpRight className="h-4 w-4" />
@@ -93,23 +93,23 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 4. Six Featured Entertainment Services (Warm Stone #E7DFD1) */}
+      {/* 4. Six Featured Entertainment Services (#171513) */}
       <section
         id="services"
-        className="bg-[#E7DFD1] py-16 text-[#1A1816] sm:py-24"
+        className="border-y border-white/10 bg-[#171513] py-16 text-[#F6F1E7] sm:py-24"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
-          <div className="flex flex-col justify-between gap-4 border-b border-[#1A1816]/15 pb-8 sm:flex-row sm:items-end">
+          <div className="flex flex-col justify-between gap-4 border-b border-white/10 pb-8 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow text-[#5B1824]">Six Disciplines</p>
-              <h2 className="display-section mt-2 text-[#1A1816]">
+              <p className="eyebrow text-[#C8A45D]">Six Disciplines</p>
+              <h2 className="display-section mt-2 text-[#F6F1E7]">
                 Curated Entertainment
               </h2>
             </div>
-            <p className="text-xs text-[#5C564F] lg:hidden">
+            <p className="text-xs text-[#F6F1E7]/60 lg:hidden">
               Swipe left to right &rarr;
             </p>
-            <p className="hidden max-w-md text-sm text-[#5C564F] lg:block">
+            <p className="hidden max-w-md text-sm text-[#F6F1E7]/70 lg:block">
               Select a service below to view detailed descriptions, performance
               formats, and enquiry options.
             </p>
@@ -124,7 +124,7 @@ export default async function HomePage() {
                 <Link
                   key={service.slug}
                   href={`/services/${service.slug}`}
-                  className="group flex w-[80vw] max-w-[330px] shrink-0 snap-start flex-col overflow-hidden rounded-3xl border border-[#1A1816]/10 bg-[#F6F1E7] transition-all duration-500 hover:border-[#5B1824]/45 ivory-shadow sm:w-[48vw] lg:w-full lg:max-w-none"
+                  className="group flex w-[80vw] max-w-[330px] shrink-0 snap-start flex-col overflow-hidden rounded-3xl border border-white/10 bg-[#0E0D0C] transition-all duration-500 hover:border-[#C8A45D]/60 sm:w-[48vw] lg:w-full lg:max-w-none"
                 >
                   <div className="relative aspect-[3/2] overflow-hidden">
                     <Image
@@ -134,21 +134,21 @@ export default async function HomePage() {
                       sizes="(max-width: 768px) 80vw, 33vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
                     />
-                    <span className="absolute top-3.5 left-3.5 rounded-full border border-white/25 bg-[#0E0D0C]/70 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#C8A45D] backdrop-blur-md">
+                    <span className="absolute top-3.5 left-3.5 rounded-full border border-white/20 bg-[#0E0D0C]/75 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#C8A45D] backdrop-blur-md">
                       0{index + 1} &bull; From {formatGbp(startingPrice)}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                     <div>
-                      <h3 className="display-card text-[#1A1816] transition-colors group-hover:text-[#5B1824]">
+                      <h3 className="display-card text-[#F6F1E7] transition-colors group-hover:text-[#C8A45D]">
                         {service.title}
                       </h3>
-                      <p className="mt-2.5 text-xs leading-relaxed text-[#5C564F] sm:text-sm">
+                      <p className="mt-2.5 text-xs leading-relaxed text-[#F6F1E7]/70 sm:text-sm">
                         {service.tagline}
                       </p>
                     </div>
-                    <div className="mt-5 flex items-center justify-between border-t border-[#1A1816]/10 pt-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#5B1824]">
+                    <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
                       <span>View Service</span>
                       <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </div>
@@ -160,24 +160,24 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 5. Experience Punjab Bhangra Crew — Interactive Video Reels (Obsidian #0E0D0C) */}
+      {/* 5. Experience Punjab Bhangra Crew — Real Videos with Audio (#171513) */}
       <VideoReelsSection instagramUrl={settings.instagramUrl} />
 
-      {/* 6. Corporate & Luxury Weddings Split (Alabaster Ivory #F6F1E7) */}
-      <section className="bg-[#F6F1E7] py-16 text-[#1A1816] sm:py-24">
+      {/* 6. Corporate & Weddings Split (#0E0D0C) */}
+      <section className="bg-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:gap-8 lg:px-10">
           <Link
             href="/corporate-events"
-            className="group relative flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl bg-[#0E0D0C] p-7 text-[#F6F1E7] sm:min-h-[440px] sm:p-9"
+            className="group relative flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl border border-white/10 bg-[#171513] p-7 text-[#F6F1E7] sm:min-h-[440px] sm:p-9"
           >
             <Image
-              src="/images/corporate-gala.jpg"
-              alt="Corporate gala awards dinner featuring Punjabi entertainment"
+              src="/images/authentic/45bd24dc-d495-4eb3-ad46-1268090484a8.jpg"
+              alt="Punjab Bhangra Crew performing under stage lighting"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover opacity-70 transition-transform duration-700 group-hover:scale-105"
+              className="object-cover opacity-65 transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/45 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/50 to-transparent" />
             <div className="relative z-10">
               <p className="eyebrow text-[#C8A45D]">B2B &amp; Education</p>
               <h2 className="mt-2 font-editorial text-3xl sm:text-4xl">
@@ -196,16 +196,16 @@ export default async function HomePage() {
 
           <Link
             href="/weddings"
-            className="group relative flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl bg-[#5B1824] p-7 text-[#F6F1E7] sm:min-h-[440px] sm:p-9"
+            className="group relative flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl border border-white/10 bg-[#171513] p-7 text-[#F6F1E7] sm:min-h-[440px] sm:p-9"
           >
             <Image
               src="/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg"
               alt="Punjab Bhangra Crew in traditional wedding celebration attire"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover opacity-75 transition-transform duration-700 group-hover:scale-105"
+              className="object-cover opacity-70 transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/45 to-transparent" />
             <div className="relative z-10">
               <p className="eyebrow text-[#C8A45D]">Weddings &amp; Baraats</p>
               <h2 className="mt-2 font-editorial text-3xl sm:text-4xl">
@@ -224,19 +224,19 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 7. Featured Authentic Gallery (Warm Stone #E7DFD1) */}
-      <section className="bg-[#E7DFD1] py-16 text-[#1A1816] sm:py-24">
+      {/* 7. Featured Authentic Gallery (#171513) */}
+      <section className="border-y border-white/10 bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow text-[#5B1824]">Authentic Archive</p>
-              <h2 className="display-section mt-2 text-[#1A1816]">
+              <p className="eyebrow text-[#C8A45D]">Authentic Archive</p>
+              <h2 className="display-section mt-2 text-[#F6F1E7]">
                 Moments from Recent Performances
               </h2>
             </div>
             <Link
               href="/gallery"
-              className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#5B1824] hover:underline"
+              className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D] hover:underline"
             >
               Open Full Gallery
               <ArrowUpRight className="h-4 w-4" />
@@ -248,7 +248,7 @@ export default async function HomePage() {
               <Link
                 key={item.id}
                 href="/gallery"
-                className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#1A1816]/10 bg-[#F6F1E7]"
+                className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 bg-[#0E0D0C]"
               >
                 <Image
                   src={item.src}
@@ -257,7 +257,7 @@ export default async function HomePage() {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C]/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C]/85 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4 text-[#F6F1E7]">
                   <p className="text-[11px] uppercase tracking-[0.16em] text-[#C8A45D]">
                     {item.location}
@@ -270,7 +270,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 8. UK Coverage + Host Reflections (Obsidian Black #0E0D0C) */}
+      {/* 8. UK Coverage + Host Reflections (#0E0D0C) */}
       <section className="bg-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -328,14 +328,14 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 9. FAQs (Alabaster Ivory #F6F1E7) */}
-      <section className="bg-[#F6F1E7] py-16 text-[#1A1816] sm:py-24">
+      {/* 9. FAQs (#171513) */}
+      <section className="border-t border-white/10 bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-10">
-          <p className="eyebrow text-[#5B1824]">Before You Book</p>
-          <h2 className="display-section mt-2 mb-8 text-[#1A1816]">
+          <p className="eyebrow text-[#C8A45D]">Before You Book</p>
+          <h2 className="display-section mt-2 mb-8 text-[#F6F1E7]">
             Frequently Asked Questions
           </h2>
-          <FAQAccordion items={faqs} theme="ivory" />
+          <FAQAccordion items={faqs} theme="dark" />
         </div>
       </section>
 

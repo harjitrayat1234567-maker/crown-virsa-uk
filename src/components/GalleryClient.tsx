@@ -66,7 +66,7 @@ export function GalleryClient({ items }: { items: GalleryItem[] }) {
               className={`min-h-[42px] rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
                 active
                   ? "border-[#252525] bg-[#252525] text-[#FAF7F0]"
-                  : "border-[#252525]/15 bg-[#F5F0E7] text-[#252525] hover:border-[#722F37]"
+                  : "border-white/15 bg-[#171513] text-[#F6F1E7] hover:border-[#722F37]"
               }`}
             >
               {label}
@@ -86,7 +86,7 @@ export function GalleryClient({ items }: { items: GalleryItem[] }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.3 }}
             onClick={() => setLightboxIdx(idx)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-[#252525]/10 bg-[#EDE5D8] text-left editorial-shadow"
+            className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-white/10 bg-[#171513] text-left editorial-shadow"
           >
             <div
               className={`relative w-full overflow-hidden ${
@@ -105,7 +105,7 @@ export function GalleryClient({ items }: { items: GalleryItem[] }) {
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#252525]/80 via-transparent to-transparent opacity-85" />
-              <span className="absolute top-3.5 right-3.5 flex h-9 w-9 items-center justify-center rounded-full bg-[#FAF7F0]/85 text-[#252525] opacity-0 transition-opacity group-hover:opacity-100">
+              <span className="absolute top-3.5 right-3.5 flex h-9 w-9 items-center justify-center rounded-full bg-[#0E0D0C]/85 text-[#F6F1E7] opacity-0 transition-opacity group-hover:opacity-100">
                 <Maximize2 className="h-4 w-4" />
               </span>
               <div className="absolute inset-x-0 bottom-0 p-4 text-[#FAF7F0]">

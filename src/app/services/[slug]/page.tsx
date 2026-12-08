@@ -60,28 +60,28 @@ export default async function ServicePage({
 
   const serviceVideoMap: Record<string, { src: string; poster: string }> = {
     "dhol-players": {
-      src: "/videos/flow/flow-dhol-players.mp4",
-      poster: "/images/service-dhol.jpg",
+      src: "/videos/authentic/performance-2.mp4",
+      poster: "/images/video-thumbs/2.jpg",
     },
     "bhangra-performances": {
-      src: "/videos/flow/flow-bhangra-performances.mp4",
+      src: "/videos/authentic/performance-1.mp4",
       poster: "/images/authentic/c064c5e8-970a-46f3-ad0f-ea8c61e63725.jpg",
     },
     "bhangra-workshops": {
-      src: "/videos/flow/flow-bhangra-workshops.mp4",
-      poster: "/images/service-workshops.jpg",
+      src: "/videos/authentic/performance-4.mp4",
+      poster: "/images/video-thumbs/4.jpg",
     },
     "band-baja": {
-      src: "/videos/flow/flow-band-baja.mp4",
-      poster: "/images/service-band-baja.jpg",
+      src: "/videos/authentic/performance-3.mp4",
+      poster: "/images/video-thumbs/3.jpg",
     },
     "bhangra-classes": {
-      src: "/videos/flow/flow-bhangra-classes.mp4",
-      poster: "/images/service-classes.jpg",
+      src: "/videos/authentic/performance-1.mp4",
+      poster: "/images/video-thumbs/1.jpg",
     },
     "live-singing": {
-      src: "/videos/flow/flow-live-singing.mp4",
-      poster: "/images/service-singing.jpg",
+      src: "/videos/authentic/performance-2.mp4",
+      poster: "/images/video-thumbs/2.jpg",
     },
   };
 
@@ -108,14 +108,14 @@ export default async function ServicePage({
       />
 
       {/* Editorial Split Hero (#FAF7F0) */}
-      <section className="bg-[#FAF7F0] pt-28 pb-16 text-[#252525] sm:pt-32 sm:pb-20">
+      <section className="bg-[#0E0D0C] pt-28 pb-16 text-[#F6F1E7] sm:pt-32 sm:pb-20">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
           <div className="lg:col-span-6">
             <p className="eyebrow">Punjab Bhangra Crew &bull; UK Service</p>
-            <h1 className="display-hero mt-3 text-[#252525]">
+            <h1 className="display-hero mt-3 text-[#F6F1E7]">
               {service.title}
             </h1>
-            <p className="mt-5 text-base leading-relaxed text-[#625D55] sm:text-lg">
+            <p className="mt-5 text-base leading-relaxed text-[#F6F1E7]/75 sm:text-lg">
               {service.intro}
             </p>
             <div className="mt-8 flex flex-wrap gap-3.5">
@@ -128,16 +128,16 @@ export default async function ServicePage({
               </Link>
               <a
                 href={telHref}
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#B39765] bg-[#F5F0E7] px-6 py-3 text-xs font-semibold text-[#252525] hover:border-[#722F37]"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#C8A45D] bg-[#171513] px-6 py-3 text-xs font-semibold text-[#F6F1E7] hover:border-[#722F37]"
               >
-                <Phone className="h-3.5 w-3.5 text-[#722F37]" />
+                <Phone className="h-3.5 w-3.5 text-[#C8A45D]" />
                 {store.settings.phone}
               </a>
             </div>
           </div>
 
           <div className="lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#B39765]/30 bg-[#EDE5D8] editorial-shadow">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#C8A45D]/30 bg-[#171513] editorial-shadow">
               <Image
                 src={service.heroImage}
                 alt={service.heroAlt}
@@ -152,29 +152,29 @@ export default async function ServicePage({
       </section>
 
       {/* Detailed Service Content & Suitable Occasions (#F5F0E7) */}
-      <section className="bg-[#F5F0E7] py-16 text-[#252525] sm:py-24">
+      <section className="bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-10">
           <div className="lg:col-span-7">
             <Reveal>
               <p className="eyebrow">About This Service</p>
-              <h2 className="display-section mt-3 text-[#252525]">
+              <h2 className="display-section mt-3 text-[#F6F1E7]">
                 {service.tagline}
               </h2>
-              <div className="mt-6 space-y-4 text-base leading-relaxed text-[#625D55]">
+              <div className="mt-6 space-y-4 text-base leading-relaxed text-[#F6F1E7]/75">
                 {service.description.map((para) => (
                   <p key={para}>{para}</p>
                 ))}
               </div>
 
-              <div className="mt-10 border-t border-[#252525]/15 pt-8">
+              <div className="mt-10 border-t border-white/15 pt-8">
                 <p className="eyebrow">Customer Benefits &amp; Standards</p>
                 <ul className="mt-4 space-y-3">
                   {service.whatToExpect.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-3 text-sm text-[#252525] sm:text-base"
+                      className="flex items-start gap-3 text-sm text-[#F6F1E7] sm:text-base"
                     >
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#722F37]" />
+                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#C8A45D]" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -184,13 +184,13 @@ export default async function ServicePage({
           </div>
 
           <div className="lg:col-span-5">
-            <div className="rounded-2xl border border-[#252525]/10 bg-[#FAF7F0] p-7 editorial-shadow">
+            <div className="rounded-2xl border border-white/10 bg-[#0E0D0C] p-7 editorial-shadow">
               <p className="eyebrow">Suitable Event Types</p>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#252525]">
+              <ul className="mt-4 space-y-2.5 text-sm text-[#F6F1E7]">
                 {service.suitableEvents.map((ev) => (
                   <li
                     key={ev}
-                    className="border-b border-[#252525]/10 pb-2.5 last:border-0"
+                    className="border-b border-white/10 pb-2.5 last:border-0"
                   >
                     {ev}
                   </li>
@@ -202,12 +202,12 @@ export default async function ServicePage({
                 {service.performanceOptions.map((opt) => (
                   <div
                     key={opt.title}
-                    className="rounded-xl border border-[#B39765]/25 bg-[#F5F0E7] p-4"
+                    className="rounded-xl border border-[#C8A45D]/25 bg-[#171513] p-4"
                   >
-                    <p className="font-editorial text-xl text-[#252525]">
+                    <p className="font-editorial text-xl text-[#F6F1E7]">
                       {opt.title}
                     </p>
-                    <p className="mt-1 text-xs leading-relaxed text-[#625D55]">
+                    <p className="mt-1 text-xs leading-relaxed text-[#F6F1E7]/75">
                       {opt.detail}
                     </p>
                   </div>
@@ -219,15 +219,15 @@ export default async function ServicePage({
       </section>
 
       {/* Customisation Options & Booking Process (#FAF7F0) */}
-      <section className="bg-[#FAF7F0] py-16 text-[#252525] sm:py-24">
+      <section className="bg-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <p className="eyebrow">Tailored Quotations</p>
-              <h2 className="display-section mt-2 text-[#252525]">
+              <h2 className="display-section mt-2 text-[#F6F1E7]">
                 Customisation &amp; Booking Process
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-[#625D55] sm:text-base">
+              <p className="mt-4 text-sm leading-relaxed text-[#F6F1E7]/75 sm:text-base">
                 Every event has its own schedule, venue layout, and guest
                 profile. Final availability, cast size, duration, and pricing in
                 GBP are confirmed directly with you after reviewing your event
@@ -238,16 +238,16 @@ export default async function ServicePage({
                 {service.packages.map((pkg) => (
                   <div
                     key={pkg.id}
-                    className="flex flex-col justify-between rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-5"
+                    className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#171513] p-5"
                   >
                     <div>
-                      <h3 className="font-editorial text-2xl text-[#252525]">
+                      <h3 className="font-editorial text-2xl text-[#F6F1E7]">
                         {pkg.name}
                       </h3>
-                      <p className="mt-2 text-xs leading-relaxed text-[#625D55]">
+                      <p className="mt-2 text-xs leading-relaxed text-[#F6F1E7]/75">
                         {pkg.summary}
                       </p>
-                      <ul className="mt-4 space-y-1.5 border-t border-[#252525]/10 pt-3 text-xs text-[#252525]">
+                      <ul className="mt-4 space-y-1.5 border-t border-white/10 pt-3 text-xs text-[#F6F1E7]">
                         {pkg.includes.map((inc) => (
                           <li key={inc}>&bull; {inc}</li>
                         ))}
@@ -255,7 +255,7 @@ export default async function ServicePage({
                     </div>
                     <Link
                       href={`/book?service=${service.slug}`}
-                      className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-[#722F37] hover:underline"
+                      className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-[#C8A45D] hover:underline"
                     >
                       Request Quote
                       <ArrowUpRight className="h-3.5 w-3.5" />
@@ -268,7 +268,7 @@ export default async function ServicePage({
             {serviceVideo && (
               <div className="lg:col-span-5">
                 <p className="eyebrow mb-3">Service Video Preview</p>
-                <div className="overflow-hidden rounded-2xl border border-[#B39765]/30 bg-[#1A1816] editorial-shadow">
+                <div className="overflow-hidden rounded-2xl border border-[#C8A45D]/30 bg-[#1A1816] editorial-shadow">
                   <video
                     src={serviceVideo.src}
                     poster={serviceVideo.poster}
@@ -285,7 +285,7 @@ export default async function ServicePage({
       </section>
 
       {/* Relevant Photography & FAQs (#EDE5D8) */}
-      <section className="bg-[#EDE5D8] py-16 text-[#252525] sm:py-24">
+      <section className="bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-10">
           {serviceGallery.length > 0 && (
             <div className="mb-14">
@@ -294,7 +294,7 @@ export default async function ServicePage({
                 {serviceGallery.slice(0, 4).map((g) => (
                   <div
                     key={g.id}
-                    className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#252525]/10"
+                    className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-white/10"
                   >
                     <Image
                       src={g.src}
@@ -310,18 +310,18 @@ export default async function ServicePage({
           )}
 
           <p className="eyebrow">Service Questions</p>
-          <h2 className="display-section mt-2 mb-8 text-[#252525]">
+          <h2 className="display-section mt-2 mb-8 text-[#F6F1E7]">
             {service.shortTitle} FAQs
           </h2>
-          <FAQAccordion items={service.faqs} theme="ivory" />
+          <FAQAccordion items={service.faqs} theme="dark" />
         </div>
       </section>
 
       {/* Related Services (#FAF7F0) */}
-      <section className="bg-[#FAF7F0] py-16 text-[#252525]">
+      <section className="bg-[#0E0D0C] py-16 text-[#F6F1E7]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <p className="eyebrow">Combine With</p>
-          <h2 className="display-section mt-2 text-[#252525]">
+          <h2 className="display-section mt-2 text-[#F6F1E7]">
             Related Entertainment Services
           </h2>
           <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -329,7 +329,7 @@ export default async function ServicePage({
               <Link
                 key={rel.slug}
                 href={`/services/${rel.slug}`}
-                className="group overflow-hidden rounded-2xl border border-[#252525]/10 bg-[#F5F0E7] transition-colors hover:border-[#B39765]"
+                className="group overflow-hidden rounded-2xl border border-white/10 bg-[#171513] transition-colors hover:border-[#C8A45D]"
               >
                 <div className="relative aspect-[3/2]">
                   <Image
@@ -341,10 +341,10 @@ export default async function ServicePage({
                   />
                 </div>
                 <div className="p-5">
-                  <p className="font-editorial text-2xl text-[#252525] group-hover:text-[#722F37]">
+                  <p className="font-editorial text-2xl text-[#F6F1E7] group-hover:text-[#C8A45D]">
                     {rel.title}
                   </p>
-                  <p className="mt-1.5 text-xs text-[#625D55]">
+                  <p className="mt-1.5 text-xs text-[#F6F1E7]/75">
                     {rel.tagline}
                   </p>
                 </div>

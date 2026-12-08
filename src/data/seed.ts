@@ -33,7 +33,7 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Dhol Players",
       tagline:
         "Commanding acoustic percussion for wedding entrances, Baraats, receptions and cultural events",
-      heroImage: "/images/service-dhol.jpg",
+      heroImage: "/images/authentic/8c3ff814-2a68-4d2f-894d-fcd3ce2a06d4.jpg",
       heroAlt:
         "Punjabi dhol player performing in tailored traditional attire at a UK evening celebration",
       intro:
@@ -144,7 +144,7 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Bhangra Classes",
       tagline:
         "Welcoming, technique-led Bhangra tuition for beginners, wedding parties, and community groups",
-      heroImage: "/images/service-classes.jpg",
+      heroImage: "/images/authentic/29a81c23-c42d-45e5-ba87-f78731b8832f.jpg",
       heroAlt:
         "Participants learning Bhangra dance steps in a sunlit contemporary UK dance studio",
       intro:
@@ -253,7 +253,7 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Live Singing",
       tagline:
         "Soulful Punjabi, Sufi, folk, and celebratory vocals tailored to your event atmosphere",
-      heroImage: "/images/service-singing.jpg",
+      heroImage: "/images/authentic/a96c02ae-8081-45d9-8038-67eb6b7f2400.jpg",
       heroAlt:
         "Punjabi vocalist singing on an intimate warmly lit stage with live acoustic accompaniment",
       intro:
@@ -473,7 +473,7 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Bhangra Workshops",
       tagline:
         "Interactive team-building, cultural awareness, and educational Bhangra workshops",
-      heroImage: "/images/service-workshops.jpg",
+      heroImage: "/images/authentic/e2a5042a-795c-43e1-94fd-2b79e3b85300.jpg",
       heroAlt:
         "Diverse corporate team participating joyfully in an interactive Bhangra workshop",
       intro:
@@ -583,7 +583,7 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Band Baja",
       tagline:
         "Festive brass, ceremonial dhol, and joyous Baraat processions across the United Kingdom",
-      heroImage: "/images/service-band-baja.jpg",
+      heroImage: "/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg",
       heroAlt:
         "Traditional Band Baja brass musicians and dhol players leading a wedding Baraat outside a British manor house",
       intro:
@@ -968,7 +968,7 @@ export const INITIAL_STORE: SiteStore = {
       title: "Dhol Entrance (Editorial Visual)",
       category: "Dhol Performances",
       mediaType: "image",
-      src: "/images/service-dhol.jpg",
+      src: "/images/authentic/8c3ff814-2a68-4d2f-894d-fcd3ce2a06d4.jpg",
       alt: "Promotional editorial visual of a Punjabi dhol performer in black velvet bandhgala",
       location: "UK Editorial Visual",
       aspect: "tall",
@@ -979,7 +979,7 @@ export const INITIAL_STORE: SiteStore = {
       title: "Corporate Workshop (Editorial Visual)",
       category: "Workshops",
       mediaType: "image",
-      src: "/images/service-workshops.jpg",
+      src: "/images/authentic/e2a5042a-795c-43e1-94fd-2b79e3b85300.jpg",
       alt: "Promotional editorial visual of an interactive corporate Bhangra workshop",
       location: "UK Editorial Visual",
       aspect: "square",
@@ -990,7 +990,7 @@ export const INITIAL_STORE: SiteStore = {
       title: "Live Vocal Showcase (Editorial Visual)",
       category: "Live Singing",
       mediaType: "image",
-      src: "/images/service-singing.jpg",
+      src: "/images/authentic/a96c02ae-8081-45d9-8038-67eb6b7f2400.jpg",
       alt: "Promotional editorial visual of a Punjabi live vocalist on stage",
       location: "UK Editorial Visual",
       aspect: "tall",
@@ -1001,7 +1001,7 @@ export const INITIAL_STORE: SiteStore = {
       title: "Manor Baraat & Band Baja (Editorial Visual)",
       category: "Band Baja",
       mediaType: "image",
-      src: "/images/service-band-baja.jpg",
+      src: "/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg",
       alt: "Promotional editorial visual of traditional Band Baja outside an English manor",
       location: "UK Editorial Visual",
       aspect: "wide",

@@ -20,21 +20,21 @@ export default async function AboutPage() {
 
   return (
     <>
-      <section className="bg-[#FAF7F0] pt-28 pb-16 text-[#252525] sm:pt-32 sm:pb-20">
+      <section className="bg-[#0E0D0C] pt-28 pb-16 text-[#F6F1E7] sm:pt-32 sm:pb-20">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
           <div className="lg:col-span-6">
             <p className="eyebrow">Punjab to the UK Stage</p>
-            <h1 className="display-hero mt-3 text-[#252525]">
+            <h1 className="display-hero mt-3 text-[#F6F1E7]">
               {settings.brandIntroTitle}
             </h1>
-            <p className="mt-5 text-base leading-relaxed text-[#625D55]">
+            <p className="mt-5 text-base leading-relaxed text-[#F6F1E7]/75">
               {settings.brandIntroBody}
             </p>
-            <div className="mt-7 rounded-2xl border border-[#B39765]/30 bg-[#F5F0E7] p-6">
-              <p className="font-editorial text-2xl text-[#252525]">
+            <div className="mt-7 rounded-2xl border border-[#C8A45D]/30 bg-[#171513] p-6">
+              <p className="font-editorial text-2xl text-[#F6F1E7]">
                 {settings.founderName}
               </p>
-              <p className="mt-2 text-sm leading-relaxed text-[#625D55]">
+              <p className="mt-2 text-sm leading-relaxed text-[#F6F1E7]/75">
                 Residing in the United Kingdom with roots in Punjab, Bharat,{" "}
                 {settings.founderName} leads Punjab Bhangra Crew with an emphasis
                 on collective rhythm, disciplined formations, traditional attire,
@@ -44,7 +44,7 @@ export default async function AboutPage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#B39765]/30 editorial-shadow">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#C8A45D]/30 editorial-shadow">
               <Image
                 src="/images/authentic/c064c5e8-970a-46f3-ad0f-ea8c61e63725.jpg"
                 alt="Punjab Bhangra Crew dancers gathered together after a UK performance"
@@ -58,10 +58,10 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-[#F5F0E7] py-16 text-[#252525] sm:py-24">
+      <section className="bg-[#171513] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <p className="eyebrow">Our Approach</p>
-          <h2 className="display-section mt-2 text-[#252525]">
+          <h2 className="display-section mt-2 text-[#F6F1E7]">
             Built Around Movement, Music &amp; Community
           </h2>
 
@@ -82,12 +82,12 @@ export default async function AboutPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl border border-[#252525]/10 bg-[#FAF7F0] p-7"
+                className="rounded-2xl border border-white/10 bg-[#0E0D0C] p-7"
               >
-                <h3 className="font-editorial text-2xl text-[#252525]">
+                <h3 className="font-editorial text-2xl text-[#F6F1E7]">
                   {item.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#625D55]">
+                <p className="mt-3 text-sm leading-relaxed text-[#F6F1E7]/75">
                   {item.body}
                 </p>
               </div>
