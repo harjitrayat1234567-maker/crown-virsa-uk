@@ -11,40 +11,40 @@ interface FooterProps {
 
 export function Footer({ settings, services, locations }: FooterProps) {
   return (
-    <footer className="border-t border-[#D4AF37]/25 bg-[#0B0B0D] text-[#F8F5EE]">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-10 lg:py-20">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+    <footer className="bg-[#0E0D0C] px-3 pt-10 pb-24 text-[#F6F1E7] sm:px-6 lg:px-10 lg:pb-12">
+      <div className="mx-auto max-w-7xl rounded-[2rem] border border-white/12 bg-white/[0.04] p-7 shadow-[0_24px_70px_rgba(0,0,0,0.45)] backdrop-blur-2xl sm:p-10 lg:p-14">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <div className="flex items-center gap-3">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#D4AF37]/60 bg-[#681D2C]/40 font-editorial text-lg font-semibold text-[#D4AF37]">
+              <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#C8A45D]/60 bg-[#5B1824]/45 font-editorial text-lg font-semibold text-[#C8A45D]">
                 CV
               </span>
               <div>
-                <p className="font-editorial text-2xl text-[#F8F5EE]">
+                <p className="font-editorial text-2xl text-[#F6F1E7]">
                   {settings.brandName}
                 </p>
-                <p className="text-[11px] uppercase tracking-[0.22em] text-[#D4AF37]">
+                <p className="text-[11px] uppercase tracking-[0.22em] text-[#C8A45D]">
                   {settings.tagline}
                 </p>
               </div>
             </div>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#F8F5EE]/70">
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#F6F1E7]/70">
               Delivering distinguished Punjabi live entertainment, dhol
               percussion, Bhangra showcases, and corporate workshops across the
               United Kingdom.
             </p>
-            <div className="mt-6 space-y-2.5 text-sm text-[#F8F5EE]/80">
+            <div className="mt-6 space-y-2.5 text-sm text-[#F6F1E7]/80">
               <p className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#D4AF37]" />
+                <Phone className="h-4 w-4 shrink-0 text-[#C8A45D]" />
                 <span>{settings.phone}</span>
               </p>
               <p className="flex items-center gap-2.5">
-                <Mail className="h-4 w-4 shrink-0 text-[#D4AF37]" />
+                <Mail className="h-4 w-4 shrink-0 text-[#C8A45D]" />
                 <span>{settings.email}</span>
               </p>
               <p className="flex items-center gap-2.5">
-                <MapPin className="h-4 w-4 shrink-0 text-[#D4AF37]" />
+                <MapPin className="h-4 w-4 shrink-0 text-[#C8A45D]" />
                 <span>{settings.officeAddress}</span>
               </p>
             </div>
@@ -52,13 +52,13 @@ export function Footer({ settings, services, locations }: FooterProps) {
 
           {/* Services Links */}
           <div className="lg:col-span-3">
-            <p className="eyebrow text-[#D4AF37]">Entertainment Services</p>
-            <ul className="mt-5 space-y-2.5 text-sm text-[#F8F5EE]/75">
+            <p className="eyebrow text-[#C8A45D]">Entertainment Services</p>
+            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
               {services.map((srv) => (
                 <li key={srv.slug}>
                   <Link
                     href={`/services/${srv.slug}`}
-                    className="inline-flex items-center gap-1 transition-colors hover:text-[#D4AF37]"
+                    className="inline-flex items-center gap-1 transition-colors hover:text-[#C8A45D]"
                   >
                     {srv.title}
                   </Link>
@@ -69,40 +69,40 @@ export function Footer({ settings, services, locations }: FooterProps) {
 
           {/* Agency & UK Coverage */}
           <div className="lg:col-span-2">
-            <p className="eyebrow text-[#D4AF37]">Agency</p>
-            <ul className="mt-5 space-y-2.5 text-sm text-[#F8F5EE]/75">
+            <p className="eyebrow text-[#C8A45D]">Agency</p>
+            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
               <li>
-                <Link href="/corporate-events" className="hover:text-[#D4AF37]">
+                <Link href="/corporate-events" className="hover:text-[#C8A45D]">
                   Corporate Events
                 </Link>
               </li>
               <li>
-                <Link href="/weddings" className="hover:text-[#D4AF37]">
+                <Link href="/weddings" className="hover:text-[#C8A45D]">
                   Luxury Weddings
                 </Link>
               </li>
               <li>
-                <Link href="/gallery" className="hover:text-[#D4AF37]">
+                <Link href="/gallery" className="hover:text-[#C8A45D]">
                   Performance Gallery
                 </Link>
               </li>
               <li>
-                <Link href="/locations" className="hover:text-[#D4AF37]">
+                <Link href="/locations" className="hover:text-[#C8A45D]">
                   UK Coverage
                 </Link>
               </li>
               <li>
-                <Link href="/journal" className="hover:text-[#D4AF37]">
+                <Link href="/journal" className="hover:text-[#C8A45D]">
                   Journal
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-[#D4AF37]">
+                <Link href="/about" className="hover:text-[#C8A45D]">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-[#D4AF37]">
+                <Link href="/contact" className="hover:text-[#C8A45D]">
                   Contact
                 </Link>
               </li>
@@ -111,29 +111,29 @@ export function Footer({ settings, services, locations }: FooterProps) {
 
           {/* Booking & Locations */}
           <div className="lg:col-span-3">
-            <p className="eyebrow text-[#D4AF37]">Verified UK Cities</p>
+            <p className="eyebrow text-[#C8A45D]">Verified UK Cities</p>
             <div className="mt-5 flex flex-wrap gap-2">
               {locations.slice(0, 8).map((loc) => (
                 <Link
                   key={loc.slug}
                   href={`/locations/${loc.slug}`}
-                  className="rounded-full border border-white/15 px-3 py-1 text-xs text-[#F8F5EE]/75 transition-colors hover:border-[#D4AF37] hover:text-[#D4AF37]"
+                  className="rounded-full border border-white/15 bg-white/[0.03] px-3 py-1 text-xs text-[#F6F1E7]/75 transition-colors hover:border-[#C8A45D] hover:text-[#C8A45D]"
                 >
                   {loc.city}
                 </Link>
               ))}
             </div>
-            <div className="mt-7 rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-4">
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#D4AF37]">
+            <div className="mt-6 rounded-2xl border border-[#C8A45D]/25 bg-white/[0.04] p-4 backdrop-blur-md">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
                 <ShieldCheck className="h-4 w-4" />
                 UK Standards
               </div>
-              <p className="mt-2 text-xs leading-relaxed text-[#F8F5EE]/65">
+              <p className="mt-2 text-xs leading-relaxed text-[#F6F1E7]/65">
                 {settings.insuranceNote}
               </p>
               <Link
                 href="/book"
-                className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#D4AF37] hover:underline"
+                className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D] hover:underline"
               >
                 Start Booking Enquiry
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -142,31 +142,83 @@ export function Footer({ settings, services, locations }: FooterProps) {
           </div>
         </div>
 
-        {/* Bottom Legal & Compliance Bar */}
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs text-[#F8F5EE]/55 md:flex-row md:items-center">
+        {/* Bottom Legal, Social Logos & Credit Bar */}
+        <div className="mt-12 flex flex-col gap-6 border-t border-white/10 pt-8 text-xs text-[#F6F1E7]/60 lg:flex-row lg:items-center lg:justify-between">
           <div className="space-y-1">
             <p>
               © {new Date().getFullYear()} {settings.brandName}. All rights
               reserved. United Kingdom.
             </p>
-            <p>{settings.companyRegistrationNote}</p>
+            <p className="text-[#F6F1E7]/50">
+              {settings.companyRegistrationNote}
+            </p>
+            <p className="pt-1 font-medium text-[#C8A45D]">
+              Created by coderwithcloud
+            </p>
           </div>
+
           <div className="flex flex-wrap items-center gap-5">
-            <Link href="/privacy-policy" className="hover:text-[#D4AF37]">
+            <Link href="/privacy-policy" className="hover:text-[#C8A45D]">
               Privacy Policy
             </Link>
-            <Link href="/cookie-policy" className="hover:text-[#D4AF37]">
+            <Link href="/cookie-policy" className="hover:text-[#C8A45D]">
               Cookie Policy
             </Link>
-            <Link href="/terms" className="hover:text-[#D4AF37]">
-              Terms &amp; Conditions
+            <Link href="/terms" className="hover:text-[#C8A45D]">
+              Terms
             </Link>
-            <Link href="/booking-policy" className="hover:text-[#D4AF37]">
-              Booking &amp; Cancellation Policy
+            <Link href="/booking-policy" className="hover:text-[#C8A45D]">
+              Booking Policy
             </Link>
-            <Link href="/admin" className="text-[#D4AF37]/80 hover:text-[#D4AF37]">
-              Admin Portal
+            <Link href="/admin" className="text-[#C8A45D]/85 hover:text-[#C8A45D]">
+              Admin
             </Link>
+
+            {/* Instagram & Facebook Logos */}
+            <div className="flex items-center gap-2.5 pl-1">
+              <a
+                href={settings.instagramUrl || "https://instagram.com"}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Crown & Virsa on Instagram"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-[#F6F1E7] transition-all hover:border-[#C8A45D] hover:text-[#C8A45D]"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-4 w-4"
+                  aria-hidden="true"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Crown & Virsa on Facebook"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-[#F6F1E7] transition-all hover:border-[#C8A45D] hover:text-[#C8A45D]"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-4 w-4"
+                  aria-hidden="true"
+                >
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+            </div>
           </div>
         </div>
       </div>

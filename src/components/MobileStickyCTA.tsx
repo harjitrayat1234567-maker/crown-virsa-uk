@@ -12,14 +12,16 @@ export function MobileStickyCTA() {
   }
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[#D4AF37]/30 bg-[#0B0B0D]/95 px-4 pt-3 pb-safe backdrop-blur-lg lg:hidden">
-      <Link
-        href="/book"
-        className="flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full bg-[#D4AF37] px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#0B0B0D] shadow-lg"
-      >
-        <CalendarCheck className="h-4 w-4" />
-        Book Your Event — Request Quote
-      </Link>
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 px-4 pb-safe lg:hidden">
+      <div className="pointer-events-auto mx-auto max-w-md rounded-full border border-[#C8A45D]/40 bg-[#141210]/85 p-1.5 shadow-[0_14px_35px_rgba(0,0,0,0.55)] backdrop-blur-2xl">
+        <Link
+          href="/book"
+          className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#C8A45D] px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0E0D0C]"
+        >
+          <CalendarCheck className="h-4 w-4" />
+          Book Your Event — Get Quote
+        </Link>
+      </div>
     </div>
   );
 }

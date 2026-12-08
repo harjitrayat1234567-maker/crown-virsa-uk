@@ -108,7 +108,7 @@ export default async function RootLayout({
       lang="en-GB"
       className={`${cormorant.variable} ${manrope.variable}`}
     >
-      <body className="min-h-screen bg-[#0B0B0D] text-[#F8F5EE] antialiased selection:bg-[#D4AF37] selection:text-[#0B0B0D]">
+      <body className="min-h-screen bg-[#0E0D0C] text-[#F6F1E7] antialiased selection:bg-[#C8A45D] selection:text-[#0E0D0C]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

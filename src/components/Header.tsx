@@ -21,7 +21,7 @@ export function Header({ brandName, services }: HeaderProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 36);
+    const onScroll = () => setScrolled(window.scrollY > 28);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -33,11 +33,7 @@ export function Header({ brandName, services }: HeaderProps) {
   }, [pathname]);
 
   useEffect(() => {
-    if (mobileOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
     };
@@ -46,10 +42,10 @@ export function Header({ brandName, services }: HeaderProps) {
   const navItems = [
     { label: "Home", href: "/" },
     { label: "Our Services", href: "/services/dhol-players", hasMega: true },
-    { label: "Corporate Events", href: "/corporate-events" },
+    { label: "Corporate", href: "/corporate-events" },
     { label: "Weddings", href: "/weddings" },
     { label: "Gallery", href: "/gallery" },
-    { label: "About Us", href: "/about" },
+    { label: "About", href: "/about" },
     { label: "Contact", href: "/contact" },
   ];
 
@@ -57,26 +53,28 @@ export function Header({ brandName, services }: HeaderProps) {
     <>
       <header
         onMouseLeave={() => setMegaOpen(false)}
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-          scrolled || megaOpen
-            ? "bg-[#0B0B0D]/90 backdrop-blur-xl border-b border-[#D4AF37]/20 shadow-[0_12px_40px_rgba(0,0,0,0.45)]"
-            : "bg-[#0B0B0D]/35 backdrop-blur-md border-b border-white/10"
-        }`}
+        className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4"
       >
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-10">
+        <div
+          className={`mx-auto flex h-16 max-w-7xl items-center justify-between rounded-full border px-4 transition-all duration-500 sm:h-[68px] sm:px-6 ${
+            scrolled || megaOpen
+              ? "border-[#C8A45D]/35 bg-[#141210]/85 shadow-[0_18px_45px_rgba(0,0,0,0.48)] backdrop-blur-2xl"
+              : "border-white/15 bg-[#141210]/50 shadow-[0_10px_30px_rgba(0,0,0,0.28)] backdrop-blur-xl"
+          }`}
+        >
           {/* Brand Mark */}
           <Link
             href="/"
             className="group flex items-center gap-3 focus:outline-none"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#D4AF37]/60 bg-[#681D2C]/40 font-editorial text-lg font-semibold tracking-wider text-[#D4AF37] transition-colors group-hover:border-[#D4AF37]">
+            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#C8A45D]/60 bg-[#5B1824]/50 font-editorial text-base font-semibold tracking-wider text-[#C8A45D] transition-colors group-hover:border-[#C8A45D] sm:h-10 sm:w-10">
               CV
             </span>
             <div className="flex flex-col">
-              <span className="font-editorial text-xl tracking-wide text-[#F8F5EE]">
+              <span className="font-editorial text-lg tracking-wide text-[#F6F1E7] sm:text-xl">
                 {brandName}
               </span>
-              <span className="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37]">
+              <span className="text-[9px] uppercase tracking-[0.26em] text-[#C8A45D]">
                 United Kingdom
               </span>
             </div>
@@ -85,7 +83,7 @@ export function Header({ brandName, services }: HeaderProps) {
           {/* Desktop Navigation */}
           <nav
             aria-label="Primary Navigation"
-            className="hidden items-center gap-6 lg:flex xl:gap-8"
+            className="hidden items-center gap-1 rounded-full border border-white/10 bg-white/[0.03] px-2 py-1 lg:flex"
           >
             {navItems.map((item) => {
               const isActive =
@@ -103,10 +101,10 @@ export function Header({ brandName, services }: HeaderProps) {
                     onMouseEnter={() => setMegaOpen(true)}
                     onClick={() => setMegaOpen((v) => !v)}
                     aria-expanded={megaOpen}
-                    className={`flex items-center gap-1.5 py-2 text-xs font-medium uppercase tracking-[0.16em] transition-colors ${
+                    className={`flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-all ${
                       isActive || megaOpen
-                        ? "text-[#D4AF37]"
-                        : "text-[#F8F5EE]/85 hover:text-[#D4AF37]"
+                        ? "bg-white/10 text-[#C8A45D]"
+                        : "text-[#F6F1E7]/85 hover:bg-white/5 hover:text-[#C8A45D]"
                     }`}
                   >
                     {item.label}
@@ -124,10 +122,10 @@ export function Header({ brandName, services }: HeaderProps) {
                   key={item.label}
                   href={item.href}
                   onMouseEnter={() => setMegaOpen(false)}
-                  className={`py-2 text-xs font-medium uppercase tracking-[0.16em] transition-colors ${
+                  className={`rounded-full px-3.5 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-all ${
                     isActive
-                      ? "text-[#D4AF37]"
-                      : "text-[#F8F5EE]/85 hover:text-[#D4AF37]"
+                      ? "bg-white/10 text-[#C8A45D]"
+                      : "text-[#F6F1E7]/85 hover:bg-white/5 hover:text-[#C8A45D]"
                   }`}
                 >
                   {item.label}
@@ -137,11 +135,11 @@ export function Header({ brandName, services }: HeaderProps) {
           </nav>
 
           {/* Desktop CTA + Mobile Menu Button */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2.5">
             <MagneticButton className="hidden lg:inline-block">
               <Link
                 href="/book"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#D4AF37] bg-[#D4AF37] px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#0B0B0D] transition-all hover:bg-[#e3c356]"
+                className="inline-flex min-h-[42px] items-center gap-2 rounded-full bg-[#C8A45D] px-5 py-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0E0D0C] transition-all hover:bg-[#dcc084]"
               >
                 Book Your Event
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -152,52 +150,52 @@ export function Header({ brandName, services }: HeaderProps) {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#D4AF37]/40 bg-white/5 text-[#F8F5EE] transition-colors hover:border-[#D4AF37] lg:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/10 text-[#F6F1E7] backdrop-blur-md transition-colors hover:border-[#C8A45D] lg:hidden"
             >
               <Menu className="h-5 w-5" />
             </button>
           </div>
         </div>
 
-        {/* Desktop Animated Services Mega Menu */}
+        {/* Desktop Glassy Rounded Services Mega Menu */}
         <AnimatePresence>
           {megaOpen && (
             <motion.div
-              initial={{ opacity: 0, y: -8 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-              className="hidden border-t border-[#D4AF37]/20 bg-[#0B0B0D]/95 backdrop-blur-2xl lg:block"
+              initial={{ opacity: 0, y: -10, scale: 0.99 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -8, scale: 0.99 }}
+              transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+              className="mx-auto mt-2.5 hidden max-w-7xl rounded-3xl border border-[#C8A45D]/25 bg-[#141210]/90 p-7 shadow-[0_28px_70px_rgba(0,0,0,0.6)] backdrop-blur-2xl lg:block"
             >
-              <div className="mx-auto grid max-w-7xl grid-cols-12 gap-8 px-10 py-8">
+              <div className="grid grid-cols-12 gap-8">
                 <div className="col-span-3 flex flex-col justify-between border-r border-white/10 pr-6">
                   <div>
-                    <p className="eyebrow text-[#D4AF37]">Our Disciplines</p>
-                    <h3 className="mt-3 font-editorial text-2xl text-[#F8F5EE]">
+                    <p className="eyebrow text-[#C8A45D]">Our Disciplines</p>
+                    <h3 className="mt-3 font-editorial text-2xl text-[#F6F1E7]">
                       Curated Punjabi Artistry for British Stages
                     </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-[#F8F5EE]/70">
-                      Every ensemble is rehearsed, insured, and tailored to your
-                      venue, dress code, and running order.
+                    <p className="mt-3 text-sm leading-relaxed text-[#F6F1E7]/70">
+                      Rehearsed, insured, and tailored to your venue, dress
+                      code, and running order.
                     </p>
                   </div>
                   <Link
                     href="/book"
-                    className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#D4AF37] hover:underline"
+                    className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#C8A45D] hover:underline"
                   >
-                    Request a Bespoke Proposal
+                    Request a Proposal
                     <ArrowUpRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
 
-                <div className="col-span-9 grid grid-cols-3 gap-4">
+                <div className="col-span-9 grid grid-cols-3 gap-3.5">
                   {services.map((srv) => (
                     <Link
                       key={srv.slug}
                       href={`/services/${srv.slug}`}
-                      className="group flex items-start gap-3.5 rounded-xl border border-white/10 bg-white/[0.02] p-3 transition-all hover:border-[#D4AF37]/50 hover:bg-white/[0.05]"
+                      className="group flex items-start gap-3.5 rounded-2xl border border-white/10 bg-white/[0.04] p-3 transition-all hover:border-[#C8A45D]/50 hover:bg-white/[0.08]"
                     >
-                      <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-lg border border-white/10">
+                      <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-xl border border-white/10">
                         <Image
                           src={srv.heroImage}
                           alt={srv.heroAlt}
@@ -207,10 +205,10 @@ export function Header({ brandName, services }: HeaderProps) {
                         />
                       </div>
                       <div className="min-w-0">
-                        <p className="font-editorial text-lg leading-tight text-[#F8F5EE] group-hover:text-[#D4AF37]">
+                        <p className="font-editorial text-lg leading-tight text-[#F6F1E7] group-hover:text-[#C8A45D]">
                           {srv.shortTitle}
                         </p>
-                        <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[#F8F5EE]/65">
+                        <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[#F6F1E7]/65">
                           {srv.tagline}
                         </p>
                       </div>
@@ -223,7 +221,7 @@ export function Header({ brandName, services }: HeaderProps) {
         </AnimatePresence>
       </header>
 
-      {/* Full-Screen Mobile Navigation Drawer */}
+      {/* Glassy Rounded Full-Screen Mobile Navigation Drawer */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -231,66 +229,80 @@ export function Header({ brandName, services }: HeaderProps) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-50 flex flex-col bg-[#0B0B0D] text-[#F8F5EE] lg:hidden"
+            className="fixed inset-0 z-50 flex flex-col bg-[#0E0D0C]/85 p-3 backdrop-blur-2xl lg:hidden"
             role="dialog"
             aria-modal="true"
             aria-label="Mobile Navigation"
           >
-            <div className="flex h-20 items-center justify-between border-b border-white/10 px-5">
-              <span className="font-editorial text-xl text-[#D4AF37]">
-                {brandName}
-              </span>
-              <button
-                type="button"
-                onClick={() => setMobileOpen(false)}
-                aria-label="Close navigation menu"
-                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[#D4AF37]/40 text-[#F8F5EE]"
-              >
-                <X className="h-5 w-5" />
-              </button>
-            </div>
-
-            <div className="flex-1 overflow-y-auto px-6 py-8">
-              <div className="space-y-2">
-                {navItems
-                  .filter((i) => !i.hasMega)
-                  .map((item) => (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      className="flex min-h-[48px] items-center justify-between border-b border-white/10 py-3 font-editorial text-2xl text-[#F8F5EE] hover:text-[#D4AF37]"
-                    >
-                      {item.label}
-                      <ArrowUpRight className="h-4 w-4 text-[#D4AF37]/70" />
-                    </Link>
-                  ))}
+            <div className="flex h-full flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#171513]/90 text-[#F6F1E7] shadow-2xl">
+              <div className="flex h-16 items-center justify-between border-b border-white/10 px-5">
+                <span className="font-editorial text-xl text-[#C8A45D]">
+                  {brandName}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setMobileOpen(false)}
+                  aria-label="Close navigation menu"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/5 text-[#F6F1E7]"
+                >
+                  <X className="h-5 w-5" />
+                </button>
               </div>
 
-              <div className="mt-8">
-                <p className="eyebrow text-[#D4AF37]">Entertainment Services</p>
-                <div className="mt-4 grid grid-cols-1 gap-2">
-                  {services.map((srv) => (
-                    <Link
-                      key={srv.slug}
-                      href={`/services/${srv.slug}`}
-                      className="flex min-h-[44px] items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2.5 text-sm text-[#F8F5EE]/90 hover:border-[#D4AF37]/50"
-                    >
-                      <span>{srv.title}</span>
-                      <ArrowUpRight className="h-3.5 w-3.5 text-[#D4AF37]" />
-                    </Link>
-                  ))}
+              <div className="flex-1 overflow-y-auto px-5 py-6">
+                <div className="space-y-1.5">
+                  {navItems
+                    .filter((i) => !i.hasMega)
+                    .map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        className="flex min-h-[48px] items-center justify-between rounded-2xl px-3.5 py-2.5 font-editorial text-2xl text-[#F6F1E7] transition-colors hover:bg-white/5 hover:text-[#C8A45D]"
+                      >
+                        {item.label}
+                        <ArrowUpRight className="h-4 w-4 text-[#C8A45D]/70" />
+                      </Link>
+                    ))}
+                </div>
+
+                <div className="mt-6 border-t border-white/10 pt-5">
+                  <p className="eyebrow px-2 text-[#C8A45D]">
+                    Entertainment Services
+                  </p>
+                  <div className="mt-3 flex gap-3 overflow-x-auto pb-2 no-scrollbar">
+                    {services.map((srv) => (
+                      <Link
+                        key={srv.slug}
+                        href={`/services/${srv.slug}`}
+                        className="flex w-44 shrink-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04]"
+                      >
+                        <div className="relative h-24 w-full">
+                          <Image
+                            src={srv.heroImage}
+                            alt={srv.heroAlt}
+                            fill
+                            sizes="176px"
+                            className="object-cover"
+                          />
+                        </div>
+                        <span className="p-3 font-editorial text-base text-[#F6F1E7]">
+                          {srv.shortTitle}
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
 
-            <div className="border-t border-white/10 p-5 pb-safe">
-              <Link
-                href="/book"
-                className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-[#D4AF37] px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0B0B0D]"
-              >
-                Book Your Event
-                <ArrowUpRight className="h-4 w-4" />
-              </Link>
+              <div className="border-t border-white/10 p-4 pb-safe">
+                <Link
+                  href="/book"
+                  className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-[#C8A45D] px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0E0D0C]"
+                >
+                  Book Your Event
+                  <ArrowUpRight className="h-4 w-4" />
+                </Link>
+              </div>
             </div>
           </motion.div>
         )}
