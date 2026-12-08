@@ -18,10 +18,10 @@ export default async function JournalPage() {
   const articles = store.articles.filter((a) => a.published);
 
   return (
-    <section className="bg-[#FAF7F0] pt-28 pb-24 text-[#252525] sm:pt-32">
+    <section className="bg-[#0E0D0C] pt-28 pb-24 text-[#F6F1E7] sm:pt-32">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-10">
         <p className="eyebrow">Editorial Journal</p>
-        <h1 className="display-hero mt-2 text-[#252525]">
+        <h1 className="display-hero mt-2 text-[#F6F1E7]">
           Notes on Culture &amp; Celebration
         </h1>
 
@@ -29,7 +29,7 @@ export default async function JournalPage() {
           {articles.map((art) => (
             <article
               key={art.id}
-              className="overflow-hidden rounded-2xl border border-[#252525]/10 bg-[#F5F0E7]"
+              className="overflow-hidden rounded-2xl border border-white/10 bg-[#171513]"
             >
               <div className="relative aspect-[3/2]">
                 <Image
@@ -41,17 +41,17 @@ export default async function JournalPage() {
                 />
               </div>
               <div className="p-7">
-                <p className="text-xs font-medium text-[#722F37]">
+                <p className="text-xs font-medium text-[#C8A45D]">
                   {art.category} &bull; {formatUkDate(art.publishedAt)} &bull;{" "}
                   {art.readTime}
                 </p>
-                <h2 className="mt-2 font-editorial text-3xl text-[#252525]">
+                <h2 className="mt-2 font-editorial text-3xl text-[#F6F1E7]">
                   {art.title}
                 </h2>
-                <p className="mt-3 text-sm leading-relaxed text-[#625D55]">
+                <p className="mt-3 text-sm leading-relaxed text-[#F6F1E7]/75">
                   {art.excerpt}
                 </p>
-                <div className="mt-4 space-y-2 border-t border-[#252525]/10 pt-4 text-sm leading-relaxed text-[#625D55]">
+                <div className="mt-4 space-y-2 border-t border-white/10 pt-4 text-sm leading-relaxed text-[#F6F1E7]/75">
                   {art.content.map((p) => (
                     <p key={p}>{p}</p>
                   ))}

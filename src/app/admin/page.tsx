@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function AdminPage() {
   return (
-    <section className="min-h-screen bg-[#FAF7F0] pt-28 pb-24 text-[#252525]">
+    <section className="min-h-screen bg-[#0E0D0C] pt-28 pb-24 text-[#F6F1E7]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         <AdminDashboardClient />
       </div>

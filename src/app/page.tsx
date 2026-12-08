@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { readStore } from "@/lib/store";
+import { formatGbp } from "@/lib/validation";
 import { HeroSection } from "@/components/HeroSection";
 import { SeamlessMarquee } from "@/components/SeamlessMarquee";
 import { VideoReelsSection } from "@/components/VideoReelsSection";
@@ -20,24 +21,24 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* 2. Cinematic Hero */}
+      {/* 1. Cinematic Hero (Obsidian Black + Champagne Gold) */}
       <HeroSection
         headline={settings.heroHeadline}
         subheadline={settings.heroSubheadline}
       />
 
-      {/* 3. Seamlessly Scrolling Authentic Performance Photographs */}
+      {/* 2. Seamless Infinite Authentic Performance Marquee */}
       <SeamlessMarquee />
 
-      {/* 4. Introduction to Punjab Bhangra Crew (#FAF7F0) */}
-      <section className="bg-[#FAF7F0] py-16 text-[#252525] sm:py-24">
+      {/* 3. Brand Introduction (Alabaster Ivory) */}
+      <section className="bg-[#F6F1E7] py-16 text-[#1A1816] sm:py-24">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
           <div className="lg:col-span-5">
             <Reveal>
-              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-[#B39765]/30 bg-[#EDE5D8] editorial-shadow">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-[#1A1816]/10 ivory-shadow">
                 <Image
                   src="/images/authentic/bb91d37e-c7b6-48d8-becf-5d51824fcd16.jpg"
-                  alt="Punjab Bhangra Crew performing outdoors at a UK community event in Derby"
+                  alt="Punjab Bhangra Crew performing outdoors in Derby"
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
                   className="object-cover"
@@ -48,32 +49,32 @@ export default async function HomePage() {
 
           <div className="lg:col-span-7">
             <Reveal delay={0.08}>
-              <p className="eyebrow">Punjab to the UK Stage</p>
-              <h2 className="display-section mt-3 text-[#252525]">
+              <p className="eyebrow text-[#5B1824]">Punjab to the UK Stage</p>
+              <h2 className="display-section mt-3 text-[#1A1816]">
                 {settings.brandIntroTitle}
               </h2>
-              <p className="mt-5 text-base leading-relaxed text-[#625D55] sm:text-lg">
+              <p className="mt-5 text-base leading-relaxed text-[#5C564F] sm:text-lg">
                 {settings.brandIntroBody}
               </p>
 
-              <div className="mt-8 grid grid-cols-1 gap-6 border-t border-[#252525]/15 pt-7 sm:grid-cols-2">
+              <div className="mt-8 grid grid-cols-1 gap-6 border-t border-[#1A1816]/15 pt-7 sm:grid-cols-2">
                 <div>
-                  <p className="font-editorial text-2xl text-[#722F37]">
+                  <p className="font-editorial text-2xl text-[#5B1824]">
                     Led by {settings.founderName}
                   </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#625D55]">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#5C564F]">
                     Rooted in Punjab and performing across Britain with
                     traditional dress, live dhol timing, and coordinated stage
                     formations.
                   </p>
                 </div>
                 <div>
-                  <p className="font-editorial text-2xl text-[#722F37]">
+                  <p className="font-editorial text-2xl text-[#5B1824]">
                     Tailored to Your Occasion
                   </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#625D55]">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#5C564F]">
                     Every appearance is adapted to your venue, schedule, and
-                    audience — from intimate family Sangeets to corporate galas.
+                    audience — from intimate Sangeets to corporate galas.
                   </p>
                 </div>
               </div>
@@ -81,7 +82,7 @@ export default async function HomePage() {
               <div className="mt-8">
                 <Link
                   href="/about"
-                  className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-[#722F37] hover:underline"
+                  className="inline-flex min-h-[44px] items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#5B1824] hover:text-[#1A1816]"
                 >
                   Read Our Story
                   <ArrowUpRight className="h-4 w-4" />
@@ -92,168 +93,150 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 5. Six Featured Entertainment Services (#F5F0E7) */}
+      {/* 4. Six Featured Entertainment Services (Warm Stone #E7DFD1) */}
       <section
         id="services"
-        className="bg-[#F5F0E7] py-16 text-[#252525] sm:py-24"
+        className="bg-[#E7DFD1] py-16 text-[#1A1816] sm:py-24"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
-          <div className="flex flex-col justify-between gap-4 border-b border-[#252525]/10 pb-8 sm:flex-row sm:items-end">
+          <div className="flex flex-col justify-between gap-4 border-b border-[#1A1816]/15 pb-8 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow">What We Offer</p>
-              <h2 className="display-section mt-2 text-[#252525]">
-                Six Entertainment Disciplines
+              <p className="eyebrow text-[#5B1824]">Six Disciplines</p>
+              <h2 className="display-section mt-2 text-[#1A1816]">
+                Curated Entertainment
               </h2>
             </div>
-            <p className="text-xs text-[#625D55] lg:hidden">
+            <p className="text-xs text-[#5C564F] lg:hidden">
               Swipe left to right &rarr;
             </p>
-            <p className="hidden max-w-md text-sm text-[#625D55] lg:block">
-              Select a service to explore performance formats, event suitability,
-              and bespoke enquiry details.
+            <p className="hidden max-w-md text-sm text-[#5C564F] lg:block">
+              Select a service below to view detailed descriptions, performance
+              formats, and enquiry options.
             </p>
           </div>
 
-          <div className="mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 no-scrollbar lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-8 lg:overflow-visible lg:pb-0">
-            {services.map((service, index) => (
-              <Link
-                key={service.slug}
-                href={`/services/${service.slug}`}
-                className="group flex w-[80vw] max-w-[340px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#252525]/10 bg-[#FAF7F0] transition-colors hover:border-[#B39765] editorial-shadow sm:w-[46vw] lg:w-full lg:max-w-none"
-              >
-                <div className="relative aspect-[3/2] overflow-hidden">
-                  <Image
-                    src={service.heroImage}
-                    alt={service.heroAlt}
-                    fill
-                    sizes="(max-width: 768px) 80vw, 33vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                </div>
-
-                <div className="flex flex-1 flex-col justify-between p-6">
-                  <div>
-                    <span className="text-xs font-semibold text-[#B39765]">
-                      0{index + 1}
+          <div className="mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 no-scrollbar lg:mt-12 lg:grid lg:grid-cols-3 lg:gap-7 lg:overflow-visible lg:pb-0">
+            {services.map((service, index) => {
+              const startingPrice = Math.min(
+                ...service.packages.map((p) => p.priceFromGbp)
+              );
+              return (
+                <Link
+                  key={service.slug}
+                  href={`/services/${service.slug}`}
+                  className="group flex w-[80vw] max-w-[330px] shrink-0 snap-start flex-col overflow-hidden rounded-3xl border border-[#1A1816]/10 bg-[#F6F1E7] transition-all duration-500 hover:border-[#5B1824]/45 ivory-shadow sm:w-[48vw] lg:w-full lg:max-w-none"
+                >
+                  <div className="relative aspect-[3/2] overflow-hidden">
+                    <Image
+                      src={service.heroImage}
+                      alt={service.heroAlt}
+                      fill
+                      sizes="(max-width: 768px) 80vw, 33vw"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <span className="absolute top-3.5 left-3.5 rounded-full border border-white/25 bg-[#0E0D0C]/70 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#C8A45D] backdrop-blur-md">
+                      0{index + 1} &bull; From {formatGbp(startingPrice)}
                     </span>
-                    <h3 className="display-card mt-1 text-[#252525] transition-colors group-hover:text-[#722F37]">
-                      {service.title}
-                    </h3>
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#625D55]">
-                      {service.tagline}
-                    </p>
                   </div>
-                  <div className="mt-6 flex items-center justify-between border-t border-[#252525]/10 pt-4 text-xs font-semibold text-[#722F37]">
-                    <span>View Service Details</span>
-                    <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+
+                  <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
+                    <div>
+                      <h3 className="display-card text-[#1A1816] transition-colors group-hover:text-[#5B1824]">
+                        {service.title}
+                      </h3>
+                      <p className="mt-2.5 text-xs leading-relaxed text-[#5C564F] sm:text-sm">
+                        {service.tagline}
+                      </p>
+                    </div>
+                    <div className="mt-5 flex items-center justify-between border-t border-[#1A1816]/10 pt-3.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#5B1824]">
+                      <span>View Service</span>
+                      <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </div>
                   </div>
-                </div>
-              </Link>
-            ))}
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* 6. Featured Performance Videos — Experience Punjab Bhangra Crew (#FAF7F0) */}
+      {/* 5. Experience Punjab Bhangra Crew — Interactive Video Reels (Obsidian #0E0D0C) */}
       <VideoReelsSection instagramUrl={settings.instagramUrl} />
 
-      {/* 7. Corporate Entertainment & Team-Building Section (#EDE5D8) */}
-      <section className="bg-[#EDE5D8] py-16 text-[#252525] sm:py-24">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
-          <div className="order-2 lg:order-1 lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#252525]/10 editorial-shadow">
-              <Image
-                src="/images/corporate-gala.jpg"
-                alt="Editorial visual of a UK corporate awards dinner featuring live Punjabi entertainment"
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
-              />
-            </div>
-          </div>
-
-          <div className="order-1 lg:order-2 lg:col-span-6">
-            <p className="eyebrow">Corporate &amp; Education</p>
-            <h2 className="display-section mt-3 text-[#252525]">
-              Employee Engagement &amp; Corporate Celebrations
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#625D55]">
-              From interactive Bhangra team-building workshops to Diwali
-              workplace celebrations, cultural awareness programmes, and annual
-              gala dinners, we partner with UK businesses, event agencies,
-              schools, and universities.
-            </p>
-            <div className="mt-7 flex flex-wrap gap-3.5">
-              <Link
-                href="/corporate-events"
-                className="inline-flex min-h-[46px] items-center gap-2 rounded-full bg-[#252525] px-6 py-3 text-xs font-semibold text-[#FAF7F0] hover:bg-[#722F37]"
-              >
+      {/* 6. Corporate & Luxury Weddings Split (Alabaster Ivory #F6F1E7) */}
+      <section className="bg-[#F6F1E7] py-16 text-[#1A1816] sm:py-24">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:gap-8 lg:px-10">
+          <Link
+            href="/corporate-events"
+            className="group relative flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl bg-[#0E0D0C] p-7 text-[#F6F1E7] sm:min-h-[440px] sm:p-9"
+          >
+            <Image
+              src="/images/corporate-gala.jpg"
+              alt="Corporate gala awards dinner featuring Punjabi entertainment"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover opacity-70 transition-transform duration-700 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/45 to-transparent" />
+            <div className="relative z-10">
+              <p className="eyebrow text-[#C8A45D]">B2B &amp; Education</p>
+              <h2 className="mt-2 font-editorial text-3xl sm:text-4xl">
+                Corporate Events &amp; Workshops
+              </h2>
+              <p className="mt-2.5 max-w-md text-xs leading-relaxed text-[#F6F1E7]/80 sm:text-sm">
+                Employee engagement, Diwali workplace celebrations, DEI
+                programmes, and interactive Bhangra team-building.
+              </p>
+              <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#C8A45D]">
                 Explore Corporate Events
                 <ArrowUpRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href="/corporate-events#corporate-enquiry"
-                className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-[#B39765] bg-[#FAF7F0] px-6 py-3 text-xs font-semibold text-[#252525] hover:border-[#722F37]"
-              >
-                Request a Corporate Quote
-              </Link>
+              </span>
             </div>
-          </div>
-        </div>
-      </section>
+          </Link>
 
-      {/* 8. Wedding Entertainment Section (#FAF7F0) */}
-      <section className="bg-[#FAF7F0] py-16 text-[#252525] sm:py-24">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
-          <div className="lg:col-span-6">
-            <p className="eyebrow">Weddings &amp; Celebrations</p>
-            <h2 className="display-section mt-3 text-[#252525]">
-              Baraat Processions, Sangeets &amp; Grand Entrances
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-[#625D55]">
-              Celebrate every chapter of your wedding with authentic Punjabi
-              rhythm — from morning Band Baja Baraats and Milni welcomes to
-              Mehndi vocals, family choreography, and high-energy reception
-              showcases.
-            </p>
-            <div className="mt-7">
-              <Link
-                href="/weddings"
-                className="inline-flex min-h-[46px] items-center gap-2 rounded-full bg-[#722F37] px-6 py-3 text-xs font-semibold text-[#FAF7F0] hover:bg-[#252525]"
-              >
-                Explore Wedding Entertainment
+          <Link
+            href="/weddings"
+            className="group relative flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl bg-[#5B1824] p-7 text-[#F6F1E7] sm:min-h-[440px] sm:p-9"
+          >
+            <Image
+              src="/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg"
+              alt="Punjab Bhangra Crew in traditional wedding celebration attire"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover opacity-75 transition-transform duration-700 group-hover:scale-105"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/40 to-transparent" />
+            <div className="relative z-10">
+              <p className="eyebrow text-[#C8A45D]">Weddings &amp; Baraats</p>
+              <h2 className="mt-2 font-editorial text-3xl sm:text-4xl">
+                Asian &amp; Punjabi Weddings
+              </h2>
+              <p className="mt-2.5 max-w-md text-xs leading-relaxed text-[#F6F1E7]/80 sm:text-sm">
+                Morning Band Baja processions, Sangeet choreography, live
+                vocals, and grand reception entrances.
+              </p>
+              <span className="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#C8A45D]">
+                Explore Weddings
                 <ArrowUpRight className="h-4 w-4" />
-              </Link>
+              </span>
             </div>
-          </div>
-
-          <div className="lg:col-span-6">
-            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-[#B39765]/30 editorial-shadow">
-              <Image
-                src="/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg"
-                alt="Punjab Bhangra Crew in traditional wedding and celebration attire"
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover"
-              />
-            </div>
-          </div>
+          </Link>
         </div>
       </section>
 
-      {/* 9. Featured Authentic Event Gallery (#F5F0E7) */}
-      <section className="bg-[#F5F0E7] py-16 text-[#252525] sm:py-24">
+      {/* 7. Featured Authentic Gallery (Warm Stone #E7DFD1) */}
+      <section className="bg-[#E7DFD1] py-16 text-[#1A1816] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow">Authentic Archive</p>
-              <h2 className="display-section mt-2 text-[#252525]">
+              <p className="eyebrow text-[#5B1824]">Authentic Archive</p>
+              <h2 className="display-section mt-2 text-[#1A1816]">
                 Moments from Recent Performances
               </h2>
             </div>
             <Link
               href="/gallery"
-              className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold text-[#722F37] hover:underline"
+              className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#5B1824] hover:underline"
             >
               Open Full Gallery
               <ArrowUpRight className="h-4 w-4" />
@@ -265,7 +248,7 @@ export default async function HomePage() {
               <Link
                 key={item.id}
                 href="/gallery"
-                className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#252525]/10 bg-[#EDE5D8]"
+                className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#1A1816]/10 bg-[#F6F1E7]"
               >
                 <Image
                   src={item.src}
@@ -274,9 +257,11 @@ export default async function HomePage() {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#252525]/75 via-transparent to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-4 text-[#FAF7F0]">
-                  <p className="text-[11px] text-[#EDE5D8]">{item.location}</p>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C]/80 via-transparent to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-4 text-[#F6F1E7]">
+                  <p className="text-[11px] uppercase tracking-[0.16em] text-[#C8A45D]">
+                    {item.location}
+                  </p>
                   <p className="font-editorial text-xl">{item.title}</p>
                 </div>
               </Link>
@@ -285,68 +270,21 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 10. Why Choose Punjab Bhangra Crew (#FAF7F0) */}
-      <section className="bg-[#FAF7F0] py-16 text-[#252525] sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
-          <p className="eyebrow">Performance Standards</p>
-          <h2 className="display-section mt-2 max-w-2xl text-[#252525]">
-            Why Hosts Choose Punjab Bhangra Crew
-          </h2>
-
-          <div className="mt-12 grid grid-cols-1 gap-8 border-t border-[#252525]/15 pt-10 md:grid-cols-2 lg:grid-cols-4">
-            {[
-              {
-                num: "01",
-                title: "Authentic Roots",
-                text: "Grounded in traditional Punjabi folk rhythm, colour, and collective energy rather than generic stage routines.",
-              },
-              {
-                num: "02",
-                title: "Disciplined Formations",
-                text: "Timing, spacing, and cue coordination tailored cleanly to your venue, DJ, or live event schedule.",
-              },
-              {
-                num: "03",
-                title: "Traditional Wardis",
-                text: "Vibrant, well-maintained traditional Punjabi costumes presented appropriately for weddings and formal occasions.",
-              },
-              {
-                num: "04",
-                title: "Direct Communication",
-                text: "Speak directly with the crew on +44-7411496767 or contact@punjabbhangracrew.com to plan your event.",
-              },
-            ].map((item) => (
-              <div key={item.num} className="space-y-3">
-                <span className="font-editorial text-3xl text-[#B39765]">
-                  {item.num}
-                </span>
-                <h3 className="font-editorial text-2xl text-[#252525]">
-                  {item.title}
-                </h3>
-                <p className="text-sm leading-relaxed text-[#625D55]">
-                  {item.text}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 11. Verified UK Service Coverage (#EDE5D8) */}
-      <section className="bg-[#EDE5D8] py-16 text-[#252525] sm:py-20">
+      {/* 8. UK Coverage + Host Reflections (Obsidian Black #0E0D0C) */}
+      <section className="bg-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="eyebrow">United Kingdom</p>
-              <h2 className="display-section mt-2 text-[#252525]">
-                Verified Service Areas
+              <p className="eyebrow text-[#C8A45D]">Nationwide Coverage</p>
+              <h2 className="display-section mt-2 text-[#F6F1E7]">
+                Across the United Kingdom
               </h2>
             </div>
             <Link
               href="/locations"
-              className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold text-[#722F37] hover:underline"
+              className="inline-flex min-h-[44px] items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-[#C8A45D]"
             >
-              View All Locations
+              All UK Cities
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>
@@ -356,84 +294,75 @@ export default async function HomePage() {
               <Link
                 key={loc.slug}
                 href={`/locations/${loc.slug}`}
-                className="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border border-[#252525]/15 bg-[#FAF7F0] px-4 py-2 text-xs font-medium text-[#252525] transition-colors hover:border-[#722F37] hover:text-[#722F37]"
+                className="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border border-white/15 bg-[#171513] px-4 py-2 text-xs font-medium text-[#F6F1E7] transition-colors hover:border-[#C8A45D] hover:text-[#C8A45D]"
               >
-                <MapPin className="h-3.5 w-3.5 text-[#722F37]" />
+                <MapPin className="h-3.5 w-3.5 text-[#C8A45D]" />
                 {loc.city}
               </Link>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* 12. Genuine Customer Testimonials (#FAF7F0) */}
-      <section className="bg-[#FAF7F0] py-16 text-[#252525] sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
-          <p className="eyebrow">Host Feedback</p>
-          <h2 className="display-section mt-2 text-[#252525]">
-            Client Testimonials
-          </h2>
-          <p className="mt-2 max-w-2xl text-sm text-[#625D55]">
-            In keeping with punjabbhangracrew.com, these slots are reserved for
-            verified host feedback inserted via the Admin Dashboard.
-          </p>
-
-          <div className="mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-2 no-scrollbar lg:grid lg:grid-cols-3 lg:gap-7 lg:overflow-visible">
-            {testimonials.map((t) => (
-              <figure
-                key={t.id}
-                className="flex w-[82vw] max-w-[340px] shrink-0 snap-start flex-col justify-between rounded-2xl border border-[#252525]/10 bg-[#F5F0E7] p-6 lg:w-full lg:max-w-none"
-              >
-                <blockquote className="font-editorial text-xl leading-relaxed text-[#252525]">
-                  &ldquo;{t.quote}&rdquo;
-                </blockquote>
-                <figcaption className="mt-5 border-t border-[#252525]/10 pt-3.5">
-                  <p className="text-xs font-semibold text-[#252525]">
-                    {t.clientName}
-                  </p>
-                  <p className="text-[11px] text-[#625D55]">{t.roleOrEvent}</p>
-                </figcaption>
-              </figure>
-            ))}
+          <div className="mt-14 border-t border-white/10 pt-12">
+            <p className="eyebrow text-[#C8A45D]">Host Reflections</p>
+            <div className="mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 no-scrollbar lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible">
+              {testimonials.map((t) => (
+                <figure
+                  key={t.id}
+                  className="flex w-[82vw] max-w-[340px] shrink-0 snap-start flex-col justify-between rounded-3xl border border-white/10 bg-[#171513] p-6 lg:w-full lg:max-w-none"
+                >
+                  <blockquote className="font-editorial text-xl leading-relaxed text-[#F6F1E7]">
+                    &ldquo;{t.quote}&rdquo;
+                  </blockquote>
+                  <figcaption className="mt-5 border-t border-white/10 pt-3.5">
+                    <p className="text-xs font-semibold text-[#C8A45D]">
+                      {t.clientName}
+                    </p>
+                    <p className="text-[11px] text-[#F6F1E7]/60">
+                      {t.roleOrEvent}
+                    </p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
-      {/* 13. Frequently Asked Questions (#F5F0E7) */}
-      <section className="bg-[#F5F0E7] py-16 text-[#252525] sm:py-24">
+      {/* 9. FAQs (Alabaster Ivory #F6F1E7) */}
+      <section className="bg-[#F6F1E7] py-16 text-[#1A1816] sm:py-24">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-10">
-          <p className="eyebrow">Before You Book</p>
-          <h2 className="display-section mt-2 mb-8 text-[#252525]">
+          <p className="eyebrow text-[#5B1824]">Before You Book</p>
+          <h2 className="display-section mt-2 mb-8 text-[#1A1816]">
             Frequently Asked Questions
           </h2>
           <FAQAccordion items={faqs} theme="ivory" />
         </div>
       </section>
 
-      {/* 14. Premium Booking Enquiry Section (#EDE5D8) */}
-      <section className="bg-[#EDE5D8] py-16 text-[#252525] sm:py-24">
+      {/* 10. Final Claret & Obsidian Booking Invitation */}
+      <section className="bg-gradient-to-br from-[#5B1824] via-[#340d15] to-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-24">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-10">
-          <p className="eyebrow">Direct Enquiries</p>
-          <h2 className="display-section mt-3 text-[#252525]">
+          <p className="eyebrow text-[#C8A45D]">Begin Your Enquiry</p>
+          <h2 className="display-section mt-3 text-[#F6F1E7]">
             Bring Punjab Bhangra Crew to Your Event
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#625D55] sm:text-base">
-            Share your event date, venue, and preferred services to receive
-            availability and a tailored quotation.
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#F6F1E7]/80 sm:text-base">
+            Complete our 7-step booking brief or call us directly to check
+            availability for your UK wedding, corporate event, or celebration.
           </p>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/book"
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#252525] px-8 py-3 text-sm font-semibold text-[#FAF7F0] hover:bg-[#722F37]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#C8A45D] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#0E0D0C] hover:bg-[#dcc084]"
             >
               Enquire Now
               <ArrowUpRight className="h-4 w-4" />
             </Link>
             <a
               href={telHref}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#B39765] bg-[#FAF7F0] px-7 py-3 text-sm font-semibold text-[#252525] hover:border-[#722F37]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-xs font-semibold text-[#F6F1E7] backdrop-blur-md hover:border-[#C8A45D]"
             >
-              <Phone className="h-4 w-4 text-[#722F37]" />
+              <Phone className="h-4 w-4 text-[#C8A45D]" />
               Call {settings.phone}
             </a>
           </div>

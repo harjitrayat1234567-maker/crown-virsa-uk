@@ -18,13 +18,13 @@ export default async function GalleryPage() {
 
   return (
     <>
-      <section className="bg-[#FAF7F0] pt-28 pb-16 text-[#252525] sm:pt-32">
+      <section className="bg-[#0E0D0C] pt-28 pb-16 text-[#F6F1E7] sm:pt-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <p className="eyebrow">Performance Archive</p>
-          <h1 className="display-hero mt-3 text-[#252525]">
+          <h1 className="display-hero mt-3 text-[#F6F1E7]">
             Gallery &amp; Performance Films
           </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#625D55] sm:text-base">
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#F6F1E7]/75 sm:text-base">
             Browse authentic photographs from Punjab Bhangra Crew performances
             alongside editorial visuals for our specialist UK entertainment
             services.

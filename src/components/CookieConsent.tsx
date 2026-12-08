@@ -16,7 +16,7 @@ export function CookieConsent() {
         setVisible(true);
       }
     } catch {
-      // ignore storage restrictions
+      // ignore
     }
   }, []);
 
@@ -42,21 +42,21 @@ export function CookieConsent() {
     <div
       role="dialog"
       aria-label="Cookie Preferences"
-      className="fixed bottom-20 left-3 right-3 z-50 mx-auto max-w-lg rounded-2xl border border-[#B39765]/40 bg-[#FAF7F0] p-5 text-[#252525] shadow-xl lg:bottom-6 lg:left-auto lg:right-6"
+      className="fixed bottom-20 left-3 right-3 z-50 mx-auto max-w-lg rounded-2xl border border-[#C8A45D]/35 bg-[#171513]/95 p-5 text-[#F6F1E7] shadow-2xl backdrop-blur-xl lg:bottom-6 lg:left-auto lg:right-6"
     >
       <div className="flex items-start gap-3">
-        <Shield className="mt-0.5 h-5 w-5 shrink-0 text-[#722F37]" />
+        <Shield className="mt-0.5 h-5 w-5 shrink-0 text-[#C8A45D]" />
         <div className="space-y-2">
-          <p className="font-editorial text-xl font-semibold text-[#252525]">
-            Privacy &amp; Cookie Preferences
+          <p className="font-editorial text-lg text-[#F6F1E7]">
+            Privacy &amp; Cookie Preferences (UK GDPR / PECR)
           </p>
-          <p className="text-xs leading-relaxed text-[#625D55]">
+          <p className="text-xs leading-relaxed text-[#F6F1E7]/75">
             We use strictly necessary cookies for security and enquiry form
-            protection. Non-essential analytics cookies remain disabled unless
-            you accept them. Read our{" "}
+            protection. Optional analytics cookies remain disabled unless you
+            accept them. Read our{" "}
             <Link
               href="/cookie-policy"
-              className="font-medium text-[#722F37] underline underline-offset-2"
+              className="text-[#C8A45D] underline underline-offset-2"
             >
               Cookie Policy
             </Link>
@@ -66,14 +66,14 @@ export function CookieConsent() {
             <button
               type="button"
               onClick={() => saveChoice(true)}
-              className="min-h-[40px] rounded-full bg-[#252525] px-4 py-2 text-xs font-semibold text-[#FAF7F0] transition-colors hover:bg-[#722F37]"
+              className="min-h-[40px] rounded-full bg-[#C8A45D] px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#0E0D0C]"
             >
               Accept All
             </button>
             <button
               type="button"
               onClick={() => saveChoice(false)}
-              className="min-h-[40px] rounded-full border border-[#252525]/20 bg-[#F5F0E7] px-4 py-2 text-xs font-semibold text-[#252525] transition-colors hover:border-[#722F37]"
+              className="min-h-[40px] rounded-full border border-white/25 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#F6F1E7]"
             >
               Essential Only
             </button>

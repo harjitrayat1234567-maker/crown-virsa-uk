@@ -52,13 +52,14 @@ export function SeamlessMarquee() {
 
   return (
     <section
+      id="marquee"
       aria-label="Authentic Punjab Bhangra Crew Performance Photography"
-      className="overflow-hidden border-y border-[#B39765]/25 bg-[#F5F0E7] py-10 sm:py-14"
+      className="overflow-hidden border-y border-[#C8A45D]/20 bg-[#171513] py-10 text-[#F6F1E7] sm:py-14"
     >
       <div className="mx-auto mb-6 flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-10">
         <div>
-          <p className="eyebrow">Authentic Performances</p>
-          <p className="mt-1 font-editorial text-2xl text-[#252525] sm:text-3xl">
+          <p className="eyebrow text-[#C8A45D]">Authentic Performances</p>
+          <p className="mt-1 font-editorial text-2xl text-[#F6F1E7] sm:text-3xl">
             Punjab Bhangra Crew in Motion
           </p>
         </div>
@@ -68,7 +69,7 @@ export function SeamlessMarquee() {
           onClick={() => setPaused((p) => !p)}
           aria-pressed={paused}
           aria-label={paused ? "Resume image carousel" : "Pause image carousel"}
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#252525]/20 bg-[#FAF7F0] px-4 py-2 text-xs font-medium text-[#252525] transition-colors hover:border-[#722F37] hover:text-[#722F37]"
+          className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#C8A45D]/40 bg-white/5 px-4 py-2 text-xs font-medium text-[#C8A45D] transition-colors hover:bg-[#C8A45D] hover:text-[#0E0D0C]"
         >
           {paused ? (
             <>
@@ -84,7 +85,6 @@ export function SeamlessMarquee() {
         </button>
       </div>
 
-      {/* Seamless infinite track: two identical sequences side by side, -50% translate3d */}
       <div
         className={`marquee-container relative w-full overflow-hidden ${
           paused ? "marquee-paused" : ""
@@ -100,7 +100,7 @@ export function SeamlessMarquee() {
               {AUTHENTIC_MARQUEE_IMAGES.map((item) => (
                 <figure
                   key={`${dupIndex}-${item.src}`}
-                  className="group relative h-[220px] w-[300px] shrink-0 overflow-hidden rounded-xl border border-[#252525]/10 bg-[#EDE5D8] sm:h-[270px] sm:w-[380px]"
+                  className="group relative h-[220px] w-[300px] shrink-0 overflow-hidden rounded-2xl border border-white/15 bg-[#0E0D0C] sm:h-[270px] sm:w-[380px]"
                 >
                   <Image
                     src={item.src}
@@ -109,7 +109,7 @@ export function SeamlessMarquee() {
                     sizes="(max-width: 640px) 300px, 380px"
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#252525]/80 via-[#252525]/25 to-transparent px-4 pt-8 pb-3 text-xs font-medium text-[#FAF7F0]">
+                  <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0E0D0C]/85 via-[#0E0D0C]/25 to-transparent px-4 pt-8 pb-3 text-xs font-medium text-[#F6F1E7]">
                     {item.caption}
                   </figcaption>
                 </figure>

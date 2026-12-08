@@ -8,23 +8,23 @@ export const metadata: Metadata = {
 
 export default function BookingPolicyPage() {
   return (
-    <section className="bg-[#FAF7F0] pt-28 pb-24 text-[#252525] sm:pt-32">
+    <section className="bg-[#0E0D0C] pt-28 pb-24 text-[#F6F1E7] sm:pt-32">
       <div className="mx-auto max-w-4xl space-y-6 px-4 sm:px-6 lg:px-10">
         <p className="eyebrow">Clear Commitments</p>
-        <h1 className="display-hero text-[#252525]">
+        <h1 className="display-hero text-[#F6F1E7]">
           Booking &amp; Cancellation Policy
         </h1>
-        <p className="text-sm leading-relaxed text-[#625D55]">
+        <p className="text-sm leading-relaxed text-[#F6F1E7]/75">
           1. Provisional Enquiries: Submitting an enquiry assigns a unique
           reference number and places no obligation on either party until a
           formal quotation is accepted.
         </p>
-        <p className="text-sm leading-relaxed text-[#625D55]">
+        <p className="text-sm leading-relaxed text-[#F6F1E7]/75">
           2. Date Reservation: Dates are reserved upon direct written
           confirmation and deposit settlement as agreed with Punjab Bhangra
           Crew.
         </p>
-        <p className="text-sm leading-relaxed text-[#625D55]">
+        <p className="text-sm leading-relaxed text-[#F6F1E7]/75">
           3. Rescheduling &amp; Cancellation: Notice periods and postponement
           terms are set out transparently in your individual booking confirmation.
         </p>

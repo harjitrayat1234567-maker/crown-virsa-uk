@@ -119,7 +119,7 @@ export function AdminDashboardClient() {
 
   if (authenticated === null) {
     return (
-      <div className="flex min-h-[60vh] items-center justify-center text-sm text-[#252525]/70">
+      <div className="flex min-h-[60vh] items-center justify-center text-sm text-[#F6F1E7]/70">
         Verifying administrator session...
       </div>
     );
@@ -127,14 +127,14 @@ export function AdminDashboardClient() {
 
   if (!authenticated) {
     return (
-      <div className="mx-auto max-w-md rounded-2xl border border-[#722F37]/30 bg-[#F5F0E7] p-8 text-[#252525]">
-        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#722F37]/40 bg-[#681D2C]/30 text-[#722F37]">
+      <div className="mx-auto max-w-md rounded-2xl border border-[#722F37]/30 bg-[#171513] p-8 text-[#F6F1E7]">
+        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#722F37]/40 bg-[#681D2C]/30 text-[#C8A45D]">
           <Lock className="h-5 w-5" />
         </div>
-        <h1 className="mt-5 font-editorial text-3xl text-[#252525]">
+        <h1 className="mt-5 font-editorial text-3xl text-[#F6F1E7]">
           Admin Portal
         </h1>
-        <p className="mt-2 text-sm text-[#252525]/70">
+        <p className="mt-2 text-sm text-[#F6F1E7]/70">
           Sign in to manage bookings, corporate/wedding enquiries, GBP
           packages, UK locations, and site content.
         </p>
@@ -143,7 +143,7 @@ export function AdminDashboardClient() {
           <div>
             <label
               htmlFor="admin-passphrase"
-              className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#252525]/70"
+              className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F6F1E7]/70"
             >
               Administrator Passphrase
             </label>
@@ -156,7 +156,7 @@ export function AdminDashboardClient() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="Enter passphrase"
-              className="min-h-[46px] w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+              className="min-h-[46px] w-full rounded-lg border border-white/15 bg-[#171513] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
             />
           </div>
           {loginError && (
@@ -168,7 +168,7 @@ export function AdminDashboardClient() {
           >
             Sign In
           </button>
-          <p className="text-[11px] text-[#252525]/45">
+          <p className="text-[11px] text-[#F6F1E7]/45">
             Default development passphrase: <code>VirsaAdmin2026!</code>{" "}
             (override via <code>ADMIN_PASSWORD</code> env var).
           </p>
@@ -206,19 +206,19 @@ export function AdminDashboardClient() {
   ];
 
   return (
-    <div className="space-y-8 text-[#252525]">
+    <div className="space-y-8 text-[#F6F1E7]">
       {/* Top Bar */}
-      <div className="flex flex-col justify-between gap-4 border-b border-[#252525]/12 pb-6 sm:flex-row sm:items-center">
+      <div className="flex flex-col justify-between gap-4 border-b border-white/10 pb-6 sm:flex-row sm:items-center">
         <div>
           <p className="eyebrow">Punjab Bhangra Crew CMS</p>
-          <h1 className="font-editorial text-4xl text-[#252525]">
+          <h1 className="font-editorial text-4xl text-[#F6F1E7]">
             Operations &amp; Enquiries Dashboard
           </h1>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <a
             href="/api/admin/enquiries/export"
-            className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-[#722F37]/50 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#722F37] hover:bg-[#252525] hover:text-[#0B0B0D]"
+            className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-[#722F37]/50 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#C8A45D] hover:bg-[#252525] hover:text-[#0B0B0D]"
           >
             <Download className="h-3.5 w-3.5" />
             Export CSV
@@ -226,7 +226,7 @@ export function AdminDashboardClient() {
           <button
             type="button"
             onClick={handleLogout}
-            className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-[#252525]/20 px-4 py-2 text-xs uppercase tracking-[0.14em] text-[#252525]/80 hover:border-red-400"
+            className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-xs uppercase tracking-[0.14em] text-[#F6F1E7]/80 hover:border-red-400"
           >
             <LogOut className="h-3.5 w-3.5" />
             Sign Out
@@ -244,13 +244,13 @@ export function AdminDashboardClient() {
         ].map((stat) => (
           <div
             key={stat.label}
-            className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-5"
+            className="rounded-2xl border border-white/10 bg-[#171513] p-5"
           >
-            <div className="flex items-center justify-between text-xs uppercase tracking-[0.14em] text-[#252525]/55">
+            <div className="flex items-center justify-between text-xs uppercase tracking-[0.14em] text-[#F6F1E7]/55">
               <span>{stat.label}</span>
-              <BarChart3 className="h-4 w-4 text-[#722F37]" />
+              <BarChart3 className="h-4 w-4 text-[#C8A45D]" />
             </div>
-            <p className="mt-2 font-editorial text-4xl text-[#722F37]">
+            <p className="mt-2 font-editorial text-4xl text-[#C8A45D]">
               {stat.val}
             </p>
           </div>
@@ -258,7 +258,7 @@ export function AdminDashboardClient() {
       </div>
 
       {toast && (
-        <div className="rounded-xl border border-[#722F37]/40 bg-[#252525]/15 px-4 py-3 text-xs text-[#722F37]">
+        <div className="rounded-xl border border-[#722F37]/40 bg-[#252525]/15 px-4 py-3 text-xs text-[#C8A45D]">
           {toast}
         </div>
       )}
@@ -276,7 +276,7 @@ export function AdminDashboardClient() {
               className={`inline-flex min-h-[42px] items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] transition-colors ${
                 active
                   ? "border-[#722F37] bg-[#252525] text-[#0B0B0D]"
-                  : "border-[#252525]/20 bg-[#F5F0E7] text-[#252525]/80 hover:border-[#722F37]/50"
+                  : "border-white/15 bg-[#171513] text-[#F6F1E7]/80 hover:border-[#722F37]/50"
               }`}
             >
               <Icon className="h-3.5 w-3.5" />
@@ -297,8 +297,8 @@ export function AdminDashboardClient() {
                 onClick={() => setKindFilter(k)}
                 className={`rounded-full border px-3.5 py-1.5 text-xs uppercase tracking-[0.14em] ${
                   kindFilter === k
-                    ? "border-[#722F37] text-[#722F37]"
-                    : "border-[#252525]/20 text-[#252525]/65"
+                    ? "border-[#722F37] text-[#C8A45D]"
+                    : "border-white/15 text-[#F6F1E7]/65"
                 }`}
               >
                 {k}
@@ -307,7 +307,7 @@ export function AdminDashboardClient() {
           </div>
 
           {filteredEnquiries.length === 0 ? (
-            <div className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-8 text-center text-sm text-[#252525]/65">
+            <div className="rounded-2xl border border-white/10 bg-[#171513] p-8 text-center text-sm text-[#F6F1E7]/65">
               No enquiries recorded in this filter yet. Submissions from{" "}
               <code>/book</code> and <code>/corporate-events</code> appear here
               automatically.
@@ -317,18 +317,18 @@ export function AdminDashboardClient() {
               {filteredEnquiries.map((enq) => (
                 <div
                   key={enq.id}
-                  className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-6"
+                  className="rounded-2xl border border-white/10 bg-[#171513] p-6"
                 >
-                  <div className="flex flex-col justify-between gap-4 border-b border-[#252525]/12 pb-4 sm:flex-row sm:items-center">
+                  <div className="flex flex-col justify-between gap-4 border-b border-white/10 pb-4 sm:flex-row sm:items-center">
                     <div>
-                      <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#722F37]">
+                      <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
                         {enq.reference} • {enq.kind}
                       </span>
                       <h3 className="mt-1 font-editorial text-2xl">
                         {enq.contactName}{" "}
                         {enq.companyName ? `(${enq.companyName})` : ""}
                       </h3>
-                      <p className="text-xs text-[#252525]/60">
+                      <p className="text-xs text-[#F6F1E7]/60">
                         {enq.email} • {enq.phone} • Submitted{" "}
                         {formatUkDate(enq.createdAt)}
                       </p>
@@ -343,7 +343,7 @@ export function AdminDashboardClient() {
                           },
                         })
                       }
-                      className="min-h-[42px] rounded-lg border border-[#722F37]/40 bg-[#FAF7F0] px-3 text-xs text-[#722F37]"
+                      className="min-h-[42px] rounded-lg border border-[#722F37]/40 bg-[#171513] px-3 text-xs text-[#C8A45D]"
                     >
                       {STATUSES.map((s) => (
                         <option key={s} value={s}>
@@ -352,7 +352,7 @@ export function AdminDashboardClient() {
                       ))}
                     </select>
                   </div>
-                  <div className="mt-4 grid grid-cols-1 gap-2 text-xs text-[#252525]/80 sm:grid-cols-3">
+                  <div className="mt-4 grid grid-cols-1 gap-2 text-xs text-[#F6F1E7]/80 sm:grid-cols-3">
                     <p>
                       <strong>Services:</strong> {enq.services.join(", ")}
                     </p>
@@ -374,7 +374,7 @@ export function AdminDashboardClient() {
                     </p>
                   </div>
                   {enq.requirements && (
-                    <p className="mt-3 rounded-lg bg-[#FAF7F0] p-3 text-xs text-[#252525]/75">
+                    <p className="mt-3 rounded-lg bg-[#171513] p-3 text-xs text-[#F6F1E7]/75">
                       {enq.requirements}
                     </p>
                   )}
@@ -387,7 +387,7 @@ export function AdminDashboardClient() {
 
       {/* Tab: Site & Contact */}
       {tab === "settings" && (
-        <div className="space-y-4 rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-6">
+        <div className="space-y-4 rounded-2xl border border-white/10 bg-[#171513] p-6">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {(
               [
@@ -401,7 +401,7 @@ export function AdminDashboardClient() {
               ] as const
             ).map(([key, label]) => (
               <div key={key}>
-                <label className="mb-1 block text-xs uppercase tracking-[0.14em] text-[#252525]/65">
+                <label className="mb-1 block text-xs uppercase tracking-[0.14em] text-[#F6F1E7]/65">
                   {label}
                 </label>
                 <input
@@ -412,13 +412,13 @@ export function AdminDashboardClient() {
                       settings: { ...store.settings, [key]: e.target.value },
                     })
                   }
-                  className="min-h-[44px] w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] px-3 text-sm"
+                  className="min-h-[44px] w-full rounded-lg border border-white/15 bg-[#171513] px-3 text-sm"
                 />
               </div>
             ))}
           </div>
           <div>
-            <label className="mb-1 block text-xs uppercase tracking-[0.14em] text-[#252525]/65">
+            <label className="mb-1 block text-xs uppercase tracking-[0.14em] text-[#F6F1E7]/65">
               Hero Subheadline
             </label>
             <textarea
@@ -433,11 +433,11 @@ export function AdminDashboardClient() {
                   },
                 })
               }
-              className="w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] p-3 text-sm"
+              className="w-full rounded-lg border border-white/15 bg-[#171513] p-3 text-sm"
             />
           </div>
           <div>
-            <label className="mb-1 block text-xs uppercase tracking-[0.14em] text-[#252525]/65">
+            <label className="mb-1 block text-xs uppercase tracking-[0.14em] text-[#F6F1E7]/65">
               Insurance &amp; Compliance Note
             </label>
             <textarea
@@ -452,7 +452,7 @@ export function AdminDashboardClient() {
                   },
                 })
               }
-              className="w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] p-3 text-sm"
+              className="w-full rounded-lg border border-white/15 bg-[#171513] p-3 text-sm"
             />
           </div>
           <button
@@ -473,16 +473,16 @@ export function AdminDashboardClient() {
           {store.services.map((srv, sIdx) => (
             <div
               key={srv.slug}
-              className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-6"
+              className="rounded-2xl border border-white/10 bg-[#171513] p-6"
             >
-              <h3 className="font-editorial text-2xl text-[#722F37]">
+              <h3 className="font-editorial text-2xl text-[#C8A45D]">
                 {srv.title}
               </h3>
               <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
                 {srv.packages.map((pkg, pIdx) => (
                   <div
                     key={pkg.id}
-                    className="space-y-2 rounded-xl border border-[#252525]/12 bg-[#FAF7F0] p-4"
+                    className="space-y-2 rounded-xl border border-white/10 bg-[#171513] p-4"
                   >
                     <input
                       value={pkg.name}
@@ -491,10 +491,10 @@ export function AdminDashboardClient() {
                         next[sIdx].packages[pIdx].name = e.target.value;
                         setStore({ ...store, services: next });
                       }}
-                      className="w-full rounded border border-[#252525]/20 bg-[#F5F0E7] px-2.5 py-1.5 text-sm"
+                      className="w-full rounded border border-white/15 bg-[#171513] px-2.5 py-1.5 text-sm"
                     />
                     <div className="flex items-center gap-2">
-                      <span className="text-xs text-[#722F37]">£</span>
+                      <span className="text-xs text-[#C8A45D]">£</span>
                       <input
                         type="number"
                         value={pkg.priceFromGbp}
@@ -504,9 +504,9 @@ export function AdminDashboardClient() {
                             Number(e.target.value) || 0;
                           setStore({ ...store, services: next });
                         }}
-                        className="w-full rounded border border-[#252525]/20 bg-[#F5F0E7] px-2.5 py-1.5 text-sm"
+                        className="w-full rounded border border-white/15 bg-[#171513] px-2.5 py-1.5 text-sm"
                       />
-                      <span className="text-xs text-[#252525]/55">
+                      <span className="text-xs text-[#F6F1E7]/55">
                         ({formatGbp(pkg.priceFromGbp)})
                       </span>
                     </div>
@@ -529,8 +529,8 @@ export function AdminDashboardClient() {
 
       {/* Tab: UK Locations */}
       {tab === "locations" && (
-        <div className="space-y-4 rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-6">
-          <p className="text-sm text-[#252525]/70">
+        <div className="space-y-4 rounded-2xl border border-white/10 bg-[#171513] p-6">
+          <p className="text-sm text-[#F6F1E7]/70">
             Enable or disable UK service locations. Only active locations are
             published on the website and sitemap.
           </p>
@@ -538,11 +538,11 @@ export function AdminDashboardClient() {
             {store.locations.map((loc, idx) => (
               <label
                 key={loc.slug}
-                className="flex cursor-pointer items-center justify-between rounded-xl border border-[#252525]/12 bg-[#FAF7F0] p-4"
+                className="flex cursor-pointer items-center justify-between rounded-xl border border-white/10 bg-[#171513] p-4"
               >
                 <div>
                   <p className="font-editorial text-xl">{loc.city}</p>
-                  <p className="text-xs text-[#252525]/55">{loc.region}</p>
+                  <p className="text-xs text-[#F6F1E7]/55">{loc.region}</p>
                 </div>
                 <input
                   type="checkbox"
@@ -575,7 +575,7 @@ export function AdminDashboardClient() {
           {store.testimonials.map((t, idx) => (
             <div
               key={t.id}
-              className="space-y-3 rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-5"
+              className="space-y-3 rounded-2xl border border-white/10 bg-[#171513] p-5"
             >
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
                 <input
@@ -586,7 +586,7 @@ export function AdminDashboardClient() {
                     setStore({ ...store, testimonials: next });
                   }}
                   placeholder="Client Name"
-                  className="rounded-lg border border-[#252525]/20 bg-[#FAF7F0] px-3 py-2 text-sm"
+                  className="rounded-lg border border-white/15 bg-[#171513] px-3 py-2 text-sm"
                 />
                 <input
                   value={t.roleOrEvent}
@@ -596,7 +596,7 @@ export function AdminDashboardClient() {
                     setStore({ ...store, testimonials: next });
                   }}
                   placeholder="Event / Role"
-                  className="rounded-lg border border-[#252525]/20 bg-[#FAF7F0] px-3 py-2 text-sm"
+                  className="rounded-lg border border-white/15 bg-[#171513] px-3 py-2 text-sm"
                 />
                 <input
                   value={t.verifiedLabel}
@@ -606,7 +606,7 @@ export function AdminDashboardClient() {
                     setStore({ ...store, testimonials: next });
                   }}
                   placeholder="Verification Note"
-                  className="rounded-lg border border-[#252525]/20 bg-[#FAF7F0] px-3 py-2 text-sm"
+                  className="rounded-lg border border-white/15 bg-[#171513] px-3 py-2 text-sm"
                 />
               </div>
               <textarea
@@ -617,7 +617,7 @@ export function AdminDashboardClient() {
                   next[idx] = { ...t, quote: e.target.value };
                   setStore({ ...store, testimonials: next });
                 }}
-                className="w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] p-3 text-sm"
+                className="w-full rounded-lg border border-white/15 bg-[#171513] p-3 text-sm"
               />
             </div>
           ))}
@@ -639,7 +639,7 @@ export function AdminDashboardClient() {
           {store.faqs.map((f, idx) => (
             <div
               key={f.id}
-              className="space-y-3 rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-5"
+              className="space-y-3 rounded-2xl border border-white/10 bg-[#171513] p-5"
             >
               <div className="flex items-center justify-between gap-3">
                 <input
@@ -649,7 +649,7 @@ export function AdminDashboardClient() {
                     next[idx] = { ...f, question: e.target.value };
                     setStore({ ...store, faqs: next });
                   }}
-                  className="w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] px-3 py-2 text-sm"
+                  className="w-full rounded-lg border border-white/15 bg-[#171513] px-3 py-2 text-sm"
                 />
                 <button
                   type="button"
@@ -660,7 +660,7 @@ export function AdminDashboardClient() {
                     })
                   }
                   aria-label="Delete FAQ"
-                  className="rounded-lg border border-[#252525]/20 p-2 text-red-300"
+                  className="rounded-lg border border-white/15 p-2 text-red-300"
                 >
                   <Trash2 className="h-4 w-4" />
                 </button>
@@ -673,7 +673,7 @@ export function AdminDashboardClient() {
                   next[idx] = { ...f, answer: e.target.value };
                   setStore({ ...store, faqs: next });
                 }}
-                className="w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] p-3 text-sm"
+                className="w-full rounded-lg border border-white/15 bg-[#171513] p-3 text-sm"
               />
             </div>
           ))}
@@ -719,7 +719,7 @@ export function AdminDashboardClient() {
             {store.gallery.map((g, idx) => (
               <div
                 key={g.id}
-                className="space-y-2 rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-4"
+                className="space-y-2 rounded-2xl border border-white/10 bg-[#171513] p-4"
               >
                 <div className="flex items-center justify-between gap-2">
                   <input
@@ -729,7 +729,7 @@ export function AdminDashboardClient() {
                       next[idx] = { ...g, title: e.target.value };
                       setStore({ ...store, gallery: next });
                     }}
-                    className="w-full rounded border border-[#252525]/20 bg-[#FAF7F0] px-3 py-1.5 text-sm"
+                    className="w-full rounded border border-white/15 bg-[#171513] px-3 py-1.5 text-sm"
                   />
                   <button
                     type="button"
@@ -739,7 +739,7 @@ export function AdminDashboardClient() {
                         gallery: store.gallery.filter((x) => x.id !== g.id),
                       })
                     }
-                    className="rounded border border-[#252525]/20 p-2 text-red-300"
+                    className="rounded border border-white/15 p-2 text-red-300"
                   >
                     <Trash2 className="h-4 w-4" />
                   </button>
@@ -752,7 +752,7 @@ export function AdminDashboardClient() {
                     setStore({ ...store, gallery: next });
                   }}
                   placeholder="Image URL"
-                  className="w-full rounded border border-[#252525]/20 bg-[#FAF7F0] px-3 py-1.5 text-xs text-[#252525]/75"
+                  className="w-full rounded border border-white/15 bg-[#171513] px-3 py-1.5 text-xs text-[#F6F1E7]/75"
                 />
               </div>
             ))}
@@ -775,7 +775,7 @@ export function AdminDashboardClient() {
           {store.articles.map((art, idx) => (
             <div
               key={art.id}
-              className="space-y-3 rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-5"
+              className="space-y-3 rounded-2xl border border-white/10 bg-[#171513] p-5"
             >
               <div className="flex items-center justify-between gap-4">
                 <input
@@ -785,7 +785,7 @@ export function AdminDashboardClient() {
                     next[idx] = { ...art, title: e.target.value };
                     setStore({ ...store, articles: next });
                   }}
-                  className="w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] px-3 py-2 text-sm"
+                  className="w-full rounded-lg border border-white/15 bg-[#171513] px-3 py-2 text-sm"
                 />
                 <label className="flex shrink-0 items-center gap-2 text-xs">
                   <input
@@ -809,7 +809,7 @@ export function AdminDashboardClient() {
                   next[idx] = { ...art, excerpt: e.target.value };
                   setStore({ ...store, articles: next });
                 }}
-                className="w-full rounded-lg border border-[#252525]/20 bg-[#FAF7F0] p-3 text-sm"
+                className="w-full rounded-lg border border-white/15 bg-[#171513] p-3 text-sm"
               />
             </div>
           ))}

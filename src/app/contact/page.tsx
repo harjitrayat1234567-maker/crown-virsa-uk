@@ -29,13 +29,13 @@ export default async function ContactPage() {
     : "";
 
   return (
-    <section className="bg-[#FAF7F0] pt-28 pb-24 text-[#252525] sm:pt-32">
+    <section className="bg-[#0E0D0C] pt-28 pb-24 text-[#F6F1E7] sm:pt-32">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-10">
         <p className="eyebrow">Contact &amp; Booking</p>
-        <h1 className="display-hero mt-3 text-[#252525]">
+        <h1 className="display-hero mt-3 text-[#F6F1E7]">
           Bring Punjab Bhangra Crew to Your Event
         </h1>
-        <p className="mt-4 max-w-2xl text-base text-[#625D55]">
+        <p className="mt-4 max-w-2xl text-base text-[#F6F1E7]/75">
           For availability, cast size, and performance enquiries across the
           United Kingdom, reach us directly below or complete our 7-step booking
           enquiry form.
@@ -44,42 +44,42 @@ export default async function ContactPage() {
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           <a
             href={telHref}
-            className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-7 transition-colors hover:border-[#722F37]"
+            className="rounded-2xl border border-white/10 bg-[#171513] p-7 transition-colors hover:border-[#722F37]"
           >
-            <Phone className="h-5 w-5 text-[#722F37]" />
-            <p className="mt-4 font-editorial text-2xl text-[#252525]">
+            <Phone className="h-5 w-5 text-[#C8A45D]" />
+            <p className="mt-4 font-editorial text-2xl text-[#F6F1E7]">
               Click to Call
             </p>
-            <p className="mt-2 text-sm font-medium text-[#722F37]">
+            <p className="mt-2 text-sm font-medium text-[#C8A45D]">
               {settings.phone}
             </p>
-            <p className="mt-1 text-xs text-[#625D55]">
+            <p className="mt-1 text-xs text-[#F6F1E7]/75">
               Direct telephone enquiries
             </p>
           </a>
 
           <a
             href={mailHref}
-            className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-7 transition-colors hover:border-[#722F37]"
+            className="rounded-2xl border border-white/10 bg-[#171513] p-7 transition-colors hover:border-[#722F37]"
           >
-            <Mail className="h-5 w-5 text-[#722F37]" />
-            <p className="mt-4 font-editorial text-2xl text-[#252525]">
+            <Mail className="h-5 w-5 text-[#C8A45D]" />
+            <p className="mt-4 font-editorial text-2xl text-[#F6F1E7]">
               Email Enquiry
             </p>
-            <p className="mt-2 break-all text-sm font-medium text-[#722F37]">
+            <p className="mt-2 break-all text-sm font-medium text-[#C8A45D]">
               {settings.email}
             </p>
-            <p className="mt-1 text-xs text-[#625D55]">
+            <p className="mt-1 text-xs text-[#F6F1E7]/75">
               Weddings, corporate &amp; general enquiries
             </p>
           </a>
 
-          <div className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-7">
-            <MapPin className="h-5 w-5 text-[#722F37]" />
-            <p className="mt-4 font-editorial text-2xl text-[#252525]">
+          <div className="rounded-2xl border border-white/10 bg-[#171513] p-7">
+            <MapPin className="h-5 w-5 text-[#C8A45D]" />
+            <p className="mt-4 font-editorial text-2xl text-[#F6F1E7]">
               Service Coverage
             </p>
-            <p className="mt-2 text-sm text-[#625D55]">
+            <p className="mt-2 text-sm text-[#F6F1E7]/75">
               {settings.officeAddress}
             </p>
             {waHref ? (
@@ -87,19 +87,19 @@ export default async function ContactPage() {
                 href={waHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#722F37] hover:underline"
+                className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#C8A45D] hover:underline"
               >
                 <MessageCircle className="h-3.5 w-3.5" />
                 WhatsApp Enquiry
               </a>
             ) : (
-              <p className="mt-2 text-xs text-[#625D55]">
+              <p className="mt-2 text-xs text-[#F6F1E7]/75">
                 Instagram:{" "}
                 <a
                   href={settings.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-medium text-[#722F37] hover:underline"
+                  className="font-medium text-[#C8A45D] hover:underline"
                 >
                   @punjab_bhangra_crew
                 </a>
@@ -118,7 +118,7 @@ export default async function ContactPage() {
           </Link>
           <Link
             href="/corporate-events#corporate-enquiry"
-            className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#B39765] bg-[#F5F0E7] px-7 py-3 text-xs font-semibold text-[#252525] hover:border-[#722F37]"
+            className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#B39765] bg-[#171513] px-7 py-3 text-xs font-semibold text-[#F6F1E7] hover:border-[#722F37]"
           >
             Corporate Enquiry Form
           </Link>

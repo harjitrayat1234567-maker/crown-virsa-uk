@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { LocationItem, ServiceItem, SiteSettings } from "@/types";
 
 interface FooterProps {
@@ -15,60 +15,64 @@ export function Footer({ settings, services, locations }: FooterProps) {
   const mailHref = `mailto:${settings.email}`;
 
   return (
-    <footer className="border-t border-[#B39765]/30 bg-[#EDE5D8] text-[#252525] pb-24 lg:pb-0">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-10 lg:py-20">
+    <footer className="bg-[#0E0D0C] px-3 pt-10 pb-24 text-[#F6F1E7] sm:px-6 lg:px-10 lg:pb-12">
+      <div className="mx-auto max-w-7xl rounded-[2rem] border border-white/12 bg-white/[0.04] p-7 shadow-[0_24px_70px_rgba(0,0,0,0.45)] backdrop-blur-2xl sm:p-10 lg:p-14">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Official Brand Column */}
           <div className="lg:col-span-4">
             <Link href="/" className="inline-flex items-center gap-3">
-              <Image
-                src="/images/pbc-logo.png"
-                alt="Punjab Bhangra Crew official logo"
-                width={52}
-                height={56}
-                className="h-14 w-auto object-contain"
-              />
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FAF7F0] p-1.5">
+                <Image
+                  src="/images/pbc-logo.png"
+                  alt="Punjab Bhangra Crew official logo"
+                  width={42}
+                  height={46}
+                  className="h-9 w-auto object-contain"
+                />
+              </span>
               <div>
-                <p className="font-editorial text-2xl font-semibold text-[#252525]">
+                <p className="font-editorial text-2xl text-[#F6F1E7]">
                   {settings.brandName}
                 </p>
-                <p className="text-xs text-[#625D55]">{settings.tagline}</p>
+                <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
+                  United Kingdom
+                </p>
               </div>
             </Link>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#625D55]">
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#F6F1E7]/70">
               High-energy Punjabi Bhangra performances, dhol players, live
-              music, Band Baja, and interactive cultural workshops led by{" "}
+              music, Band Baja, and cultural workshops led by{" "}
               {settings.founderName} across the United Kingdom.
             </p>
-            <div className="mt-6 space-y-2.5 text-sm text-[#252525]">
+            <div className="mt-6 space-y-2.5 text-sm text-[#F6F1E7]/80">
               <p className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#722F37]" />
-                <a href={telHref} className="hover:text-[#722F37]">
+                <Phone className="h-4 w-4 shrink-0 text-[#C8A45D]" />
+                <a href={telHref} className="hover:text-[#C8A45D]">
                   {settings.phone}
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
-                <Mail className="h-4 w-4 shrink-0 text-[#722F37]" />
-                <a href={mailHref} className="hover:text-[#722F37]">
+                <Mail className="h-4 w-4 shrink-0 text-[#C8A45D]" />
+                <a href={mailHref} className="hover:text-[#C8A45D]">
                   {settings.email}
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
-                <MapPin className="h-4 w-4 shrink-0 text-[#722F37]" />
-                <span className="text-[#625D55]">{settings.officeAddress}</span>
+                <MapPin className="h-4 w-4 shrink-0 text-[#C8A45D]" />
+                <span>{settings.officeAddress}</span>
               </p>
             </div>
           </div>
 
           {/* Services Links */}
           <div className="lg:col-span-3">
-            <p className="eyebrow">Entertainment Services</p>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#625D55]">
+            <p className="eyebrow text-[#C8A45D]">Entertainment Services</p>
+            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
               {services.map((srv) => (
                 <li key={srv.slug}>
                   <Link
                     href={`/services/${srv.slug}`}
-                    className="transition-colors hover:text-[#722F37]"
+                    className="inline-flex items-center gap-1 transition-colors hover:text-[#C8A45D]"
                   >
                     {srv.title}
                   </Link>
@@ -77,43 +81,43 @@ export function Footer({ settings, services, locations }: FooterProps) {
             </ul>
           </div>
 
-          {/* Explore Links */}
+          {/* Agency & UK Coverage */}
           <div className="lg:col-span-2">
-            <p className="eyebrow">Explore</p>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#625D55]">
+            <p className="eyebrow text-[#C8A45D]">Explore</p>
+            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
               <li>
-                <Link href="/corporate-events" className="hover:text-[#722F37]">
+                <Link href="/corporate-events" className="hover:text-[#C8A45D]">
                   Corporate Events
                 </Link>
               </li>
               <li>
-                <Link href="/weddings" className="hover:text-[#722F37]">
+                <Link href="/weddings" className="hover:text-[#C8A45D]">
                   Weddings
                 </Link>
               </li>
               <li>
-                <Link href="/gallery" className="hover:text-[#722F37]">
+                <Link href="/gallery" className="hover:text-[#C8A45D]">
                   Image Gallery
                 </Link>
               </li>
               <li>
-                <Link href="/gallery#videos" className="hover:text-[#722F37]">
+                <Link href="/gallery#videos" className="hover:text-[#C8A45D]">
                   Video Gallery
                 </Link>
               </li>
               <li>
-                <Link href="/locations" className="hover:text-[#722F37]">
+                <Link href="/locations" className="hover:text-[#C8A45D]">
                   UK Locations
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-[#722F37]">
+                <Link href="/about" className="hover:text-[#C8A45D]">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-[#722F37]">
-                  Contact &amp; Booking
+                <Link href="/contact" className="hover:text-[#C8A45D]">
+                  Contact
                 </Link>
               </li>
             </ul>
@@ -121,29 +125,29 @@ export function Footer({ settings, services, locations }: FooterProps) {
 
           {/* Verified UK Cities & Booking */}
           <div className="lg:col-span-3">
-            <p className="eyebrow">UK Service Areas</p>
-            <div className="mt-4 flex flex-wrap gap-2">
+            <p className="eyebrow text-[#C8A45D]">Verified UK Cities</p>
+            <div className="mt-5 flex flex-wrap gap-2">
               {locations.slice(0, 8).map((loc) => (
                 <Link
                   key={loc.slug}
                   href={`/locations/${loc.slug}`}
-                  className="rounded-full border border-[#252525]/15 bg-[#FAF7F0] px-3 py-1 text-xs text-[#252525] transition-colors hover:border-[#722F37] hover:text-[#722F37]"
+                  className="rounded-full border border-white/15 bg-white/[0.03] px-3 py-1 text-xs text-[#F6F1E7]/75 transition-colors hover:border-[#C8A45D] hover:text-[#C8A45D]"
                 >
                   {loc.city}
                 </Link>
               ))}
             </div>
-
-            <div className="mt-6 rounded-xl border border-[#B39765]/35 bg-[#FAF7F0] p-4">
-              <p className="font-editorial text-lg text-[#252525]">
-                Planning an Event?
-              </p>
-              <p className="mt-1 text-xs leading-relaxed text-[#625D55]">
+            <div className="mt-6 rounded-2xl border border-[#C8A45D]/25 bg-white/[0.04] p-4 backdrop-blur-md">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
+                <ShieldCheck className="h-4 w-4" />
+                UK Bookings
+              </div>
+              <p className="mt-2 text-xs leading-relaxed text-[#F6F1E7]/65">
                 {settings.insuranceNote}
               </p>
               <Link
                 href="/book"
-                className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#722F37] hover:underline"
+                className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D] hover:underline"
               >
                 Enquire Online
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -153,31 +157,31 @@ export function Footer({ settings, services, locations }: FooterProps) {
         </div>
 
         {/* Bottom Legal, Social Logos & Credit Bar */}
-        <div className="mt-12 flex flex-col gap-5 border-t border-[#252525]/15 pt-8 text-xs text-[#625D55] lg:flex-row lg:items-center lg:justify-between">
+        <div className="mt-12 flex flex-col gap-6 border-t border-white/10 pt-8 text-xs text-[#F6F1E7]/60 lg:flex-row lg:items-center lg:justify-between">
           <div className="space-y-1">
             <p>
               &copy; {new Date().getFullYear()} {settings.brandName} (
               punjabbhangracrew.com). All rights reserved.
             </p>
-            <p className="font-medium text-[#722F37]">
+            <p className="font-medium text-[#C8A45D]">
               Created by coderwithcloud
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-5">
-            <Link href="/privacy-policy" className="hover:text-[#722F37]">
+            <Link href="/privacy-policy" className="hover:text-[#C8A45D]">
               Privacy Policy
             </Link>
-            <Link href="/cookie-policy" className="hover:text-[#722F37]">
+            <Link href="/cookie-policy" className="hover:text-[#C8A45D]">
               Cookie Policy
             </Link>
-            <Link href="/terms" className="hover:text-[#722F37]">
+            <Link href="/terms" className="hover:text-[#C8A45D]">
               Terms
             </Link>
-            <Link href="/booking-policy" className="hover:text-[#722F37]">
+            <Link href="/booking-policy" className="hover:text-[#C8A45D]">
               Booking Policy
             </Link>
-            <Link href="/admin" className="font-medium text-[#252525] hover:text-[#722F37]">
+            <Link href="/admin" className="text-[#C8A45D]/85 hover:text-[#C8A45D]">
               Admin
             </Link>
 
@@ -191,7 +195,7 @@ export function Footer({ settings, services, locations }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Punjab Bhangra Crew on Instagram"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#252525]/15 bg-[#FAF7F0] text-[#252525] transition-colors hover:border-[#722F37] hover:text-[#722F37]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-[#F6F1E7] transition-all hover:border-[#C8A45D] hover:text-[#C8A45D]"
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -213,7 +217,7 @@ export function Footer({ settings, services, locations }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Punjab Bhangra Crew on Facebook"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#252525]/15 bg-[#FAF7F0] text-[#252525] transition-colors hover:border-[#722F37] hover:text-[#722F37]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.05] text-[#F6F1E7] transition-all hover:border-[#C8A45D] hover:text-[#C8A45D]"
               >
                 <svg
                   viewBox="0 0 24 24"

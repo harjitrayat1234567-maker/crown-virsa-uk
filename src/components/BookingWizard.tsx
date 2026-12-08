@@ -200,39 +200,39 @@ export function BookingWizard({
 
   if (confirmation) {
     return (
-      <div className="rounded-2xl border border-[#B39765]/40 bg-[#F5F0E7] p-8 text-[#252525] sm:p-10 editorial-shadow">
-        <CheckCircle2 className="h-12 w-12 text-[#722F37]" />
+      <div className="rounded-2xl border border-[#B39765]/40 bg-[#171513] p-8 text-[#F6F1E7] sm:p-10 editorial-shadow">
+        <CheckCircle2 className="h-12 w-12 text-[#C8A45D]" />
         <p className="eyebrow mt-5">Enquiry Received</p>
-        <h2 className="display-section mt-2 text-[#252525]">
+        <h2 className="display-section mt-2 text-[#F6F1E7]">
           Thank You, {contactName}
         </h2>
-        <div className="mt-6 rounded-xl border border-[#252525]/10 bg-[#FAF7F0] p-5">
-          <p className="text-xs font-medium text-[#625D55]">
+        <div className="mt-6 rounded-xl border border-white/10 bg-[#171513] p-5">
+          <p className="text-xs font-medium text-[#F6F1E7]/75">
             Unique Enquiry Reference
           </p>
-          <p className="mt-1 font-editorial text-3xl text-[#722F37]">
+          <p className="mt-1 font-editorial text-3xl text-[#C8A45D]">
             {confirmation.reference}
           </p>
-          <p className="mt-3 text-sm leading-relaxed text-[#625D55]">
+          <p className="mt-3 text-sm leading-relaxed text-[#F6F1E7]/75">
             {confirmation.acknowledgementNote}
           </p>
         </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-3 text-sm text-[#625D55] sm:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-3 text-sm text-[#F6F1E7]/75 sm:grid-cols-2">
           <p>
-            <strong className="text-[#252525]">Services:</strong>{" "}
+            <strong className="text-[#F6F1E7]">Services:</strong>{" "}
             {selectedServices.join(", ")}
           </p>
           <p>
-            <strong className="text-[#252525]">Event Date:</strong>{" "}
+            <strong className="text-[#F6F1E7]">Event Date:</strong>{" "}
             {formatUkDate(eventDate)}
           </p>
           <p>
-            <strong className="text-[#252525]">Location:</strong> {location} (
+            <strong className="text-[#F6F1E7]">Location:</strong> {location} (
             {postcode.toUpperCase()})
           </p>
           <p>
-            <strong className="text-[#252525]">Status:</strong> New Enquiry
+            <strong className="text-[#F6F1E7]">Status:</strong> New Enquiry
             (Provisional)
           </p>
         </div>
@@ -250,7 +250,7 @@ export function BookingWizard({
   }
 
   return (
-    <div className="rounded-2xl border border-[#252525]/12 bg-[#F5F0E7] p-6 text-[#252525] sm:p-10 editorial-shadow">
+    <div className="rounded-2xl border border-white/10 bg-[#171513] p-6 text-[#F6F1E7] sm:p-10 editorial-shadow">
       <input
         type="text"
         name="website"
@@ -263,7 +263,7 @@ export function BookingWizard({
       />
 
       <div className="mb-8">
-        <div className="flex items-center justify-between text-xs font-semibold text-[#722F37]">
+        <div className="flex items-center justify-between text-xs font-semibold text-[#C8A45D]">
           <span>Step {step} of 7</span>
           <span>UK Booking Enquiry</span>
         </div>
@@ -277,10 +277,10 @@ export function BookingWizard({
 
       {step === 1 && (
         <div>
-          <h2 className="font-editorial text-3xl text-[#252525]">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Select Your Entertainment Services
           </h2>
-          <p className="mt-2 text-sm text-[#625D55]">
+          <p className="mt-2 text-sm text-[#F6F1E7]/75">
             You may select multiple services for the same event.
           </p>
           <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -293,13 +293,13 @@ export function BookingWizard({
                   onClick={() => toggleService(srv.title)}
                   className={`flex min-h-[64px] items-center justify-between gap-3 rounded-xl border p-4 text-left transition-all ${
                     checked
-                      ? "border-[#722F37] bg-[#FAF7F0] text-[#252525]"
-                      : "border-[#252525]/12 bg-[#FAF7F0]/70 text-[#252525] hover:border-[#B39765]"
+                      ? "border-[#722F37] bg-[#171513] text-[#F6F1E7]"
+                      : "border-white/10 bg-[#171513]/70 text-[#F6F1E7] hover:border-[#B39765]"
                   }`}
                 >
                   <div>
                     <p className="font-editorial text-xl">{srv.title}</p>
-                    <p className="text-xs text-[#625D55]">{srv.shortTitle}</p>
+                    <p className="text-xs text-[#F6F1E7]/75">{srv.shortTitle}</p>
                   </div>
                   <span
                     className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border ${
@@ -319,7 +319,7 @@ export function BookingWizard({
 
       {step === 2 && (
         <div>
-          <h2 className="font-editorial text-3xl text-[#252525]">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             What Type of Event Are You Hosting?
           </h2>
           <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -332,8 +332,8 @@ export function BookingWizard({
                   onClick={() => setEventType(type)}
                   className={`min-h-[54px] rounded-xl border px-4 py-3 text-left text-sm font-medium transition-all ${
                     active
-                      ? "border-[#722F37] bg-[#FAF7F0] text-[#722F37]"
-                      : "border-[#252525]/12 bg-[#FAF7F0]/70 text-[#252525] hover:border-[#B39765]"
+                      ? "border-[#722F37] bg-[#171513] text-[#C8A45D]"
+                      : "border-white/10 bg-[#171513]/70 text-[#F6F1E7] hover:border-[#B39765]"
                   }`}
                 >
                   {type}
@@ -346,29 +346,29 @@ export function BookingWizard({
 
       {step === 3 && (
         <div className="space-y-5">
-          <h2 className="font-editorial text-3xl text-[#252525]">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Event Date &amp; Preferred Time
           </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 Event Date *
               </label>
               <input
                 type="date"
                 value={eventDate}
                 onChange={(e) => setEventDate(e.target.value)}
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 Preferred Time Window
               </label>
               <select
                 value={preferredTime}
                 onChange={(e) => setPreferredTime(e.target.value)}
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               >
                 <option>Morning (08:00 – 12:00)</option>
                 <option>Afternoon (12:00 – 17:00)</option>
@@ -382,30 +382,30 @@ export function BookingWizard({
 
       {step === 4 && (
         <div className="space-y-5">
-          <h2 className="font-editorial text-3xl text-[#252525]">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Event Location &amp; UK Postcode
           </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 City &amp; Venue Name *
               </label>
               <input
                 value={location}
                 onChange={(e) => setLocation(e.target.value)}
                 placeholder="e.g. Derby / London"
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 UK Postcode *
               </label>
               <input
                 value={postcode}
                 onChange={(e) => setPostcode(e.target.value)}
                 placeholder="e.g. SW1A 1AA"
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm uppercase text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm uppercase text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
           </div>
@@ -414,29 +414,29 @@ export function BookingWizard({
 
       {step === 5 && (
         <div className="space-y-5">
-          <h2 className="font-editorial text-3xl text-[#252525]">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Expected Attendance &amp; Estimated Budget (GBP)
           </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 Expected Guest Count *
               </label>
               <input
                 value={guestCount}
                 onChange={(e) => setGuestCount(e.target.value)}
                 placeholder="e.g. 200 guests"
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 Estimated Budget (GBP)
               </label>
               <select
                 value={budgetGbp}
                 onChange={(e) => setBudgetGbp(e.target.value)}
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               >
                 {BUDGET_OPTIONS.map((opt) => (
                   <option key={opt}>{opt}</option>
@@ -449,37 +449,37 @@ export function BookingWizard({
 
       {step === 6 && (
         <div className="space-y-4">
-          <h2 className="font-editorial text-3xl text-[#252525]">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Your Contact Details
           </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 Full Name *
               </label>
               <input
                 value={contactName}
                 onChange={(e) => setContactName(e.target.value)}
                 placeholder="Your full name"
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 Company / Family Name (Optional)
               </label>
               <input
                 value={companyName}
                 onChange={(e) => setCompanyName(e.target.value)}
                 placeholder="Organisation or family name"
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 Email Address *
               </label>
               <input
@@ -487,24 +487,24 @@ export function BookingWizard({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.co.uk"
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+              <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
                 UK Phone Number *
               </label>
               <input
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="e.g. +44 7411 496767"
-                className="min-h-[48px] w-full rounded-lg border border-[#252525]/20 bg-white px-4 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
               />
             </div>
           </div>
 
           <div>
-            <label className="mb-1.5 block text-xs font-medium text-[#625D55]">
+            <label className="mb-1.5 block text-xs font-medium text-[#F6F1E7]/75">
               Additional Requirements
             </label>
             <textarea
@@ -512,7 +512,7 @@ export function BookingWizard({
               value={requirements}
               onChange={(e) => setRequirements(e.target.value)}
               placeholder="Performance timings, music notes, or venue details..."
-              className="w-full rounded-lg border border-[#252525]/20 bg-white p-3.5 text-sm text-[#252525] focus:border-[#722F37] focus:outline-none"
+              className="w-full rounded-lg border border-white/15 bg-[#0E0D0C] p-3.5 text-sm text-[#F6F1E7] focus:border-[#722F37] focus:outline-none"
             />
           </div>
         </div>
@@ -520,41 +520,41 @@ export function BookingWizard({
 
       {step === 7 && (
         <div className="space-y-5">
-          <h2 className="font-editorial text-3xl text-[#252525]">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Review Your Enquiry
           </h2>
-          <div className="space-y-2.5 rounded-xl border border-[#252525]/10 bg-[#FAF7F0] p-5 text-sm text-[#252525]">
+          <div className="space-y-2.5 rounded-xl border border-white/10 bg-[#171513] p-5 text-sm text-[#F6F1E7]">
             <p>
-              <strong className="text-[#722F37]">Services:</strong>{" "}
+              <strong className="text-[#C8A45D]">Services:</strong>{" "}
               {selectedServices.join(", ")}
             </p>
             <p>
-              <strong className="text-[#722F37]">Event Type:</strong> {eventType}
+              <strong className="text-[#C8A45D]">Event Type:</strong> {eventType}
             </p>
             <p>
-              <strong className="text-[#722F37]">Date &amp; Time:</strong>{" "}
+              <strong className="text-[#C8A45D]">Date &amp; Time:</strong>{" "}
               {formatUkDate(eventDate)} &bull; {preferredTime}
             </p>
             <p>
-              <strong className="text-[#722F37]">Location:</strong> {location} (
+              <strong className="text-[#C8A45D]">Location:</strong> {location} (
               {postcode.toUpperCase()})
             </p>
             <p>
-              <strong className="text-[#722F37]">Attendance &amp; Budget:</strong>{" "}
+              <strong className="text-[#C8A45D]">Attendance &amp; Budget:</strong>{" "}
               {guestCount} &bull; {budgetGbp}
             </p>
             <p>
-              <strong className="text-[#722F37]">Contact:</strong> {contactName}{" "}
+              <strong className="text-[#C8A45D]">Contact:</strong> {contactName}{" "}
               &bull; {email} &bull; {phone}
             </p>
             {requirements && (
               <p>
-                <strong className="text-[#722F37]">Notes:</strong> {requirements}
+                <strong className="text-[#C8A45D]">Notes:</strong> {requirements}
               </p>
             )}
           </div>
-          <p className="flex items-start gap-2 text-xs text-[#625D55]">
-            <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#722F37]" />
+          <p className="flex items-start gap-2 text-xs text-[#F6F1E7]/75">
+            <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A45D]" />
             Submitting an enquiry checks genuine availability and does not
             constitute a confirmed booking until agreed directly.
           </p>
@@ -567,12 +567,12 @@ export function BookingWizard({
         </p>
       )}
 
-      <div className="mt-8 flex items-center justify-between gap-4 border-t border-[#252525]/10 pt-6">
+      <div className="mt-8 flex items-center justify-between gap-4 border-t border-white/10 pt-6">
         {step > 1 ? (
           <button
             type="button"
             onClick={prevStep}
-            className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-[#252525]/20 bg-[#FAF7F0] px-5 py-2.5 text-xs font-semibold text-[#252525] hover:border-[#722F37]"
+            className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-white/15 bg-[#171513] px-5 py-2.5 text-xs font-semibold text-[#F6F1E7] hover:border-[#722F37]"
           >
             <ArrowLeft className="h-4 w-4" />
             Back
