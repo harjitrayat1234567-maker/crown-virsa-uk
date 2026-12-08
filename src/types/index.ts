@@ -56,6 +56,10 @@ export interface LocationItem {
   travelNote: string;
   seoTitle: string;
   seoDescription: string;
+  suburbs?: string[];
+  popularVenues?: string[];
+  nearbySlugs?: string[];
+  faqs?: { question: string; answer: string }[];
 }
 
 export type GalleryCategory =
@@ -93,12 +97,27 @@ export interface TestimonialItem {
   isPlaceholder?: boolean;
 }
 
+export interface BlogArticleSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
+export interface BlogArticleTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface BlogArticle {
   id: string;
   slug: string;
   title: string;
   excerpt: string;
   content: string[];
+  sections?: BlogArticleSection[];
+  table?: BlogArticleTable;
+  faqs?: { question: string; answer: string }[];
   category: string;
   publishedAt: string;
   readTime: string;

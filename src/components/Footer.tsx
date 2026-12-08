@@ -52,14 +52,14 @@ export function Footer({ settings, services, locations }: FooterProps) {
                   {settings.brandName}
                 </p>
                 <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
-                  United Kingdom
+                  Est. 2013 &bull; United Kingdom
                 </p>
               </div>
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#F6F1E7]/70">
               High-energy Punjabi Bhangra performances, dhol players, live
-              music, Band Baja, and cultural workshops led by{" "}
-              {settings.founderName} across the United Kingdom.
+              music, Band Baja, weekly Derby Bhangra classes, and corporate
+              workshops led by {settings.founderName} across 50+ UK cities.
             </p>
             <div className="mt-6 space-y-2.5 text-sm text-[#F6F1E7]/80">
               <p className="flex items-center gap-2.5">
@@ -87,7 +87,7 @@ export function Footer({ settings, services, locations }: FooterProps) {
                 >
                   <span>{settings.officeAddress}</span>
                   <span className="mt-1 block text-xs font-medium text-[#C8A45D] underline underline-offset-2">
-                    Current Location (Google Maps)
+                    Current Location (Google Maps &bull; 5.0 ★ 42 Reviews)
                   </span>
                 </a>
               </p>
@@ -155,6 +155,11 @@ export function Footer({ settings, services, locations }: FooterProps) {
                     </Link>
                   </li>
                   <li>
+                    <Link href="/journal" className="hover:text-[#C8A45D]">
+                      UK Guides &amp; Blog
+                    </Link>
+                  </li>
+                  <li>
                     <Link href="/gallery" className="hover:text-[#C8A45D]">
                       Image Gallery
                     </Link>
@@ -191,7 +196,7 @@ export function Footer({ settings, services, locations }: FooterProps) {
                 className="flex min-h-[48px] w-full items-center justify-between px-5 py-3 text-left"
               >
                 <span className="eyebrow text-[#C8A45D]">
-                  Verified UK Cities
+                  Verified UK Cities ({locations.length})
                 </span>
                 <ChevronDown
                   className={`h-4 w-4 text-[#C8A45D] transition-transform duration-200 ${
@@ -246,6 +251,11 @@ export function Footer({ settings, services, locations }: FooterProps) {
                 </Link>
               </li>
               <li>
+                <Link href="/journal" className="hover:text-[#C8A45D]">
+                  UK Guides &amp; Blog
+                </Link>
+              </li>
+              <li>
                 <Link href="/gallery" className="hover:text-[#C8A45D]">
                   Image Gallery
                 </Link>
@@ -276,9 +286,9 @@ export function Footer({ settings, services, locations }: FooterProps) {
           {/* Verified UK Cities (Desktop) + Booking Card */}
           <div className="lg:col-span-3">
             <div className="hidden lg:block">
-              <p className="eyebrow text-[#C8A45D]">Verified UK Cities</p>
+              <p className="eyebrow text-[#C8A45D]">Featured UK Hubs</p>
               <div className="mt-5 flex flex-wrap gap-2">
-                {locations.slice(0, 10).map((loc) => (
+                {locations.slice(0, 12).map((loc) => (
                   <Link
                     key={loc.slug}
                     href={`/locations/${loc.slug}`}
@@ -309,8 +319,29 @@ export function Footer({ settings, services, locations }: FooterProps) {
           </div>
         </div>
 
+        {/* Desktop-Visible & Crawler-Indexed Complete UK Service Locations Mesh */}
+        <details className="group mt-10 rounded-2xl border border-white/10 bg-white/[0.02] px-5 py-4">
+          <summary className="flex cursor-pointer list-none items-center justify-between text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
+            <span>
+              All {locations.length} UK Cities &amp; Asian Wedding Service Areas
+            </span>
+            <ChevronDown className="h-4 w-4 text-[#C8A45D] transition-transform duration-200 group-open:rotate-180" />
+          </summary>
+          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-t border-white/10 pt-4 text-xs text-[#F6F1E7]/70">
+            {locations.map((loc) => (
+              <Link
+                key={loc.slug}
+                href={`/locations/${loc.slug}`}
+                className="transition-colors hover:text-[#C8A45D]"
+              >
+                Dhol &amp; Bhangra {loc.city}
+              </Link>
+            ))}
+          </div>
+        </details>
+
         {/* Bottom Legal, Social Logos & Credit Bar */}
-        <div className="mt-12 flex flex-col gap-6 border-t border-white/10 pt-8 text-xs text-[#F6F1E7]/60 lg:flex-row lg:items-center lg:justify-between">
+        <div className="mt-10 flex flex-col gap-6 border-t border-white/10 pt-8 text-xs text-[#F6F1E7]/60 lg:flex-row lg:items-center lg:justify-between">
           <div className="space-y-1">
             <p>
               &copy; {new Date().getFullYear()} {settings.brandName} (

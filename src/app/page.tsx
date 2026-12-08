@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { readStore } from "@/lib/store";
+import { buildVideoGallerySchema } from "@/lib/schema";
 import { formatGbp } from "@/lib/validation";
 import { HeroSection } from "@/components/HeroSection";
 import { SeamlessMarquee } from "@/components/SeamlessMarquee";
@@ -34,11 +35,17 @@ export default async function HomePage() {
     })),
   };
 
+  const videoGallerySchema = buildVideoGallerySchema();
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoGallerySchema) }}
       />
       {/* 1. Hero (#0E0D0C) */}
       <HeroSection
@@ -312,7 +319,7 @@ export default async function HomePage() {
           </div>
 
           <div className="mt-7 flex gap-3 overflow-x-auto pb-2 no-scrollbar lg:flex-wrap lg:overflow-visible">
-            {activeLocations.map((loc) => (
+            {activeLocations.slice(0, 24).map((loc) => (
               <Link
                 key={loc.slug}
                 href={`/locations/${loc.slug}`}
@@ -322,6 +329,15 @@ export default async function HomePage() {
                 {loc.city}
               </Link>
             ))}
+            {activeLocations.length > 24 && (
+              <Link
+                href="/locations"
+                className="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border border-[#C8A45D]/60 bg-[#C8A45D]/10 px-5 py-2 text-xs font-semibold text-[#C8A45D] transition-colors hover:bg-[#C8A45D] hover:text-[#0E0D0C]"
+              >
+                +{activeLocations.length - 24} More UK Cities &amp; Suburbs
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </Link>
+            )}
           </div>
 
           <GoogleReviewsSection
@@ -411,8 +427,9 @@ export default async function HomePage() {
             Bring Punjab Bhangra Crew to Your Event
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#F6F1E7]/80 sm:text-base">
-            Complete our 7-step booking brief or call us directly to check
-            availability for your UK wedding, corporate event, or celebration.
+            Complete our 5-step WhatsApp booking brief in under 60 seconds or
+            call us directly to check availability for your UK wedding,
+            corporate event, or celebration.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link

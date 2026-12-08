@@ -29,11 +29,12 @@ export async function readStore(): Promise<SiteStore> {
   if (existingPath) {
     try {
       const raw = await fs.readFile(existingPath, "utf-8");
-      const parsed = JSON.parse(raw) as SiteStore;
+      const parsed = JSON.parse(raw) as Partial<SiteStore>;
       memoryStore = {
-        ...INITIAL_STORE,
-        ...parsed,
-        settings: { ...INITIAL_STORE.settings, ...(parsed.settings || {}) },
+        ...structuredClone(INITIAL_STORE),
+        enquiries: Array.isArray(parsed.enquiries)
+          ? parsed.enquiries
+          : INITIAL_STORE.enquiries,
       };
       return memoryStore;
     } catch {

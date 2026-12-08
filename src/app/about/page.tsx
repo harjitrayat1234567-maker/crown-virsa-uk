@@ -4,11 +4,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { readStore } from "@/lib/store";
+import { buildBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "About Punjab Bhangra Crew | Harjit Singh",
+  title: "About Punjab Bhangra Crew | Est. 2013 in Derby • Harjit Singh",
   description:
-    "Learn about Punjab Bhangra Crew — led by Harjit Singh, bringing authentic Punjabi Bhangra, dhol, live music, and cultural workshops to the UK.",
+    "Founded in 2013 and led by Harjit Singh from Derby (DE24 9AE), Punjab Bhangra Crew is a 5.0★ rated UK Bhangra dance troupe, Punjabi Dhol collective, and cultural workshop provider.",
   alternates: { canonical: "/about" },
 };
 
@@ -17,28 +18,62 @@ export const dynamic = "force-dynamic";
 export default async function AboutPage() {
   const store = await readStore();
   const { settings } = store;
+  const breadcrumbSchema = buildBreadcrumbSchema([
+    { name: "Home", path: "/" },
+    { name: "About Punjab Bhangra Crew", path: "/about" },
+  ]);
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <section className="bg-[#0E0D0C] pt-28 pb-16 text-[#F6F1E7] sm:pt-32 sm:pb-20">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
           <div className="lg:col-span-6">
-            <p className="eyebrow">Punjab to the UK Stage</p>
+            <p className="eyebrow text-[#C8A45D]">
+              Est. 2013 in Derby &bull; Punjab to the UK Stage
+            </p>
             <h1 className="display-hero mt-3 text-[#F6F1E7]">
               {settings.brandIntroTitle}
             </h1>
             <p className="mt-5 text-base leading-relaxed text-[#F6F1E7]/75">
               {settings.brandIntroBody}
             </p>
+
+            <dl className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {[
+                { label: "Active Since", value: "2013" },
+                { label: "Google Rating", value: "5.0 ★ (42)" },
+                { label: "Derby Classes", value: "Weekly Tue" },
+                { label: "UK Coverage", value: "50+ Cities" },
+              ].map((stat) => (
+                <div
+                  key={stat.label}
+                  className="rounded-xl border border-white/10 bg-[#171513] px-3.5 py-3"
+                >
+                  <dt className="text-[10px] uppercase tracking-[0.14em] text-[#F6F1E7]/65">
+                    {stat.label}
+                  </dt>
+                  <dd className="mt-1 font-editorial text-2xl text-[#C8A45D]">
+                    {stat.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+
             <div className="mt-7 rounded-2xl border border-[#C8A45D]/30 bg-[#171513] p-6">
               <p className="font-editorial text-2xl text-[#F6F1E7]">
-                {settings.founderName}
+                {settings.founderName} &mdash; Founder &amp; Lead Director
               </p>
               <p className="mt-2 text-sm leading-relaxed text-[#F6F1E7]/75">
-                Residing in the United Kingdom with roots in Punjab, Bharat,{" "}
-                {settings.founderName} leads Punjab Bhangra Crew with an emphasis
-                on collective rhythm, disciplined formations, traditional attire,
-                and genuine warmth on every stage.
+                Based at {settings.officeAddress} with deep roots in Punjab,{" "}
+                {settings.founderName} has led Punjab Bhangra Crew in the UK
+                community since 2013 — directing weekly Tuesday Bhangra classes
+                in Derby alongside nationwide wedding Baraats, Jaggo &amp;
+                Boliyan nights, stage performances, and corporate cultural
+                workshops.
               </p>
             </div>
           </div>

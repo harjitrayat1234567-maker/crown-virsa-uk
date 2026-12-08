@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
 import { readStore } from "@/lib/store";
+import { buildGlobalSchemaGraph } from "@/lib/schema";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingContactDock } from "@/components/FloatingContactDock";
@@ -27,45 +28,50 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Punjab Bhangra Crew | Authentic Punjabi Entertainment UK",
+    default:
+      "Punjab Bhangra Crew | UK Bhangra Dancers, Dhol Players & Wedding Entertainment",
     template: "%s | Punjab Bhangra Crew",
   },
   description:
-    "Punjab Bhangra Crew — authentic Punjabi entertainment across the United Kingdom. Book Bhangra performances, dhol players, live singers, Band Baja, Bhangra classes, and corporate workshops.",
+    "Punjab Bhangra Crew (Est. 2013 in Derby, 5.0★ across 42 Google Reviews) — hire authentic Bhangra dancers, Punjabi Dhol players, Band Baja, live singers, weekly Derby Bhangra classes, and corporate Bhangra workshops across 50+ UK cities.",
   keywords: [
     "Punjab Bhangra Crew",
+    "Bhangra Dancers UK",
     "Dhol Players UK",
-    "Bhangra Entertainment UK",
-    "Bhangra Classes UK",
-    "Bhangra Workshops UK",
-    "Corporate Bhangra Workshops",
-    "Punjabi Wedding Entertainment UK",
-    "Live Punjabi Singers UK",
+    "Dhol Players Derby",
+    "Wedding Dhol Players UK",
+    "Corporate Bhangra Workshops UK",
+    "Bhangra Classes Derby",
     "Band Baja UK",
+    "Punjabi Wedding Entertainment UK",
     "Asian Wedding Entertainment UK",
+    "Jaggo and Boliyan UK",
+    "Live Punjabi Singers UK",
   ],
   openGraph: {
     type: "website",
     locale: "en_GB",
     url: siteUrl,
     siteName: "Punjab Bhangra Crew",
-    title: "Punjab Bhangra Crew | Authentic Punjabi Entertainment UK",
+    title:
+      "Punjab Bhangra Crew | UK Bhangra Dancers, Punjabi Dhol Players & Wedding Entertainment",
     description:
-      "Discover authentic Punjabi entertainment for weddings, corporate events, cultural celebrations and unforgettable experiences across the United Kingdom.",
+      "Est. 2013 in Derby & rated 5.0★ (42 Google Reviews). Book Bhangra dance troupes, live Dhol players, Band Baja, Punjabi vocalists, and corporate Bhangra workshops across the UK.",
     images: [
       {
         url: "/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg",
         width: 2048,
         height: 1536,
-        alt: "Punjab Bhangra Crew performing in traditional Punjabi attire",
+        alt: "Punjab Bhangra Crew performing in traditional Punjabi attire across the UK",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Punjab Bhangra Crew | Authentic Punjabi Entertainment UK",
+    title:
+      "Punjab Bhangra Crew | UK Bhangra Dancers, Dhol Players & Wedding Entertainment",
     description:
-      "Tradition. Energy. Extraordinary Experiences. Across the United Kingdom.",
+      "Est. 2013 • 5.0★ (42 Google Reviews) • Bhangra Dancers, Dhol Players, Band Baja & Corporate Workshops Across 50+ UK Cities.",
     images: ["/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg"],
   },
   alternates: {
@@ -82,40 +88,7 @@ export default async function RootLayout({
 }>) {
   const store = await readStore();
   const activeLocations = store.locations.filter((l) => l.active);
-
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "EntertainmentBusiness",
-    name: store.settings.brandName,
-    description: store.settings.brandIntroBody,
-    url: siteUrl,
-    telephone: store.settings.phone,
-    email: store.settings.email,
-    founder: {
-      "@type": "Person",
-      name: store.settings.founderName,
-    },
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "28 Chelleston Road",
-      postalCode: "DE24 9AE",
-      addressLocality: "Derby",
-      addressRegion: "Derbyshire",
-      addressCountry: "GB",
-    },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "5.0",
-      reviewCount: "42",
-      bestRating: "5",
-    },
-    areaServed: "United Kingdom",
-    hasMap: store.settings.googleMapsUrl,
-    sameAs: [
-      store.settings.instagramUrl,
-      store.settings.facebookUrl,
-    ].filter(Boolean),
-  };
+  const globalSchemaGraph = buildGlobalSchemaGraph(store);
 
   return (
     <html
@@ -126,7 +99,7 @@ export default async function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(organizationSchema),
+            __html: JSON.stringify(globalSchemaGraph),
           }}
         />
         <Header
