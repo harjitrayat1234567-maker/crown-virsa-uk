@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
@@ -12,8 +12,40 @@ interface HeroSectionProps {
   subheadline: string;
 }
 
+const HERO_MOTION_IMAGES = [
+  {
+    src: "/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg",
+    alt: "Punjab Bhangra Crew Bhangra dancers and Punjabi Dhol players performing in traditional attire across the UK",
+  },
+  {
+    src: "/images/authentic/c064c5e8-970a-46f3-ad0f-ea8c61e63725.jpg",
+    alt: "Punjab Bhangra Crew stage formation in traditional Punjabi wardis",
+  },
+  {
+    src: "/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg",
+    alt: "Punjab Bhangra Crew wedding celebration attire in the UK",
+  },
+  {
+    src: "/images/authentic/bb91d37e-c7b6-48d8-becf-5d51824fcd16.jpg",
+    alt: "Punjab Bhangra Crew performing outdoors in Derby, United Kingdom",
+  },
+  {
+    src: "/images/authentic/e2a5042a-795c-43e1-94fd-2b79e3b85300.jpg",
+    alt: "Punjab Bhangra Crew live community stage showcase in the UK",
+  },
+];
+
 export function HeroSection({ headline, subheadline }: HeroSectionProps) {
   const reduced = useReducedMotion();
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    if (reduced) return;
+    const timer = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % HERO_MOTION_IMAGES.length);
+    }, 4200);
+    return () => clearInterval(timer);
+  }, [reduced]);
 
   const heroStats = [
     {
@@ -35,31 +67,48 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-[#0E0D0C] pt-[74px] pb-8 sm:flex sm:min-h-[100svh] sm:items-end sm:pt-28 sm:pb-20">
-      {/* On mobile: clean unobstructed photo at top; on sm+/laptop: full-bleed background */}
-      <motion.div
-        initial={reduced ? { scale: 1 } : { scale: 1.06 }}
-        animate={{ scale: 1 }}
-        transition={{ duration: 12, ease: "easeOut" }}
-        className="relative z-0 aspect-[16/11] w-full overflow-hidden sm:absolute sm:inset-0 sm:aspect-auto sm:h-full"
-      >
-        <Image
-          src="/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg"
-          alt="Punjab Bhangra Crew Bhangra dancers and Punjabi Dhol players performing in traditional attire across the UK"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-top opacity-95 sm:object-center sm:opacity-75"
-        />
-        {/* Mobile-only subtle bottom edge blend into #0E0D0C */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0E0D0C] to-transparent sm:hidden" />
-      </motion.div>
+    <section className="relative overflow-hidden bg-[#0E0D0C] pt-0 pb-8 sm:flex sm:min-h-[100svh] sm:items-end sm:pt-28 sm:pb-20">
+      {/* Continuous 5-Photo Cinematic Motion Reel: starts right at y=0 and dissolves smoothly via shadow gradients */}
+      <div className="relative z-0 aspect-[4/3] w-full overflow-hidden sm:absolute sm:inset-0 sm:aspect-auto sm:h-full">
+        {HERO_MOTION_IMAGES.map((img, idx) => {
+          const isActive = idx === activeSlide;
+          return (
+            <motion.div
+              key={img.src}
+              initial={false}
+              animate={{
+                opacity: isActive ? 1 : 0,
+                scale: reduced ? 1 : isActive ? 1.05 : 1,
+              }}
+              transition={{
+                opacity: { duration: 1.3, ease: "easeInOut" },
+                scale: { duration: 5.5, ease: "easeOut" },
+              }}
+              className="absolute inset-0"
+              aria-hidden={!isActive}
+            >
+              <Image
+                src={img.src}
+                alt={img.alt}
+                fill
+                priority={idx === 0}
+                sizes="100vw"
+                className="object-cover object-top opacity-95 sm:object-center sm:opacity-75"
+              />
+            </motion.div>
+          );
+        })}
+
+        {/* Soft top shadow behind navbar + seamless multi-stop bottom shadow fade on mobile (zero hard line) */}
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#0E0D0C]/80 via-[#0E0D0C]/30 to-transparent sm:hidden" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/75 to-transparent sm:hidden" />
+      </div>
 
       {/* Desktop/Laptop overlay gradients */}
       <div className="pointer-events-none absolute inset-0 z-10 hidden bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/60 to-[#0E0D0C]/35 sm:block" />
       <div className="pointer-events-none absolute inset-0 z-10 hidden bg-gradient-to-r from-[#0E0D0C]/85 via-[#0E0D0C]/40 to-transparent sm:block" />
 
-      <div className="relative z-20 mx-auto w-full max-w-7xl px-4 pt-3 sm:px-6 sm:pt-0 lg:px-10">
+      <div className="relative z-20 mx-auto -mt-8 w-full max-w-7xl px-4 sm:mt-0 sm:px-6 lg:px-10">
         <div className="max-w-3xl">
           <motion.p
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 14 }}

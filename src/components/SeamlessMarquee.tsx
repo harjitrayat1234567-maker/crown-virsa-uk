@@ -54,7 +54,7 @@ export function SeamlessMarquee() {
     <section
       id="marquee"
       aria-label="Authentic Punjab Bhangra Crew Performance Photography"
-      className="overflow-hidden border-y border-[#C8A45D]/20 bg-[#171513] py-10 text-[#F6F1E7] sm:py-14"
+      className="overflow-hidden border-b border-[#C8A45D]/15 bg-[#171513] py-10 text-[#F6F1E7] sm:py-14"
     >
       <div className="mx-auto mb-6 flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-10">
         <div>
