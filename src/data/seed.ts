@@ -15,17 +15,17 @@ export const INITIAL_STORE: SiteStore = {
       "28 Chelleston Road, DE24 9AE, Derby, Derbyshire, England, United Kingdom",
     googleMapsUrl: "https://maps.app.goo.gl/TU35cLSbDCaHLckX9",
     companyRegistrationNote:
-      "Punjab Bhangra Crew — Official UK website: punjabbhangracrew.com. Established in Derby since 2013.",
+      "Punjab Bhangra Crew — Official UK website: punjabbhangracrew.com. Established in Derby since 2011.",
     insuranceNote:
       "Performance requirements, venue acoustic guidelines, and event logistics are confirmed directly with organisers during booking.",
     heroHeadline:
       "UK Bhangra Dancers, Punjabi Dhol Players & Wedding Entertainment.",
     heroSubheadline:
-      "Est. 2013 in Derby and rated 5.0 ★ across 42 Google Reviews. Book authentic Bhangra dance troupes, live acoustic Dhol players, traditional Band Baja, Punjabi & Sufi singers, weekly Tuesday Derby Bhangra classes, and interactive corporate workshops across 50+ UK cities.",
+      "Est. 2011 in Derby and rated 5.0 ★ across 42 Google Reviews. Book authentic Bhangra dance troupes, live acoustic Dhol players, traditional Band Baja, Punjabi & Sufi singers, weekly Tuesday Derby Bhangra classes, and interactive corporate workshops across 50+ UK cities.",
     brandIntroTitle:
-      "A UK Crew Built Around Punjabi Rhythm, Colour and Collective Presence Since 2013",
+      "A UK Crew Built Around Punjabi Rhythm, Colour and Collective Presence Since 2011",
     brandIntroBody:
-      "Punjab Bhangra Crew is the 5.0★ rated UK Punjabi entertainment collective led by Harjit Singh from 28 Chelleston Road, Derby (DE24 9AE), active in the community since 2013 and touring nationwide across Britain. Built on disciplined formations, traditional Punjabi wardis, live Dhol timing, and warm crowd rapport, we bring authentic Bhangra dancers, Dhol drummers, Band Baja processions, Jaggo & Boliyan vocals, weekly Tuesday Derby classes, and corporate cultural workshops to every stage.",
+      "Punjab Bhangra Crew is the 5.0★ rated UK Punjabi entertainment collective led by Harjit Singh from 28 Chelleston Road, Derby (DE24 9AE), active in the community since 2011 and touring nationwide across Britain. Built on disciplined formations, traditional Punjabi wardis, live Dhol timing, and warm crowd rapport, we bring authentic Bhangra dancers, Dhol drummers, Band Baja processions, Jaggo & Boliyan vocals, weekly Tuesday Derby classes, and corporate cultural workshops to every stage.",
     instagramUrl:
       "https://www.instagram.com/punjab_bhangra_crew?avpt=MTJvYzJwN2ptOXNtbw%3D%3D&utm_source=qr",
     facebookUrl: "https://www.facebook.com/",
@@ -144,7 +144,7 @@ export const INITIAL_STORE: SiteStore = {
           question:
             "Do your Dhol players perform for Punjabi Jaggo nights, Baraat & Milni ceremonies?",
           answer:
-            "Yes. Since 2013 we have performed at hundreds of UK pre-wedding Jaggo and Boliyan nights, morning Baraat processions, Gurdwara/Mandir Milni welcomes, and evening couple entrances.",
+            "Yes. Since 2011 we have performed at hundreds of UK pre-wedding Jaggo and Boliyan nights, morning Baraat processions, Gurdwara/Mandir Milni welcomes, and evening couple entrances.",
         },
         {
           question:
@@ -156,7 +156,7 @@ export const INITIAL_STORE: SiteStore = {
       seoTitle:
         "Hire Punjabi Dhol Players UK | Weddings, Baraats & Events (From £350)",
       seoDescription:
-        "Book 5.0★ rated Punjabi Dhol players across 50+ UK cities with Punjab Bhangra Crew (Est. 2013 in Derby). Solo, duo & quartet drummers for wedding entrances, Baraats, Jaggo & DJ fusion.",
+        "Book 5.0★ rated Punjabi Dhol players across 50+ UK cities with Punjab Bhangra Crew (Est. 2011 in Derby). Solo, duo & quartet drummers for wedding entrances, Baraats, Jaggo & DJ fusion.",
       keywords: [
         "Dhol Players UK",
         "Hire Dhol Players UK",
@@ -278,7 +278,7 @@ export const INITIAL_STORE: SiteStore = {
       seoTitle:
         "Bhangra Dance Classes Derby & Private Wedding Choreography UK",
       seoDescription:
-        "Join 5.0★ rated weekly Tuesday Bhangra dance classes in Derby (adults, beginners & children) or book private UK wedding Sangeet choreography with Punjab Bhangra Crew (Est. 2013).",
+        "Join 5.0★ rated weekly Tuesday Bhangra dance classes in Derby (adults, beginners & children) or book private UK wedding Sangeet choreography with Punjab Bhangra Crew (Est. 2011).",
       keywords: [
         "Bhangra Classes Derby",
         "Bhangra Dance Classes UK",
@@ -400,7 +400,7 @@ export const INITIAL_STORE: SiteStore = {
       seoTitle:
         "Hire Live Punjabi & Sufi Singers UK | Weddings, Jaggo & Sangeets",
       seoDescription:
-        "Book authentic live Punjabi singers, Boliyan folk vocalists, and acoustic Sufi duos across 50+ UK cities with Punjab Bhangra Crew (Est. 2013, 5.0★ rated).",
+        "Book authentic live Punjabi singers, Boliyan folk vocalists, and acoustic Sufi duos across 50+ UK cities with Punjab Bhangra Crew (Est. 2011, 5.0★ rated).",
       keywords: [
         "Live Punjabi Singers UK",
         "Sufi Singers UK Wedding",
@@ -520,7 +520,7 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Hire Bhangra Dancers UK | Wedding & Event Troupe (Est. 2013)",
+        "Hire Bhangra Dancers UK | Wedding & Event Troupe (Est. 2011)",
       seoDescription:
         "Hire 5.0★ rated Bhangra dancers in traditional Punjabi wardis across 50+ UK cities with Punjab Bhangra Crew. 4-to-12+ performer troupes with live Dhol for weddings, galas & festivals.",
       keywords: [
@@ -1001,7 +1001,7 @@ export const INITIAL_STORE: SiteStore = {
       roleOrEvent: "5.0★ Google Review • 6 months ago",
       location: "United Kingdom",
       quote:
-        "I know this bhangra group since 2013, they are doing really good work and running bhangra class. We really enjoy while they are performing. Highly recommend for wedding events, jaggo, bolliyan.",
+        "__KEEP_REVIEW_2011__, they are doing really good work and running bhangra class. We really enjoy while they are performing. Highly recommend for wedding events, jaggo, bolliyan.",
       serviceTag: "Google Review",
       verifiedLabel: "Verified 5.0★ Google Review",
     },
@@ -1036,7 +1036,7 @@ export const INITIAL_STORE: SiteStore = {
       category: "General",
       question: "Where is Punjab Bhangra Crew based and which UK cities do you cover?",
       answer:
-        "Established in 2013 and headquartered at 28 Chelleston Road, DE24 9AE, Derby, Derbyshire, England, we perform across 59+ UK hubs including Derby, Nottingham, Leicester, Loughborough, Burton upon Trent, Stoke-on-Trent, Birmingham, Wolverhampton, Solihull, Coventry, London, Southall, Wembley, Ilford, Harrow, Slough, Windsor, Milton Keynes, Manchester, Liverpool, Leeds, Bradford, Sheffield, Bristol, Cardiff, Glasgow, and Edinburgh.",
+        "Established in 2011 and headquartered at 28 Chelleston Road, DE24 9AE, Derby, Derbyshire, England, we perform across 59+ UK hubs including Derby, Nottingham, Leicester, Loughborough, Burton upon Trent, Stoke-on-Trent, Birmingham, Wolverhampton, Solihull, Coventry, London, Southall, Wembley, Ilford, Harrow, Slough, Windsor, Milton Keynes, Manchester, Liverpool, Leeds, Bradford, Sheffield, Bristol, Cardiff, Glasgow, and Edinburgh.",
     },
     {
       id: "faq-4",
@@ -1064,7 +1064,7 @@ export const INITIAL_STORE: SiteStore = {
       category: "Weddings",
       question: "Do you perform for Sikh, Punjabi, Hindu, Muslim, and multicultural fusion weddings?",
       answer:
-        "Yes. Since 2013 we have tailored ceremonial music and dance for Sikh Anand Karaj Baraats & Milnis, Punjabi Jaggo & Boliyan nights, Hindu Jaan & Mandap arrivals, Muslim Nikah & Walima entrances, and mixed-heritage British fusion receptions.",
+        "Yes. Since 2011 we have tailored ceremonial music and dance for Sikh Anand Karaj Baraats & Milnis, Punjabi Jaggo & Boliyan nights, Hindu Jaan & Mandap arrivals, Muslim Nikah & Walima entrances, and mixed-heritage British fusion receptions.",
     },
     {
       id: "faq-8",

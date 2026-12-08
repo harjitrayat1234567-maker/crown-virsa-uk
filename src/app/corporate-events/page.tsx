@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title:
     "Corporate Bhangra Workshops, Team Building & Diwali Entertainment UK",
   description:
-    "Book interactive corporate Bhangra workshops, workplace Diwali & Vaisakhi entertainment, South Asian Heritage Month showcases, conference energisers, and DEI team-building across the UK (Est. 2013, 5.0★ rated).",
+    "Book interactive corporate Bhangra workshops, workplace Diwali & Vaisakhi entertainment, South Asian Heritage Month showcases, conference energisers, and DEI team-building across the UK (Est. 2011, 5.0★ rated).",
   keywords: [
     "Corporate Bhangra Workshops UK",
     "Diwali Corporate Entertainment UK",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 export const dynamic = "force-dynamic";
 
 const CORPORATE_STATS = [
-  { label: "Established UK Crew", value: "Since 2013" },
+  { label: "Established UK Crew", value: "Since 2011" },
   { label: "Workshop Duration", value: "30–90 Mins" },
   { label: "Live Show Option", value: "10–15 Mins" },
   { label: "Experience Needed", value: "0 Dance Exp" },
@@ -269,7 +269,7 @@ export default async function CorporateEventsPage() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
           <div className="lg:col-span-7">
             <p className="eyebrow text-[#C8A45D]">
-              UK Corporate, HR, DEI &amp; Education &bull; Est. 2013
+              UK Corporate, HR, DEI &amp; Education &bull; Est. 2011
             </p>
             <h1 className="display-hero mt-3 text-[#F6F1E7]">
               Corporate Bhangra Workshops, Team Building &amp; Cultural

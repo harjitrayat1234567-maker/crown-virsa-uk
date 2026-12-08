@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | Punjab Bhangra Crew",
   },
   description:
-    "Punjab Bhangra Crew (Est. 2013 in Derby, 5.0★ across 42 Google Reviews) — hire authentic Bhangra dancers, Punjabi Dhol players, Band Baja, live singers, weekly Derby Bhangra classes, and corporate Bhangra workshops across 50+ UK cities.",
+    "Punjab Bhangra Crew (Est. 2011 in Derby, 5.0★ across 42 Google Reviews) — hire authentic Bhangra dancers, Punjabi Dhol players, Band Baja, live singers, weekly Derby Bhangra classes, and corporate Bhangra workshops across 50+ UK cities.",
   keywords: [
     "Punjab Bhangra Crew",
     "Bhangra Dancers UK",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title:
       "Punjab Bhangra Crew | UK Bhangra Dancers, Punjabi Dhol Players & Wedding Entertainment",
     description:
-      "Est. 2013 in Derby & rated 5.0★ (42 Google Reviews). Book Bhangra dance troupes, live Dhol players, Band Baja, Punjabi vocalists, and corporate Bhangra workshops across the UK.",
+      "Est. 2011 in Derby & rated 5.0★ (42 Google Reviews). Book Bhangra dance troupes, live Dhol players, Band Baja, Punjabi vocalists, and corporate Bhangra workshops across the UK.",
     images: [
       {
         url: "/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     title:
       "Punjab Bhangra Crew | UK Bhangra Dancers, Dhol Players & Wedding Entertainment",
     description:
-      "Est. 2013 • 5.0★ (42 Google Reviews) • Bhangra Dancers, Dhol Players, Band Baja & Corporate Workshops Across 50+ UK Cities.",
+      "Est. 2011 • 5.0★ (42 Google Reviews) • Bhangra Dancers, Dhol Players, Band Baja & Corporate Workshops Across 50+ UK Cities.",
     images: ["/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg"],
   },
   alternates: {

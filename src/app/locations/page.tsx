@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title:
     "50+ UK Cities Covered | Dhol Players, Bhangra Dancers & Band Baja",
   description:
-    "Book Punjab Bhangra Crew (Est. 2013 in Derby, 5.0★ rated) across 59 UK cities & Asian wedding hubs: Derby, Nottingham, Leicester, Birmingham, Wolverhampton, London, Southall, Wembley, Ilford, Harrow, Slough, Manchester, Leeds, Bradford, Bristol, Glasgow & Edinburgh.",
+    "Book Punjab Bhangra Crew (Est. 2011 in Derby, 5.0★ rated) across 59 UK cities & Asian wedding hubs: Derby, Nottingham, Leicester, Birmingham, Wolverhampton, London, Southall, Wembley, Ilford, Harrow, Slough, Manchester, Leeds, Bradford, Bristol, Glasgow & Edinburgh.",
   alternates: { canonical: "/locations" },
 };
 
@@ -146,7 +146,7 @@ export default async function LocationsPage() {
       <section className="bg-[#0E0D0C] pt-28 pb-24 text-[#F6F1E7] sm:pt-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
           <p className="eyebrow text-[#C8A45D]">
-            Est. 2013 in Derby &bull; {activeLocations.length} Verified UK Hubs
+            Est. 2011 in Derby &bull; {activeLocations.length} Verified UK Hubs
           </p>
           <h1 className="display-hero mt-3 text-[#F6F1E7]">
             Nationwide UK Bhangra, Dhol &amp; Wedding Coverage

@@ -7,9 +7,9 @@ import { readStore } from "@/lib/store";
 import { buildBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "About Punjab Bhangra Crew | Est. 2013 in Derby • Harjit Singh",
+  title: "About Punjab Bhangra Crew | Est. 2011 in Derby • Harjit Singh",
   description:
-    "Founded in 2013 and led by Harjit Singh from Derby (DE24 9AE), Punjab Bhangra Crew is a 5.0★ rated UK Bhangra dance troupe, Punjabi Dhol collective, and cultural workshop provider.",
+    "Founded in 2011 and led by Harjit Singh from Derby (DE24 9AE), Punjab Bhangra Crew is a 5.0★ rated UK Bhangra dance troupe, Punjabi Dhol collective, and cultural workshop provider.",
   alternates: { canonical: "/about" },
 };
 
@@ -33,7 +33,7 @@ export default async function AboutPage() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
           <div className="lg:col-span-6">
             <p className="eyebrow text-[#C8A45D]">
-              Est. 2013 in Derby &bull; Punjab to the UK Stage
+              Est. 2011 in Derby &bull; Punjab to the UK Stage
             </p>
             <h1 className="display-hero mt-3 text-[#F6F1E7]">
               {settings.brandIntroTitle}
@@ -44,7 +44,7 @@ export default async function AboutPage() {
 
             <dl className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[
-                { label: "Active Since", value: "2013" },
+                { label: "Active Since", value: "2011" },
                 { label: "Google Rating", value: "5.0 ★ (42)" },
                 { label: "Derby Classes", value: "Weekly Tue" },
                 { label: "UK Coverage", value: "50+ Cities" },
@@ -70,7 +70,7 @@ export default async function AboutPage() {
               <p className="mt-2 text-sm leading-relaxed text-[#F6F1E7]/75">
                 Based at {settings.officeAddress} with deep roots in Punjab,{" "}
                 {settings.founderName} has led Punjab Bhangra Crew in the UK
-                community since 2013 — directing weekly Tuesday Bhangra classes
+                community since 2011 — directing weekly Tuesday Bhangra classes
                 in Derby alongside nationwide wedding Baraats, Jaggo &amp;
                 Boliyan nights, stage performances, and corporate cultural
                 workshops.

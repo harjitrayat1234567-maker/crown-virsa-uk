@@ -60,7 +60,7 @@ export default async function JournalPage() {
             Practical UK pricing breakdowns, venue sound-limiter advice, HR
             workshop checklists, and Punjabi cultural traditions written by
             founder {store.settings.founderName} and the Punjab Bhangra Crew
-            team (Est. 2013 in Derby).
+            team (Est. 2011 in Derby).
           </p>
 
           <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">

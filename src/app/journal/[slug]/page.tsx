@@ -275,7 +275,7 @@ export default async function ArticleDetailPage({
               Plan Your Event with Punjab Bhangra Crew
             </p>
             <p className="mt-2 text-sm leading-relaxed text-[#F6F1E7]/75">
-              Established in Derby since 2013 &bull; Rated 5.0 ★ across 42
+              Established in Derby since 2011 &bull; Rated 5.0 ★ across 42
               verified Google Reviews &bull; Direct UK quotes with zero agency
               commission.
             </p>

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title:
     "Asian, Punjabi & Sikh Wedding Entertainment UK | Dhol, Bhangra & Band Baja",
   description:
-    "Book 5.0★ rated UK Asian & Punjabi wedding entertainment (Est. 2013 in Derby): Sikh Anand Karaj Baraat & Milni Dhol players, Band Baja, Jaggo & Boliyan nights, Sangeet choreography, live Punjabi singers, and Bhangra dancers.",
+    "Book 5.0★ rated UK Asian & Punjabi wedding entertainment (Est. 2011 in Derby): Sikh Anand Karaj Baraat & Milni Dhol players, Band Baja, Jaggo & Boliyan nights, Sangeet choreography, live Punjabi singers, and Bhangra dancers.",
   keywords: [
     "Asian Wedding Entertainment UK",
     "Punjabi Wedding Entertainment UK",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 export const dynamic = "force-dynamic";
 
 const WEDDING_STATS = [
-  { label: "Trusted UK Crew", value: "Since 2013" },
+  { label: "Trusted UK Crew", value: "Since 2011" },
   { label: "Google Rating", value: "5.0 ★ (42)" },
   { label: "Ensemble Flexibility", value: "1–12+ Cast" },
   { label: "Sound-Limiter Safe", value: "100% Acoustic" },
@@ -132,7 +132,7 @@ const WEDDING_FAQS = [
     question:
       "Do you perform at traditional Punjabi Jaggo and Boliyan pre-wedding nights?",
     answer:
-      "Yes! Pre-wedding Jaggo, Boliyan, Ladies Sangeet, and Mehndi evenings are a core part of what Punjab Bhangra Crew has delivered since 2013—combining traditional folk rhythm, live vocals, and infectious family interaction.",
+      "Yes! Pre-wedding Jaggo, Boliyan, Ladies Sangeet, and Mehndi evenings are a core part of what Punjab Bhangra Crew has delivered since 2011—combining traditional folk rhythm, live vocals, and infectious family interaction.",
   },
   {
     question:
@@ -206,7 +206,7 @@ export default async function WeddingsPage() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-10">
           <div className="lg:col-span-6">
             <p className="eyebrow text-[#C8A45D]">
-              Est. 2013 &bull; Sikh, Punjabi, Hindu, Muslim &amp; Fusion Weddings
+              Est. 2011 &bull; Sikh, Punjabi, Hindu, Muslim &amp; Fusion Weddings
             </p>
             <h1 className="display-hero mt-3 text-[#F6F1E7]">
               Asian, Punjabi &amp; Sikh Wedding Entertainment Across the UK

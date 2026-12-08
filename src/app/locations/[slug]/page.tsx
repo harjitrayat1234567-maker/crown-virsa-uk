@@ -144,7 +144,7 @@ export default async function LocationDetailPage({
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-10">
           <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
             <MapPin className="h-4 w-4" />
-            {loc.city} &bull; {loc.region} &bull; Est. 2013
+            {loc.city} &bull; {loc.region} &bull; Est. 2011
           </p>
           <h1 className="display-hero mt-4 text-[#F6F1E7]">{loc.headline}</h1>
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-[#F6F1E7]/80 sm:text-lg">
@@ -158,7 +158,7 @@ export default async function LocationDetailPage({
                 Established
               </dt>
               <dd className="mt-1 font-editorial text-2xl text-[#C8A45D]">
-                Since 2013
+                Since 2011
               </dd>
             </div>
             <div className="rounded-2xl border border-white/10 bg-[#171513] px-4 py-3.5">

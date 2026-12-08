@@ -28,11 +28,11 @@ function buildLocation(spec: RawCitySpec): LocationItem {
       `Asian weddings, Baraat & Milni entrances, Jaggo & Boliyan nights, and DJ-Dhol fusion sets`,
       spec.extraHighlight ||
         `Interactive corporate Bhangra workshops for ${spec.city} workplaces, Diwali events, schools & universities`,
-      `5.0 ★ rated across 42 Google Reviews • Established UK crew since 2013`,
+      `5.0 ★ rated across 42 Google Reviews • Established UK crew since 2011`,
     ],
     travelNote: spec.travelNote,
     seoTitle: `Dhol Players & Bhangra Dancers ${spec.city} | Wedding & Corporate`,
-    seoDescription: `Hire 5.0★ rated Punjabi Dhol players, Bhangra dancers, Band Baja, live singers & corporate Bhangra workshops in ${spec.city} (${spec.region}). Est. 2013 — instant WhatsApp quotes.`,
+    seoDescription: `Hire 5.0★ rated Punjabi Dhol players, Bhangra dancers, Band Baja, live singers & corporate Bhangra workshops in ${spec.city} (${spec.region}). Est. 2011 — instant WhatsApp quotes.`,
     suburbs: spec.suburbs,
     popularVenues: spec.popularVenues,
     nearbySlugs: spec.nearbySlugs,
@@ -66,7 +66,7 @@ const RAW_CITIES: RawCitySpec[] = [
     travelNote:
       "Home Headquarters at 28 Chelleston Road, Derby (DE24 9AE) — zero long-distance travel overhead.",
     customIntro:
-      "Derby is the home headquarters of Punjab Bhangra Crew (28 Chelleston Road, DE24 9AE). Active across the Derby community since 2013 under founder Harjit Singh, we run weekly Tuesday Bhangra classes for adults, beginners, and children alongside 5.0★ rated wedding Dhol players, Baraat Band Baja, Jaggo & Boliyan nights, and corporate workshops throughout Derbyshire.",
+      "Derby is the home headquarters of Punjab Bhangra Crew (28 Chelleston Road, DE24 9AE). Active across the Derby community since 2011 under founder Harjit Singh, we run weekly Tuesday Bhangra classes for adults, beginners, and children alongside 5.0★ rated wedding Dhol players, Baraat Band Baja, Jaggo & Boliyan nights, and corporate workshops throughout Derbyshire.",
     suburbs: [
       "Chellaston (DE24 HQ)",
       "Littleover",

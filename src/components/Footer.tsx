@@ -52,7 +52,7 @@ export function Footer({ settings, services, locations }: FooterProps) {
                   {settings.brandName}
                 </p>
                 <p className="text-[11px] uppercase tracking-[0.2em] text-[#C8A45D]">
-                  Est. 2013 &bull; United Kingdom
+                  Est. 2011 &bull; United Kingdom
                 </p>
               </div>
             </Link>

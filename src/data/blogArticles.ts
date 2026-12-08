@@ -15,7 +15,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     published: true,
     content: [
       "Whether you are budgeting for an Asian wedding reception in Birmingham, a morning Baraat in London or Leicester, or a corporate Diwali workshop in Manchester, knowing realistic UK rates for professional Punjabi performers saves hours of guesswork.",
-      "Established in 2013 at 28 Chelleston Road, Derby (DE24 9AE) and rated 5.0 stars across 42 verified Google Reviews, Punjab Bhangra Crew publishes clear starting GBP benchmarks so couples, families, and HR organisers can match their guest count to the right cast size before requesting a tailored WhatsApp quote.",
+      "Established in 2011 at 28 Chelleston Road, Derby (DE24 9AE) and rated 5.0 stars across 42 verified Google Reviews, Punjab Bhangra Crew publishes clear starting GBP benchmarks so couples, families, and HR organisers can match their guest count to the right cast size before requesting a tailored WhatsApp quote.",
     ],
     table: {
       caption:
@@ -225,7 +225,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     published: true,
     content: [
       "When UK HR teams, Diversity & Inclusion committees, and internal event producers plan workplace cultural celebrations or leadership away days, the biggest risk is passive attendance—colleagues watching politely from the back wall with coffee cups in hand.",
-      "Interactive Bhangra workshops solve that problem within three minutes. Rooted in Punjab's joyful harvest celebration and delivered across Britain since 2013 by Harjit Singh and Punjab Bhangra Crew, our corporate formats turn entire rooms—from 15-person teams to 300+ conference delegates—into active, smiling participants.",
+      "Interactive Bhangra workshops solve that problem within three minutes. Rooted in Punjab's joyful harvest celebration and delivered across Britain since 2011 by Harjit Singh and Punjab Bhangra Crew, our corporate formats turn entire rooms—from 15-person teams to 300+ conference delegates—into active, smiling participants.",
     ],
     table: {
       caption: "Comparing Corporate Bhangra Formats for UK Workplaces",
@@ -314,7 +314,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title:
       "Weekly Bhangra Classes in Derby & the East Midlands: Baithkan, Dhamal, Fitness & Wedding Prep",
     excerpt:
-      "Inside Punjab Bhangra Crew's 5.0★ rated weekly Tuesday Bhangra classes in Derby — welcoming complete beginners, adults, and children since 2013 alongside private Sangeet choreography.",
+      "Inside Punjab Bhangra Crew's 5.0★ rated weekly Tuesday Bhangra classes in Derby — welcoming complete beginners, adults, and children since 2011 alongside private Sangeet choreography.",
     category: "Bhangra Classes",
     publishedAt: "2026-12-05",
     readTime: "7 min read",
@@ -322,7 +322,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     published: true,
     content: [
       "If you have searched for authentic Bhangra classes in Derby or the East Midlands, our verified Google Reviews tell the story best: parents whose children joined six years ago and count down to every Tuesday evening, and adults who have attended for three-plus years for the 'proper family-waali vibe' and high-energy cardio.",
-      "Led by founder Harjit Singh from Derby (DE24 9AE) and active in the local community since 2013, Punjab Bhangra Crew teaches genuine Punjabi folk technique in an encouraging, ego-free environment.",
+      "Led by founder Harjit Singh from Derby (DE24 9AE) and active in the local community since 2011, Punjab Bhangra Crew teaches genuine Punjabi folk technique in an encouraging, ego-free environment.",
     ],
     table: {
       caption: "Derby Bhangra Classes & Private Wedding Tuition Options",
@@ -464,7 +464,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     title:
       "East Midlands Asian & Punjabi Wedding Entertainment Guide: Derby, Nottingham, Leicester & Burton Venues",
     excerpt:
-      "Local insider guide from Derby's own 5.0★ rated Punjab Bhangra Crew (Est. 2013 at DE24 9AE) on staging Baraats, Jaggo nights, Dhol entrances & Bhangra shows across East Midlands venues.",
+      "Local insider guide from Derby's own 5.0★ rated Punjab Bhangra Crew (Est. 2011 at DE24 9AE) on staging Baraats, Jaggo nights, Dhol entrances & Bhangra shows across East Midlands venues.",
     category: "East Midlands Weddings",
     publishedAt: "2026-12-03",
     readTime: "8 min read",
@@ -472,7 +472,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     published: true,
     content: [
       "Couples planning a Sikh, Punjabi, Hindu, or multicultural wedding in Derby, Nottingham, Leicester, Loughborough, or Burton upon Trent often assume they have to pay long-distance travel fees to bring entertainment up from London or West Birmingham.",
-      "Based directly at 28 Chelleston Road, Derby, Derbyshire (DE24 9AE) and active across the East Midlands since 2013, Punjab Bhangra Crew provides local, zero-agency-markup Bhangra dance troupes, Punjabi Dhol players, Band Baja, live singers, and weekly Derby Bhangra classes—backed by a verified 5.0★ rating across 42 Google Reviews.",
+      "Based directly at 28 Chelleston Road, Derby, Derbyshire (DE24 9AE) and active across the East Midlands since 2011, Punjab Bhangra Crew provides local, zero-agency-markup Bhangra dance troupes, Punjabi Dhol players, Band Baja, live singers, and weekly Derby Bhangra classes—backed by a verified 5.0★ rating across 42 Google Reviews.",
     ],
     table: {
       caption:
@@ -558,7 +558,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     published: true,
     content: [
       "Ask any Punjabi family which night of a UK wedding week creates the most unfiltered joy and laughter, and nine times out of ten the answer is the Jaggo and Sangeet. When the decorated brass Gaggar (Jaggo pot) lights up, the Dhol drops into a rolling folk groove, and aunts, uncles, and cousins trade playful Punjabi Boliyan in the centre of the circle, three generations unite.",
-      "Highlighted directly by long-standing clients in our 5.0★ Google Reviews ('I know this bhangra group since 2013... Highly recommend for wedding events, jaggo, bolliyan'), Punjab Bhangra Crew specialises in keeping this heritage alive across UK homes, marquees, and banqueting suites.",
+      "Highlighted directly by long-standing clients in our 5.0★ Google Reviews ('__KEEP_REVIEW_2011__... Highly recommend for wedding events, jaggo, bolliyan'), Punjab Bhangra Crew specialises in keeping this heritage alive across UK homes, marquees, and banqueting suites.",
     ],
     sections: [
       {
@@ -813,7 +813,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     id: "art-1",
     slug: "bringing-authentic-punjabi-bhangra-to-uk-celebrations",
     title:
-      "Bringing Authentic Punjabi Bhangra Formations & Traditional Wardis to UK Stages (Since 2013)",
+      "Bringing Authentic Punjabi Bhangra Formations & Traditional Wardis to UK Stages (Since 2011)",
     excerpt:
       "Inside the craft, traditional Punjabi costume details, and collective rehearsal discipline behind Punjab Bhangra Crew's 5.0★ rated UK stage performances.",
     category: "Culture & Performance",
@@ -823,7 +823,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     published: true,
     content: [
       "Bhangra carries centuries of Punjabi harvest joy, rhythm, and community spirit. On modern British wedding, festival, and corporate stages, preserving that folk soul alongside sharp stage geometry is what separates an unforgettable troupe from an improvised dancefloor set.",
-      "Founded and active in the UK community since 2013 under Harjit Singh in Derby, Derbyshire, Punjab Bhangra Crew builds every showcase on three pillars: traditional presentation, live Dhol musicality, and genuine warmth with the crowd.",
+      "Founded and active in the UK community since 2011 under Harjit Singh in Derby, Derbyshire, Punjab Bhangra Crew builds every showcase on three pillars: traditional presentation, live Dhol musicality, and genuine warmth with the crowd.",
     ],
     sections: [
       {

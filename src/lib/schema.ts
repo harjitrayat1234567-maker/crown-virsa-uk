@@ -36,14 +36,14 @@ export function buildGlobalSchemaGraph(store: SiteStore) {
         },
         image: `${SITE_URL}/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg`,
         description: settings.brandIntroBody,
-        foundingDate: "2013",
+        foundingDate: "2011",
         founder: {
           "@type": "Person",
           name: settings.founderName,
           jobTitle: "Founder & Lead Bhangra Director",
         },
         slogan:
-          "UK Bhangra Dancers, Punjabi Dhol Players & Cultural Entertainment Since 2013",
+          "UK Bhangra Dancers, Punjabi Dhol Players & Cultural Entertainment Since 2011",
         telephone: "+447411496767",
         email: settings.email,
         priceRange: "££",

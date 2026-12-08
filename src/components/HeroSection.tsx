@@ -17,7 +17,7 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
 
   const heroStats = [
     {
-      value: "Since 2013",
+      value: "Since 2011",
       label: "Active UK Crew & Derby HQ",
     },
     {
@@ -63,7 +63,7 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-[9px] font-semibold uppercase tracking-[0.14em] text-[#C8A45D] sm:text-[0.72rem] sm:tracking-[0.22em]"
           >
-            Punjab Bhangra Crew &bull; Est. 2013 in Derby &bull; Nationwide UK
+            Punjab Bhangra Crew &bull; Est. 2011 in Derby &bull; Nationwide UK
           </motion.p>
 
           <motion.h1
