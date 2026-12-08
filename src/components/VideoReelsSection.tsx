@@ -75,7 +75,7 @@ export function VideoReelsSection({ instagramUrl }: { instagramUrl?: string }) {
             <a
               href={
                 instagramUrl ||
-                "https://www.instagram.com/punjab_bhangra_crew/"
+                "https://www.instagram.com/punjab_bhangra_crew?avpt=MTJvYzJwN2ptOXNtbw%3D%3D&utm_source=qr"
               }
               target="_blank"
               rel="noopener noreferrer"

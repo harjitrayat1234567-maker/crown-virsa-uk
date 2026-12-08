@@ -76,7 +76,20 @@ export function Footer({ settings, services, locations }: FooterProps) {
               </p>
               <p className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#C8A45D]" />
-                <span>{settings.officeAddress}</span>
+                <a
+                  href={
+                    settings.googleMapsUrl ||
+                    "https://maps.app.goo.gl/TU35cLSbDCaHLckX9"
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#C8A45D]"
+                >
+                  <span>{settings.officeAddress}</span>
+                  <span className="mt-1 block text-xs font-medium text-[#C8A45D] underline underline-offset-2">
+                    Current Location (Google Maps)
+                  </span>
+                </a>
               </p>
             </div>
           </div>
@@ -327,7 +340,7 @@ export function Footer({ settings, services, locations }: FooterProps) {
               <a
                 href={
                   settings.instagramUrl ||
-                  "https://www.instagram.com/punjab_bhangra_crew/"
+                  "https://www.instagram.com/punjab_bhangra_crew?avpt=MTJvYzJwN2ptOXNtbw%3D%3D&utm_source=qr"
                 }
                 target="_blank"
                 rel="noopener noreferrer"

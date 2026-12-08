@@ -148,6 +148,7 @@ export interface SiteSettings {
   email: string;
   corporateEmail: string;
   officeAddress: string;
+  googleMapsUrl: string;
   companyRegistrationNote: string;
   insuranceNote: string;
   heroHeadline: string;

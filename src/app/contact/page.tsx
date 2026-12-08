@@ -77,33 +77,35 @@ export default async function ContactPage() {
           <div className="rounded-2xl border border-white/10 bg-[#171513] p-7">
             <MapPin className="h-5 w-5 text-[#C8A45D]" />
             <p className="mt-4 font-editorial text-2xl text-[#F6F1E7]">
-              Service Coverage
+              Current Location
             </p>
             <p className="mt-2 text-sm text-[#F6F1E7]/75">
               {settings.officeAddress}
             </p>
-            {waHref ? (
+            <a
+              href={
+                settings.googleMapsUrl ||
+                "https://maps.app.goo.gl/TU35cLSbDCaHLckX9"
+              }
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#C8A45D] underline underline-offset-2"
+            >
+              Open Current Location on Google Maps
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+            {waHref && (
               <a
                 href={waHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#C8A45D] hover:underline"
+                className="mt-2 block text-xs font-semibold text-[#C8A45D] hover:underline"
               >
-                <MessageCircle className="h-3.5 w-3.5" />
-                WhatsApp Enquiry
+                <span className="inline-flex items-center gap-1.5">
+                  <MessageCircle className="h-3.5 w-3.5" />
+                  WhatsApp Enquiry
+                </span>
               </a>
-            ) : (
-              <p className="mt-2 text-xs text-[#F6F1E7]/75">
-                Instagram:{" "}
-                <a
-                  href={settings.instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-medium text-[#C8A45D] hover:underline"
-                >
-                  @punjab_bhangra_crew
-                </a>
-              </p>
             )}
           </div>
         </div>

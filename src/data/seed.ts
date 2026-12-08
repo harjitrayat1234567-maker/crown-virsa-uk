@@ -11,6 +11,7 @@ export const INITIAL_STORE: SiteStore = {
     corporateEmail: "contact@punjabbhangracrew.com",
     officeAddress:
       "28 Chelleston Road, DE24 9AE, Derby, Derbyshire, England, United Kingdom",
+    googleMapsUrl: "https://maps.app.goo.gl/TU35cLSbDCaHLckX9",
     companyRegistrationNote:
       "Punjab Bhangra Crew — Official UK website: punjabbhangracrew.com. Business registration details configurable in Admin.",
     insuranceNote:
@@ -22,7 +23,8 @@ export const INITIAL_STORE: SiteStore = {
       "A Crew Built Around Punjabi Rhythm, Colour and Collective Presence",
     brandIntroBody:
       "Punjab Bhangra Crew is the UK performance collective led by Harjit Singh, rooted in Punjab and performing across Britain. Built on disciplined formations, traditional dhol-led energy, and warm crowd connection, we bring authentic Punjabi music, dance, and ceremonial presence to weddings, corporate gatherings, community festivals, and private celebrations.",
-    instagramUrl: "https://www.instagram.com/punjab_bhangra_crew/",
+    instagramUrl:
+      "https://www.instagram.com/punjab_bhangra_crew?avpt=MTJvYzJwN2ptOXNtbw%3D%3D&utm_source=qr",
     facebookUrl: "https://www.facebook.com/",
     youtubeUrl: "",
     linkedinUrl: "",

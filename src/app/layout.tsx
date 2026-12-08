@@ -96,6 +96,7 @@ export default async function RootLayout({
       name: store.settings.founderName,
     },
     areaServed: "United Kingdom",
+    hasMap: store.settings.googleMapsUrl,
     sameAs: [
       store.settings.instagramUrl,
       store.settings.facebookUrl,
