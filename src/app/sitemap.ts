@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://www.crownandvirsa.co.uk";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.punjabbhangracrew.com";
   const store = await readStore();
 
   const staticRoutes = [
@@ -45,5 +45,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
     }));
 
-  return [...staticRoutes, ...serviceRoutes, ...locationRoutes];
+  const articleRoutes = store.articles
+    .filter((a) => a.published)
+    .map((a) => ({
+      url: `${baseUrl}/journal/${a.slug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }));
+
+  return [
+    ...staticRoutes,
+    ...serviceRoutes,
+    ...locationRoutes,
+    ...articleRoutes,
+  ];
 }

@@ -7,6 +7,7 @@ import { formatGbp } from "@/lib/validation";
 import { HeroSection } from "@/components/HeroSection";
 import { SeamlessMarquee } from "@/components/SeamlessMarquee";
 import { VideoReelsSection } from "@/components/VideoReelsSection";
+import { GoogleReviewsSection } from "@/components/GoogleReviewsSection";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Reveal } from "@/components/MotionPrimitives";
 
@@ -19,8 +20,25 @@ export default async function HomePage() {
   const authenticGallery = gallery.filter((g) => g.isAuthentic).slice(0, 6);
   const telHref = `tel:${settings.phone.replace(/[^+\d]/g, "")}`;
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: f.answer,
+      },
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       {/* 1. Hero (#0E0D0C) */}
       <HeroSection
         headline={settings.heroHeadline}
@@ -305,29 +323,13 @@ export default async function HomePage() {
             ))}
           </div>
 
-          <div className="mt-14 border-t border-white/10 pt-12">
-            <p className="eyebrow text-[#C8A45D]">Host Reflections</p>
-            <div className="mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 no-scrollbar lg:grid lg:grid-cols-3 lg:gap-6 lg:overflow-visible">
-              {testimonials.map((t) => (
-                <figure
-                  key={t.id}
-                  className="flex w-[82vw] max-w-[340px] shrink-0 snap-start flex-col justify-between rounded-3xl border border-white/10 bg-[#171513] p-6 lg:w-full lg:max-w-none"
-                >
-                  <blockquote className="font-editorial text-xl leading-relaxed text-[#F6F1E7]">
-                    &ldquo;{t.quote}&rdquo;
-                  </blockquote>
-                  <figcaption className="mt-5 border-t border-white/10 pt-3.5">
-                    <p className="text-xs font-semibold text-[#C8A45D]">
-                      {t.clientName}
-                    </p>
-                    <p className="text-[11px] text-[#F6F1E7]/60">
-                      {t.roleOrEvent}
-                    </p>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
+          <GoogleReviewsSection
+            initialReviews={testimonials}
+            gmbUrl={
+              settings.googleMapsUrl ||
+              "https://maps.app.goo.gl/TU35cLSbDCaHLckX9"
+            }
+          />
         </div>
       </section>
 

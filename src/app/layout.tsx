@@ -22,7 +22,7 @@ const manrope = Manrope({
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://punjabbhangracrew.com";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.punjabbhangracrew.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -94,6 +94,20 @@ export default async function RootLayout({
     founder: {
       "@type": "Person",
       name: store.settings.founderName,
+    },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "28 Chelleston Road",
+      postalCode: "DE24 9AE",
+      addressLocality: "Derby",
+      addressRegion: "Derbyshire",
+      addressCountry: "GB",
+    },
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "5.0",
+      reviewCount: "42",
+      bestRating: "5",
     },
     areaServed: "United Kingdom",
     hasMap: store.settings.googleMapsUrl,

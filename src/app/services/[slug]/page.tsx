@@ -96,8 +96,22 @@ export default async function ServicePage({
     provider: {
       "@type": "EntertainmentBusiness",
       name: store.settings.brandName,
+      url: "https://www.punjabbhangracrew.com",
     },
     areaServed: "United Kingdom",
+  };
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: service.faqs.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: f.answer,
+      },
+    })),
   };
 
   return (
@@ -105,6 +119,10 @@ export default async function ServicePage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
       {/* Editorial Split Hero (#FAF7F0) */}

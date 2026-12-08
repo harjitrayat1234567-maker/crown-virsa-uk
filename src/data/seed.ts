@@ -1067,67 +1067,162 @@ export const INITIAL_STORE: SiteStore = {
   ],
   testimonials: [
     {
-      id: "test-1",
-      clientName: "Verified Host Slot 01 [Editable in Admin]",
-      roleOrEvent: "Wedding Reception • London",
-      location: "London",
-      quote:
-        "Approved client testimonial to be added here via the Admin Dashboard. We publish only genuine feedback received from event hosts.",
-      serviceTag: "Wedding Entertainment",
-      verifiedLabel: "Awaiting Verified Review",
-      isPlaceholder: true,
-    },
-    {
-      id: "test-2",
-      clientName: "Verified Organiser Slot 02 [Editable in Admin]",
-      roleOrEvent: "Corporate Celebration • UK",
+      id: "gmb-1",
+      clientName: "Harman Bhullar",
+      roleOrEvent: "5.0★ Google Review • 4 months ago",
       location: "United Kingdom",
       quote:
-        "Approved corporate organiser testimonial to be added here via the Admin Dashboard once supplied.",
-      serviceTag: "Corporate Workshop",
-      verifiedLabel: "Awaiting Verified Review",
-      isPlaceholder: true,
+        "We had an amazing experience with Punjab Bhangra Crew. Their performance was full of energy, professionalism, and authentic Punjabi culture. Boys were incredibly talented, arrived on time, and got everyone involved with their performance making the event unforgettable. Highly recommended Punjab Bhangra crew.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
     },
     {
-      id: "test-3",
-      clientName: "Verified Community Slot 03 [Editable in Admin]",
-      roleOrEvent: "Cultural Festival • Midlands",
-      location: "Midlands",
+      id: "gmb-2",
+      clientName: "Karan Kalsi",
+      roleOrEvent: "5.0★ Google Review • 2 weeks ago",
+      location: "United Kingdom",
       quote:
-        "Approved community or festival organiser testimonial to be added here via the Admin Dashboard.",
-      serviceTag: "Bhangra Performance",
-      verifiedLabel: "Awaiting Verified Review",
-      isPlaceholder: true,
+        "Punjab Bhangra Crew delivered an amazing performance from start to finish! Their energy, talent, and passion for Bhangra were incredible, and they kept the crowd entertained throughout. Professional, vibrant, and full of enthusiasm – I would highly recommend them for any event. A truly unforgettable experience!",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-3",
+      clientName: "The Jashan Beats",
+      roleOrEvent: "5.0★ Google Review • 4 months ago",
+      location: "United Kingdom",
+      quote:
+        "An amazing Bhangra group with incredible energy, talent, and professionalism! Their performances are full of passion and perfectly capture the true spirit of Punjabi culture. Whether it's a wedding, college event, or cultural festival, they create an unforgettable atmosphere.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-4",
+      clientName: "Rahul Saini",
+      roleOrEvent: "5.0★ Google Review • 6 months ago",
+      location: "United Kingdom",
+      quote:
+        "If you want to take your wedding or event to the next level, punjab bhangra crew is the one! Incredible dancers, amazing stage presence, and nonstop energy throughout the performance.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-5",
+      clientName: "Amardeep Kalsi",
+      roleOrEvent: "5.0★ Google Review • 6 months ago",
+      location: "Derby, UK",
+      quote:
+        "Punjab Bhangra Crew is the best kind of weekly Bhangra session with full of high-energy. I've been going for nearly three years, and every class has that proper family-waali vibe. They also smash performances — from weddings to corporate events.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-6",
+      clientName: "Bhinder Randhawa",
+      roleOrEvent: "5.0★ Google Review • 6 months ago",
+      location: "United Kingdom",
+      quote:
+        "A fantastic set up to enable all communities to come together and enjoy weekly bhangra classes! Great to hire for corporate/special events. Will definitely bring the vibes and energy.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-7",
+      clientName: "Manmeet Kaur",
+      roleOrEvent: "5.0★ Google Review • 6 months ago",
+      location: "Derby, UK",
+      quote:
+        "Amazing group my son joined about 6 years ago. He can not wait for Tuesday to go and do Bhangra with the team. You doing amazing job Punjab Bhangra crew.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-8",
+      clientName: "Sarbjit Kumar",
+      roleOrEvent: "5.0★ Google Review • 6 months ago",
+      location: "Derby, UK",
+      quote:
+        "Best Bhangra classes I ever come across. Great to see even younger children pick up as it is perfectly explained in each move and corrected if they are not doing it right. Highly recommend.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-9",
+      clientName: "Simran Rayat",
+      roleOrEvent: "5.0★ Google Review • 6 months ago",
+      location: "United Kingdom",
+      quote:
+        "I know this bhangra group since 2013, they are doing really good work and running bhangra class. We really enjoy while they are performing. Highly recommend for wedding events, jaggo, bolliyan.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
+    },
+    {
+      id: "gmb-10",
+      clientName: "Rubal Singh",
+      roleOrEvent: "5.0★ Google Review • 4 months ago",
+      location: "United Kingdom",
+      quote:
+        "Excellent Bhangra lessons and performances as well. I am glad I came across your team. Keep up the good work.",
+      serviceTag: "Google Review",
+      verifiedLabel: "Verified 5.0★ Google Review",
     },
   ],
   faqs: [
     {
       id: "faq-1",
       category: "Booking",
-      question: "How do I enquire and book Punjab Bhangra Crew?",
+      question: "How do I enquire and book Punjab Bhangra Crew in the UK?",
       answer:
-        "Complete our booking enquiry form or call +44-7411496767 / email contact@punjabbhangracrew.com with your event date, venue, and requirements. You will receive a unique reference number immediately, and final availability, cast size, and timings are confirmed directly with you.",
+        "You can submit your event brief in under a minute using our 5-step booking form at punjabbhangracrew.com/book (which opens directly in WhatsApp), or call +44-7411496767 / email contact@punjabbhangracrew.com. Availability, cast size, and timings are confirmed directly with you.",
     },
     {
       id: "faq-2",
       category: "General",
-      question: "Which areas of the United Kingdom do you cover?",
+      question: "Which UK cities and regions does Punjab Bhangra Crew cover?",
       answer:
-        "We perform across the UK including London, Birmingham, Derby, Manchester, Leicester, Coventry, Wolverhampton, Leeds, Nottingham, and Bristol.",
+        "Based at 28 Chelleston Road, DE24 9AE, Derby, Derbyshire, England, we perform across Derby, Nottingham, Stoke-on-Trent, Burton upon Trent, Mansfield, Birmingham, Leicester, Coventry, Wolverhampton, Manchester, Leeds, Bristol, and London.",
     },
     {
       id: "faq-3",
-      category: "Corporate",
-      question: "Do you deliver Bhangra workshops for corporate teams and schools?",
+      category: "dhol-players",
+      question: "Can we hire Dhol Players for both wedding entrances and DJ dancefloor sets?",
       answer:
-        "Yes. Our interactive Bhangra workshops are tailored for corporate team building, workplace Diwali and cultural awareness programmes, conferences, schools, and universities.",
+        "Yes. Our professional dhol players perform at morning Baraats, Milni welcomes, bride and groom reception entrances, and live DJ-dhol fusion sets across Bhangra, Bollywood, garage, and house.",
     },
     {
       id: "faq-4",
-      category: "Weddings",
-      question: "Can we book multiple services for the same wedding?",
+      category: "Corporate",
+      question: "Do you offer Corporate Bhangra Workshops for UK workplaces and universities?",
       answer:
-        "Yes. You can select multiple disciplines — such as Band Baja for the morning Baraat, Dhol Players for the reception entrance, and a Bhangra Performance or Live Singing set — within a single enquiry.",
+        "Yes. Our interactive Bhangra workshops are designed for corporate team building, employee engagement, Diwali workplace celebrations, DEI programmes, conferences, schools, and university events across the UK.",
+    },
+    {
+      id: "faq-5",
+      category: "bhangra-classes",
+      question: "Are your weekly Bhangra classes in Derby suitable for beginners and children?",
+      answer:
+        "Yes. As noted across our 5.0-star Google Reviews, our weekly Derby Bhangra classes welcome adults, beginners, and younger children with step-by-step guidance in a friendly community setting.",
+    },
+    {
+      id: "faq-6",
+      category: "Weddings",
+      question: "Can we combine Band Baja, Dhol Players, and Bhangra Dancers for one wedding?",
+      answer:
+        "Yes. Many couples book Band Baja for the morning Baraat, dhol players for the evening reception entrance, and a Bhangra dance showcase or live singer later in the evening within a single enquiry.",
+    },
+    {
+      id: "faq-7",
+      category: "dhol-players",
+      question: "Can Dhol Players perform at UK hotel venues with sound limiters?",
+      answer:
+        "Yes. We coordinate with your venue manager, toastmaster, and DJ beforehand, adapting drum placement and playing dynamics to respect hotel acoustic policies.",
+    },
+    {
+      id: "faq-8",
+      category: "Booking",
+      question: "How far in advance should we book for summer weddings or Diwali events?",
+      answer:
+        "Peak summer wedding weekends (May to September) and autumn Diwali/corporate dates (October to December) fill quickly, so we recommend enquiring as soon as your date is confirmed.",
     },
   ],
   articles: [
@@ -1139,12 +1234,79 @@ export const INITIAL_STORE: SiteStore = {
         "Why disciplined formations, live dhol timing, and traditional wardis create unforgettable moments on British stages.",
       content: [
         "Bhangra carries centuries of Punjabi harvest joy, rhythm, and community spirit. On modern UK wedding and festival stages, preserving that warmth alongside crisp stage discipline is what makes a performance memorable.",
-        "Led by Harjit Singh, Punjab Bhangra Crew focuses on cohesive group formations, traditional dress, and genuine audience connection.",
+        "Led by Harjit Singh from Derby, Derbyshire, Punjab Bhangra Crew focuses on cohesive group formations, traditional dress, and genuine audience connection — reflected in our 5.0-star rating across 42 Google Reviews.",
+        "Whether opening a corporate awards gala in London, welcoming guests to a community celebration in Nottingham or Stoke-on-Trent, or framing a newlywed couple's entrance, every appearance is tailored to the room.",
       ],
       category: "Culture & Performance",
       publishedAt: "2026-10-15",
       readTime: "3 min read",
       coverImage: "/images/authentic/bb91d37e-c7b6-48d8-becf-5d51824fcd16.jpg",
+      published: true,
+    },
+    {
+      id: "art-2",
+      slug: "dhol-players-uk-complete-guide-weddings-corporate-events",
+      title: "Dhol Players UK: Complete Guide for Weddings, Baraats & Corporate Events",
+      excerpt:
+        "How to choose solo, duo, or ensemble dhol drummers for grand entrances, DJ fusion sets, and sound-limited UK venues.",
+      content: [
+        "Hiring professional dhol players in the UK transforms the energy of a wedding Baraat, reception entrance, or corporate awards opening within seconds.",
+        "Key planning tips: confirm your entrance cues with your toastmaster and DJ in advance, match drum numbers (solo, duo, or quartet) to your room size, and check whether your hotel has acoustic guidelines so drummers can balance their dynamics accordingly.",
+        "Punjab Bhangra Crew provides coordinated dhol performers across Derby, Nottingham, Burton upon Trent, Mansfield, Stoke-on-Trent, Birmingham, Manchester, and London.",
+      ],
+      category: "Dhol Players UK",
+      publishedAt: "2026-11-10",
+      readTime: "4 min read",
+      coverImage: "/images/authentic/8c3ff814-2a68-4d2f-894d-fcd3ce2a06d4.jpg",
+      published: true,
+    },
+    {
+      id: "art-3",
+      slug: "corporate-bhangra-workshops-uk-team-building-diwali",
+      title: "Corporate Bhangra Workshops UK: Energising Teams & Diwali Celebrations",
+      excerpt:
+        "Why interactive Bhangra workshops are one of the most inclusive, memorable team-building and cultural engagement activities for UK businesses.",
+      content: [
+        "Unlike passive entertainment, an interactive Bhangra workshop invites every colleague — regardless of prior dance experience — into a shared rhythm within minutes.",
+        "UK companies, HR teams, and universities book Bhangra workshops for Diwali celebrations, Cultural Awareness & DEI programmes, conference energisers, and away days.",
+        "Sessions begin with a short cultural introduction and live demonstration before guiding the room step by step into a joyful group routine.",
+      ],
+      category: "Corporate Workshops",
+      publishedAt: "2026-11-22",
+      readTime: "4 min read",
+      coverImage: "/images/authentic/e2a5042a-795c-43e1-94fd-2b79e3b85300.jpg",
+      published: true,
+    },
+    {
+      id: "art-4",
+      slug: "bhangra-classes-derby-midlands-all-ages",
+      title: "Bhangra Classes in Derby & Midlands: Weekly Sessions for All Ages",
+      excerpt:
+        "What to expect from beginner-friendly Bhangra classes in Derby — from traditional folk steps and fitness to wedding Sangeet prep.",
+      content: [
+        "Looking for authentic Bhangra classes in Derby or the East Midlands? Our weekly sessions welcome adults, complete beginners, and younger children in a supportive, family-friendly environment.",
+        "Classes focus on foundational footwork, shoulder bounce (modhe), rhythm recognition, and traditional steps like Baithkan and Dhamal, alongside private choreography coaching for upcoming wedding Sangeets.",
+      ],
+      category: "Bhangra Classes",
+      publishedAt: "2026-11-29",
+      readTime: "3 min read",
+      coverImage: "/images/authentic/29a81c23-c42d-45e5-ba87-f78731b8832f.jpg",
+      published: true,
+    },
+    {
+      id: "art-5",
+      slug: "traditional-band-baja-baraat-processions-uk",
+      title: "Planning a Traditional Band Baja & Baraat Procession in the UK",
+      excerpt:
+        "Practical tips for timing your morning Baraat, Milni welcome, and ceremonial brass & dhol entrance at UK wedding venues.",
+      content: [
+        "The morning Baraat is one of the most joyful traditions of a Punjabi or Indian wedding. Because Band Baja musicians and dhol players are 100% mobile and acoustic, they adapt naturally to hotel forecourts, Gurdwaras, and country manor driveways.",
+        "Coordinate procession start times with your photographers, horse or car supplier, and venue staff so the transition into the Milni greeting flows effortlessly.",
+      ],
+      category: "Weddings & Band Baja",
+      publishedAt: "2026-12-04",
+      readTime: "4 min read",
+      coverImage: "/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg",
       published: true,
     },
   ],
