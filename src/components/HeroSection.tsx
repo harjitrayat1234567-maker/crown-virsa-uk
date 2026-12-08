@@ -35,7 +35,7 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
   ];
 
   return (
-    <section className="relative flex min-h-[92svh] items-end overflow-hidden bg-[#0E0D0C] pt-28 pb-14 sm:min-h-[100svh] sm:pb-20">
+    <section className="relative flex min-h-[86svh] items-end overflow-hidden bg-[#0E0D0C] pt-24 pb-8 sm:min-h-[100svh] sm:pt-28 sm:pb-20">
       <motion.div
         initial={reduced ? { scale: 1 } : { scale: 1.06 }}
         animate={{ scale: 1 }}
@@ -52,7 +52,7 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
         />
       </motion.div>
 
-      <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/60 to-[#0E0D0C]/35" />
+      <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/55 to-[#0E0D0C]/30" />
       <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-r from-[#0E0D0C]/85 via-[#0E0D0C]/40 to-transparent" />
 
       <div className="relative z-20 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
@@ -61,7 +61,7 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="eyebrow text-[#C8A45D]"
+            className="text-[9px] font-semibold uppercase tracking-[0.14em] text-[#C8A45D] sm:text-[0.72rem] sm:tracking-[0.22em]"
           >
             Punjab Bhangra Crew &bull; Est. 2013 in Derby &bull; Nationwide UK
           </motion.p>
@@ -70,7 +70,7 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="display-hero mt-4 text-[#F6F1E7]"
+            className="mt-2.5 font-editorial text-[1.75rem] leading-[1.06] font-medium tracking-[-0.02em] text-[#F6F1E7] sm:mt-4 sm:text-[clamp(2.35rem,5.2vw,5.1rem)] sm:leading-[1.03]"
           >
             {headline}
           </motion.h1>
@@ -79,7 +79,7 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-5 max-w-2xl text-sm leading-relaxed text-[#F6F1E7]/85 sm:text-lg"
+            className="mt-3 max-w-2xl text-xs leading-relaxed text-[#F6F1E7]/85 sm:mt-5 sm:text-lg"
           >
             {subheadline}
           </motion.p>
@@ -88,32 +88,32 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.48 }}
-            className="mt-7 flex flex-wrap items-center gap-3 sm:mt-9 sm:gap-4"
+            className="mt-4 flex flex-wrap items-center gap-2 sm:mt-9 sm:gap-4"
           >
             <MagneticButton>
               <Link
                 href="/book"
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#C8A45D] px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0E0D0C] transition-all hover:bg-[#dcc084] sm:px-7"
+                className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full bg-[#C8A45D] px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#0E0D0C] transition-all hover:bg-[#dcc084] sm:min-h-[48px] sm:gap-2 sm:px-7 sm:py-3 sm:text-xs sm:tracking-[0.18em]"
               >
                 Enquire Now
-                <ArrowUpRight className="h-4 w-4" />
+                <ArrowUpRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
               </Link>
             </MagneticButton>
 
             <Link
               href="#services"
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#F6F1E7] backdrop-blur-xl transition-all hover:border-[#C8A45D] hover:text-[#C8A45D] sm:px-7"
+              className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.15em] text-[#F6F1E7] backdrop-blur-xl transition-all hover:border-[#C8A45D] hover:text-[#C8A45D] sm:min-h-[48px] sm:gap-2 sm:px-7 sm:py-3 sm:text-xs sm:tracking-[0.18em]"
             >
               Explore Our Services
             </Link>
 
             <a
               href="#reviews"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#C8A45D]/40 bg-[#141210]/75 px-4 py-2 text-xs font-medium text-[#F6F1E7] backdrop-blur-md transition-colors hover:border-[#C8A45D]"
+              className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-[#C8A45D]/40 bg-[#141210]/75 px-3 py-1.5 text-[11px] font-medium text-[#F6F1E7] backdrop-blur-md transition-colors hover:border-[#C8A45D] sm:min-h-[44px] sm:gap-2 sm:px-4 sm:py-2 sm:text-xs"
             >
               <span className="flex items-center gap-0.5 text-[#C8A45D]">
                 {[0, 1, 2, 3, 4].map((i) => (
-                  <Star key={i} className="h-3.5 w-3.5 fill-current" />
+                  <Star key={i} className="h-3 w-3 fill-current sm:h-3.5 sm:w-3.5" />
                 ))}
               </span>
               <span>5.0 ★ (42 Google Reviews)</span>
@@ -126,17 +126,17 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
           initial={reduced ? { opacity: 1 } : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, delay: 0.6 }}
-          className="mt-9 grid max-w-4xl grid-cols-2 gap-3 sm:mt-11 sm:grid-cols-4 sm:gap-4"
+          className="mt-5 grid max-w-4xl grid-cols-2 gap-2 sm:mt-11 sm:grid-cols-4 sm:gap-4"
         >
           {heroStats.map((stat) => (
             <div
               key={stat.label}
-              className="rounded-2xl border border-white/12 bg-[#141210]/75 px-4 py-3.5 backdrop-blur-md"
+              className="rounded-xl border border-white/12 bg-[#141210]/75 px-3 py-2 backdrop-blur-md sm:rounded-2xl sm:px-4 sm:py-3.5"
             >
-              <dt className="text-[11px] uppercase tracking-[0.14em] text-[#F6F1E7]/65">
+              <dt className="text-[9px] uppercase tracking-[0.1em] text-[#F6F1E7]/65 sm:text-[11px] sm:tracking-[0.14em]">
                 {stat.label}
               </dt>
-              <dd className="mt-1 font-editorial text-2xl font-semibold text-[#C8A45D] sm:text-3xl">
+              <dd className="mt-0.5 font-editorial text-lg font-semibold text-[#C8A45D] sm:mt-1 sm:text-3xl">
                 {stat.value}
               </dd>
             </div>
