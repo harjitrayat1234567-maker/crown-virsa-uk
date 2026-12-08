@@ -68,7 +68,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
           {/* Official Punjab Bhangra Crew Logo — Single-line crisp alignment */}
           <Link
             href="/"
-            className="flex shrink-0 items-center gap-3 focus:outline-none"
+            className="flex min-w-0 items-center gap-2.5 focus:outline-none sm:gap-3"
             aria-label={`${brandName} Home`}
           >
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#FAF7F0] p-1">
@@ -81,7 +81,7 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                 className="h-7 w-auto object-contain"
               />
             </span>
-            <span className="whitespace-nowrap font-editorial text-lg font-medium tracking-wide text-[#F6F1E7] sm:text-xl">
+            <span className="truncate font-editorial text-base font-medium tracking-wide text-[#F6F1E7] sm:text-xl">
               {brandName}
             </span>
           </Link>
@@ -142,15 +142,17 @@ export function Header({ brandName, phone, services }: HeaderProps) {
 
           {/* Right CTA / Mobile Menu Button */}
           <div className="flex shrink-0 items-center gap-2">
-            <MagneticButton className="hidden lg:inline-block">
-              <Link
-                href="/book"
-                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-[#C8A45D] px-5 py-2 text-xs font-semibold tracking-wide text-[#0E0D0C] transition-all hover:bg-[#dcc084]"
-              >
-                Enquire Now
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </Link>
-            </MagneticButton>
+            <div className="hidden lg:block">
+              <MagneticButton>
+                <Link
+                  href="/book"
+                  className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-[#C8A45D] px-5 py-2 text-xs font-semibold tracking-wide text-[#0E0D0C] transition-all hover:bg-[#dcc084]"
+                >
+                  Enquire Now
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </Link>
+              </MagneticButton>
+            </div>
 
             <button
               type="button"
