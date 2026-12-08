@@ -35,12 +35,13 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
   ];
 
   return (
-    <section className="relative flex min-h-[86svh] items-end overflow-hidden bg-[#0E0D0C] pt-24 pb-8 sm:min-h-[100svh] sm:pt-28 sm:pb-20">
+    <section className="relative overflow-hidden bg-[#0E0D0C] pt-[74px] pb-8 sm:flex sm:min-h-[100svh] sm:items-end sm:pt-28 sm:pb-20">
+      {/* On mobile: clean unobstructed photo at top; on sm+/laptop: full-bleed background */}
       <motion.div
         initial={reduced ? { scale: 1 } : { scale: 1.06 }}
         animate={{ scale: 1 }}
         transition={{ duration: 12, ease: "easeOut" }}
-        className="absolute inset-0 z-0"
+        className="relative z-0 aspect-[16/11] w-full overflow-hidden sm:absolute sm:inset-0 sm:aspect-auto sm:h-full"
       >
         <Image
           src="/images/authentic/78b1fcf7-fa85-4b28-b702-508ee140cd17.jpg"
@@ -48,14 +49,17 @@ export function HeroSection({ headline, subheadline }: HeroSectionProps) {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-75"
+          className="object-cover object-top opacity-95 sm:object-center sm:opacity-75"
         />
+        {/* Mobile-only subtle bottom edge blend into #0E0D0C */}
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0E0D0C] to-transparent sm:hidden" />
       </motion.div>
 
-      <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/55 to-[#0E0D0C]/30" />
-      <div className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-r from-[#0E0D0C]/85 via-[#0E0D0C]/40 to-transparent" />
+      {/* Desktop/Laptop overlay gradients */}
+      <div className="pointer-events-none absolute inset-0 z-10 hidden bg-gradient-to-t from-[#0E0D0C] via-[#0E0D0C]/60 to-[#0E0D0C]/35 sm:block" />
+      <div className="pointer-events-none absolute inset-0 z-10 hidden bg-gradient-to-r from-[#0E0D0C]/85 via-[#0E0D0C]/40 to-transparent sm:block" />
 
-      <div className="relative z-20 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
+      <div className="relative z-20 mx-auto w-full max-w-7xl px-4 pt-3 sm:px-6 sm:pt-0 lg:px-10">
         <div className="max-w-3xl">
           <motion.p
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 14 }}
