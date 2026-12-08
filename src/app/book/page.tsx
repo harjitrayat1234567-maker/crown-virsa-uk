@@ -40,7 +40,6 @@ export default async function BookPage({
             phone={store.settings.phone}
             initialServiceSlug={params.service}
             initialType={params.type}
-            initialLocation={params.location}
           />
         </div>
       </div>

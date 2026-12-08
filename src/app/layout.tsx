@@ -4,7 +4,6 @@ import "./globals.css";
 import { readStore } from "@/lib/store";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { MobileStickyCTA } from "@/components/MobileStickyCTA";
 import { FloatingContactDock } from "@/components/FloatingContactDock";
 import { CookieConsent } from "@/components/CookieConsent";
 
@@ -125,10 +124,6 @@ export default async function RootLayout({
           settings={store.settings}
           services={store.services}
           locations={activeLocations}
-        />
-        <MobileStickyCTA
-          phone={store.settings.phone}
-          whatsappNumber={store.settings.whatsappNumber || store.settings.phone}
         />
         <FloatingContactDock
           phone={store.settings.phone}

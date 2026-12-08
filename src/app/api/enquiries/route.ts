@@ -64,9 +64,9 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       );
     }
-    if (!eventDate || !location) {
+    if (!eventDate) {
       return NextResponse.json(
-        { error: "Please provide the event date and event location." },
+        { error: "Please provide the event date." },
         { status: 400 }
       );
     }

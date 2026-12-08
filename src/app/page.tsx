@@ -234,6 +234,9 @@ export default async function HomePage() {
                 Moments from Recent Performances
               </h2>
             </div>
+            <p className="text-xs text-[#F6F1E7]/60 lg:hidden">
+              Swipe left to right &rarr;
+            </p>
             <Link
               href="/gallery"
               className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D] hover:underline"
@@ -243,12 +246,12 @@ export default async function HomePage() {
             </Link>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-3 no-scrollbar lg:grid lg:grid-cols-3 lg:gap-5 lg:overflow-visible lg:pb-0">
             {authenticGallery.map((item) => (
               <Link
                 key={item.id}
                 href="/gallery"
-                className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 bg-[#0E0D0C]"
+                className="group relative aspect-[4/3] w-[78vw] max-w-[330px] shrink-0 snap-start overflow-hidden rounded-2xl border border-white/10 bg-[#0E0D0C] sm:w-[48vw] lg:w-full lg:max-w-none"
               >
                 <Image
                   src={item.src}

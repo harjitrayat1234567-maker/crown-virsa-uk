@@ -1,7 +1,16 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import {
+  ArrowUpRight,
+  ChevronDown,
+  Mail,
+  MapPin,
+  Phone,
+  ShieldCheck,
+} from "lucide-react";
 import { LocationItem, ServiceItem, SiteSettings } from "@/types";
 
 interface FooterProps {
@@ -11,11 +20,19 @@ interface FooterProps {
 }
 
 export function Footer({ settings, services, locations }: FooterProps) {
+  const [openSection, setOpenSection] = useState<
+    "services" | "explore" | "cities" | null
+  >(null);
+
+  const toggle = (key: "services" | "explore" | "cities") => {
+    setOpenSection((prev) => (prev === key ? null : key));
+  };
+
   const telHref = `tel:${settings.phone.replace(/[^+\d]/g, "")}`;
   const mailHref = `mailto:${settings.email}`;
 
   return (
-    <footer className="bg-[#0E0D0C] px-3 pt-10 pb-24 text-[#F6F1E7] sm:px-6 lg:px-10 lg:pb-12">
+    <footer className="bg-[#0E0D0C] px-3 pt-10 pb-16 text-[#F6F1E7] sm:px-6 lg:px-10 lg:pb-12">
       <div className="mx-auto max-w-7xl rounded-[2rem] border border-white/12 bg-white/[0.04] p-7 shadow-[0_24px_70px_rgba(0,0,0,0.45)] backdrop-blur-2xl sm:p-10 lg:p-14">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Official Brand Column */}
@@ -64,90 +81,143 @@ export function Footer({ settings, services, locations }: FooterProps) {
             </div>
           </div>
 
-          {/* Services Links */}
-          <div className="lg:col-span-3">
-            <p className="eyebrow text-[#C8A45D]">Entertainment Services</p>
-            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
-              {services.map((srv) => (
-                <li key={srv.slug}>
-                  <Link
-                    href={`/services/${srv.slug}`}
-                    className="inline-flex items-center gap-1 transition-colors hover:text-[#C8A45D]"
-                  >
-                    {srv.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Agency & UK Coverage */}
-          <div className="lg:col-span-2">
-            <p className="eyebrow text-[#C8A45D]">Explore</p>
-            <ul className="mt-5 space-y-2.5 text-sm text-[#F6F1E7]/75">
-              <li>
-                <Link href="/corporate-events" className="hover:text-[#C8A45D]">
-                  Corporate Events
-                </Link>
-              </li>
-              <li>
-                <Link href="/weddings" className="hover:text-[#C8A45D]">
-                  Weddings
-                </Link>
-              </li>
-              <li>
-                <Link href="/gallery" className="hover:text-[#C8A45D]">
-                  Image Gallery
-                </Link>
-              </li>
-              <li>
-                <Link href="/gallery#videos" className="hover:text-[#C8A45D]">
-                  Video Gallery
-                </Link>
-              </li>
-              <li>
-                <Link href="/locations" className="hover:text-[#C8A45D]">
-                  UK Locations
-                </Link>
-              </li>
-              <li>
-                <Link href="/about" className="hover:text-[#C8A45D]">
-                  About Us
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className="hover:text-[#C8A45D]">
-                  Contact
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Verified UK Cities & Booking */}
-          <div className="lg:col-span-3">
-            <p className="eyebrow text-[#C8A45D]">Verified UK Cities</p>
-            <div className="mt-5 flex flex-wrap gap-2">
-              {locations.slice(0, 8).map((loc) => (
-                <Link
-                  key={loc.slug}
-                  href={`/locations/${loc.slug}`}
-                  className="rounded-full border border-white/15 bg-white/[0.03] px-3 py-1 text-xs text-[#F6F1E7]/75 transition-colors hover:border-[#C8A45D] hover:text-[#C8A45D]"
-                >
-                  {loc.city}
-                </Link>
-              ))}
+          {/* Collapsible Dropdowns: Entertainment Services, Explore, Verified UK Cities */}
+          <div className="space-y-4 lg:col-span-5">
+            {/* Dropdown 1: Entertainment Services */}
+            <div className="rounded-2xl border border-white/10 bg-white/[0.02]">
+              <button
+                type="button"
+                onClick={() => toggle("services")}
+                aria-expanded={openSection === "services"}
+                className="flex min-h-[48px] w-full items-center justify-between px-5 py-3 text-left"
+              >
+                <span className="eyebrow text-[#C8A45D]">
+                  Entertainment Services
+                </span>
+                <ChevronDown
+                  className={`h-4 w-4 text-[#C8A45D] transition-transform duration-200 ${
+                    openSection === "services" ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+              {openSection === "services" && (
+                <ul className="space-y-2.5 border-t border-white/10 px-5 py-4 text-sm text-[#F6F1E7]/80">
+                  {services.map((srv) => (
+                    <li key={srv.slug}>
+                      <Link
+                        href={`/services/${srv.slug}`}
+                        className="block py-1 transition-colors hover:text-[#C8A45D]"
+                      >
+                        {srv.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
-            <div className="mt-6 rounded-2xl border border-[#C8A45D]/25 bg-white/[0.04] p-4 backdrop-blur-md">
+
+            {/* Dropdown 2: Explore */}
+            <div className="rounded-2xl border border-white/10 bg-white/[0.02]">
+              <button
+                type="button"
+                onClick={() => toggle("explore")}
+                aria-expanded={openSection === "explore"}
+                className="flex min-h-[48px] w-full items-center justify-between px-5 py-3 text-left"
+              >
+                <span className="eyebrow text-[#C8A45D]">Explore</span>
+                <ChevronDown
+                  className={`h-4 w-4 text-[#C8A45D] transition-transform duration-200 ${
+                    openSection === "explore" ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+              {openSection === "explore" && (
+                <ul className="grid grid-cols-2 gap-2.5 border-t border-white/10 px-5 py-4 text-sm text-[#F6F1E7]/80">
+                  <li>
+                    <Link href="/corporate-events" className="hover:text-[#C8A45D]">
+                      Corporate Events
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/weddings" className="hover:text-[#C8A45D]">
+                      Weddings
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/gallery" className="hover:text-[#C8A45D]">
+                      Image Gallery
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/gallery#videos" className="hover:text-[#C8A45D]">
+                      Video Gallery
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/locations" className="hover:text-[#C8A45D]">
+                      UK Locations
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/about" className="hover:text-[#C8A45D]">
+                      About Us
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/contact" className="hover:text-[#C8A45D]">
+                      Contact
+                    </Link>
+                  </li>
+                </ul>
+              )}
+            </div>
+
+            {/* Dropdown 3: Verified UK Cities */}
+            <div className="rounded-2xl border border-white/10 bg-white/[0.02]">
+              <button
+                type="button"
+                onClick={() => toggle("cities")}
+                aria-expanded={openSection === "cities"}
+                className="flex min-h-[48px] w-full items-center justify-between px-5 py-3 text-left"
+              >
+                <span className="eyebrow text-[#C8A45D]">
+                  Verified UK Cities
+                </span>
+                <ChevronDown
+                  className={`h-4 w-4 text-[#C8A45D] transition-transform duration-200 ${
+                    openSection === "cities" ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
+              {openSection === "cities" && (
+                <div className="flex flex-wrap gap-2 border-t border-white/10 px-5 py-4">
+                  {locations.map((loc) => (
+                    <Link
+                      key={loc.slug}
+                      href={`/locations/${loc.slug}`}
+                      className="rounded-full border border-white/15 bg-white/[0.03] px-3 py-1 text-xs text-[#F6F1E7]/80 transition-colors hover:border-[#C8A45D] hover:text-[#C8A45D]"
+                    >
+                      {loc.city}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+
+          {/* Booking Card */}
+          <div className="lg:col-span-3">
+            <div className="rounded-2xl border border-[#C8A45D]/25 bg-white/[0.04] p-5 backdrop-blur-md">
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D]">
                 <ShieldCheck className="h-4 w-4" />
                 UK Bookings
               </div>
-              <p className="mt-2 text-xs leading-relaxed text-[#F6F1E7]/65">
+              <p className="mt-2.5 text-xs leading-relaxed text-[#F6F1E7]/70">
                 {settings.insuranceNote}
               </p>
               <Link
                 href="/book"
-                className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#C8A45D] hover:underline"
+                className="mt-5 inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-full bg-[#C8A45D] px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-[#0E0D0C] hover:bg-[#dcc084]"
               >
                 Enquire Online
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -180,9 +250,6 @@ export function Footer({ settings, services, locations }: FooterProps) {
             </Link>
             <Link href="/booking-policy" className="hover:text-[#C8A45D]">
               Booking Policy
-            </Link>
-            <Link href="/admin" className="text-[#C8A45D]/85 hover:text-[#C8A45D]">
-              Admin
             </Link>
 
             {/* Instagram & Facebook Logos */}

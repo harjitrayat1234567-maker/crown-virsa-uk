@@ -11,17 +11,11 @@ import {
   ChevronRight,
   Clock,
   Loader2,
-  MessageCircle,
   Phone,
   ShieldCheck,
 } from "lucide-react";
 import { ServiceItem } from "@/types";
-import {
-  formatUkDate,
-  isValidEmail,
-  isValidUkPhone,
-  isValidUkPostcode,
-} from "@/lib/validation";
+import { formatUkDate, isValidEmail, isValidUkPhone } from "@/lib/validation";
 
 interface BookingWizardProps {
   services: ServiceItem[];
@@ -29,7 +23,6 @@ interface BookingWizardProps {
   phone?: string;
   initialServiceSlug?: string;
   initialType?: string;
-  initialLocation?: string;
 }
 
 const EVENT_TYPES = [
@@ -90,7 +83,6 @@ export function BookingWizard({
   phone: agencyPhone = "+44-7411496767",
   initialServiceSlug,
   initialType,
-  initialLocation,
 }: BookingWizardProps) {
   const preselectedService = services.find((s) => s.slug === initialServiceSlug);
 
@@ -113,20 +105,19 @@ export function BookingWizard({
       ? "Wedding Reception"
       : ""
   );
+  const [contactName, setContactName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [email, setEmail] = useState("");
+  const [companyName, setCompanyName] = useState("");
+  const [requirements, setRequirements] = useState("");
+
   const [eventDate, setEventDate] = useState("");
   const [preferredTime, setPreferredTime] = useState("18:00 – 23:00");
   const [customTime, setCustomTime] = useState("");
   const [useCustomTime, setUseCustomTime] = useState(false);
 
-  const [location, setLocation] = useState(initialLocation || "");
-  const [postcode, setPostcode] = useState("");
   const [guestCount, setGuestCount] = useState("");
   const [budgetGbp, setBudgetGbp] = useState("Request Bespoke Quotation");
-  const [contactName, setContactName] = useState("");
-  const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
-  const [companyName, setCompanyName] = useState("");
-  const [requirements, setRequirements] = useState("");
   const [website, setWebsite] = useState("");
 
   const [error, setError] = useState("");
@@ -147,7 +138,6 @@ export function BookingWizard({
   const calendarDays = useMemo(() => {
     const firstOfMonth = new Date(calYear, calMonth, 1);
     const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
-    // Monday-first offset (0 = Mon ... 6 = Sun)
     const startOffset = (firstOfMonth.getDay() + 6) % 7;
     const cells: (number | null)[] = Array(startOffset).fill(null);
     for (let d = 1; d <= daysInMonth; d++) cells.push(d);
@@ -193,7 +183,6 @@ export function BookingWizard({
       `Event Type: ${eventType}`,
       `Event Date: ${formatUkDate(eventDate)}`,
       `Time Slot: ${activeTimeSlot}`,
-      `Location: ${location}${postcode ? ` (${postcode.toUpperCase()})` : ""}`,
       `Guests: ${guestCount || "To be confirmed"}`,
       `Budget: ${budgetGbp}`,
       requirements ? `Notes: ${requirements}` : null,
@@ -215,30 +204,6 @@ export function BookingWizard({
       return false;
     }
     if (currentStep === 3) {
-      if (!eventDate) {
-        setError("Please select an upcoming date from the calendar.");
-        return false;
-      }
-      if (useCustomTime && !customTime.trim()) {
-        setError("Please enter your custom time slot (e.g. 14:00 – 18:00).");
-        return false;
-      }
-    }
-    if (currentStep === 4) {
-      if (!location.trim()) {
-        setError("Please enter your event city or venue.");
-        return false;
-      }
-      if (postcode.trim() && !isValidUkPostcode(postcode)) {
-        setError("Please enter a valid UK postcode (e.g. SW1A 1AA) or leave it blank.");
-        return false;
-      }
-    }
-    if (currentStep === 5 && !guestCount.trim()) {
-      setError("Please enter your approximate guest count.");
-      return false;
-    }
-    if (currentStep === 6) {
       if (!contactName.trim()) {
         setError("Please enter your full name.");
         return false;
@@ -254,12 +219,26 @@ export function BookingWizard({
         return false;
       }
     }
+    if (currentStep === 4) {
+      if (!eventDate) {
+        setError("Please select an upcoming date from the calendar.");
+        return false;
+      }
+      if (useCustomTime && !customTime.trim()) {
+        setError("Please enter your custom time slot (e.g. 14:00 – 18:00).");
+        return false;
+      }
+    }
+    if (currentStep === 5 && !guestCount.trim()) {
+      setError("Please enter your approximate guest count.");
+      return false;
+    }
     return true;
   };
 
   const nextStep = () => {
     if (validateStep(step)) {
-      setStep((s) => Math.min(7, s + 1));
+      setStep((s) => Math.min(6, s + 1));
     }
   };
 
@@ -291,8 +270,8 @@ export function BookingWizard({
           eventType,
           eventDate,
           preferredTime: activeTimeSlot,
-          location,
-          postcode: postcode.trim() ? postcode.toUpperCase() : "",
+          location: "UK Event",
+          postcode: "",
           guestCount,
           budgetGbp,
           contactName,
@@ -331,9 +310,7 @@ export function BookingWizard({
           Thank You, {contactName}
         </h2>
         <div className="mt-6 rounded-xl border border-white/10 bg-[#0E0D0C] p-5">
-          <p className="text-xs text-[#F6F1E7]/65">
-            Unique Enquiry Reference
-          </p>
+          <p className="text-xs text-[#F6F1E7]/65">Unique Enquiry Reference</p>
           <p className="mt-1 font-editorial text-3xl text-[#C8A45D]">
             {confirmation.reference}
           </p>
@@ -352,7 +329,7 @@ export function BookingWizard({
             {formatUkDate(eventDate)} ({activeTimeSlot})
           </p>
           <p>
-            <strong className="text-[#F6F1E7]">Location:</strong> {location}
+            <strong className="text-[#F6F1E7]">Customer:</strong> {contactName}
           </p>
           <p>
             <strong className="text-[#F6F1E7]">Phone:</strong> {phone}
@@ -366,7 +343,6 @@ export function BookingWizard({
             rel="noopener noreferrer"
             className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#25D366] px-7 py-3 text-xs font-semibold text-[#0E0D0C] transition-opacity hover:opacity-90"
           >
-            <MessageCircle className="h-4 w-4" />
             Send Booking Details on WhatsApp
           </a>
           <a
@@ -403,18 +379,18 @@ export function BookingWizard({
       {/* Progress Bar */}
       <div className="mb-8">
         <div className="flex items-center justify-between text-xs font-semibold text-[#C8A45D]">
-          <span>Step {step} of 7</span>
+          <span>Step {step} of 6</span>
           <span>UK Booking Enquiry</span>
         </div>
         <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
           <div
             className="h-full bg-[#C8A45D] transition-all duration-300"
-            style={{ width: `${(step / 7) * 100}%` }}
+            style={{ width: `${(step / 6) * 100}%` }}
           />
         </div>
       </div>
 
-      {/* Step 1 */}
+      {/* Step 1: Services */}
       {step === 1 && (
         <div>
           <h2 className="font-editorial text-3xl text-[#F6F1E7]">
@@ -457,7 +433,7 @@ export function BookingWizard({
         </div>
       )}
 
-      {/* Step 2 */}
+      {/* Step 2: Event Type */}
       {step === 2 && (
         <div>
           <h2 className="font-editorial text-3xl text-[#F6F1E7]">
@@ -485,21 +461,85 @@ export function BookingWizard({
         </div>
       )}
 
-      {/* Step 3: Interactive Future-Only Calendar + Professional Time Slots */}
+      {/* Step 3: Name & Phone Number FIRST */}
       {step === 3 && (
+        <div className="space-y-4">
+          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
+            Your Name &amp; Contact Number
+          </h2>
+          <p className="text-xs text-[#F6F1E7]/65">
+            Enter your name and UK phone number so we can confirm availability
+            and send your booking directly on WhatsApp.
+          </p>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
+                Full Name *
+              </label>
+              <input
+                required
+                value={contactName}
+                onChange={(e) => setContactName(e.target.value)}
+                placeholder="Your full name"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
+              />
+            </div>
+            <div>
+              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
+                UK Phone / WhatsApp Number *
+              </label>
+              <input
+                required
+                value={phone}
+                onChange={(e) => setPhone(e.target.value)}
+                placeholder="e.g. 07411 496767 or +44 7411 496767"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
+                Email Address (Optional)
+              </label>
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="you@example.co.uk"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
+              />
+            </div>
+            <div>
+              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
+                Company / Family Name (Optional)
+              </label>
+              <input
+                value={companyName}
+                onChange={(e) => setCompanyName(e.target.value)}
+                placeholder="Organisation or family name"
+                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Step 4: Future-Only Calendar + Time Slots */}
+      {step === 4 && (
         <div className="space-y-7">
           <div>
             <h2 className="font-editorial text-3xl text-[#F6F1E7]">
               Select Upcoming Date &amp; Time Slot
             </h2>
             <p className="mt-1.5 text-sm text-[#F6F1E7]/70">
-              Past dates are automatically hidden/disabled. Choose an upcoming
-              date and your preferred time window.
+              Past dates are disabled. Choose an upcoming date and your
+              preferred time window.
             </p>
           </div>
 
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-            {/* Custom Luxury Calendar */}
             <div className="rounded-2xl border border-white/15 bg-[#0E0D0C] p-5 lg:col-span-6">
               <div className="mb-4 flex items-center justify-between">
                 <span className="inline-flex items-center gap-2 font-editorial text-xl text-[#C8A45D]">
@@ -581,7 +621,6 @@ export function BookingWizard({
               )}
             </div>
 
-            {/* Interactive Time Slots */}
             <div className="space-y-3 lg:col-span-6">
               <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#C8A45D]">
                 <Clock className="h-3.5 w-3.5" />
@@ -621,7 +660,9 @@ export function BookingWizard({
                       : "border-white/12 bg-[#0E0D0C] text-[#F6F1E7]/85 hover:border-[#C8A45D]/50"
                   }`}
                 >
-                  <span className="text-xs font-semibold">Custom Time Window</span>
+                  <span className="text-xs font-semibold">
+                    Custom Time Window
+                  </span>
                   <span className="text-[11px] text-[#C8A45D]/85">
                     Specify hours
                   </span>
@@ -641,40 +682,7 @@ export function BookingWizard({
         </div>
       )}
 
-      {/* Step 4: Location */}
-      {step === 4 && (
-        <div className="space-y-5">
-          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
-            Event Location &amp; Venue
-          </h2>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                City or Venue Name *
-              </label>
-              <input
-                value={location}
-                onChange={(e) => setLocation(e.target.value)}
-                placeholder="e.g. Derby / London / Venue Name"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                UK Postcode (Optional)
-              </label>
-              <input
-                value={postcode}
-                onChange={(e) => setPostcode(e.target.value)}
-                placeholder="e.g. SW1A 1AA"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm uppercase text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* Step 5: Guest Count & Budget */}
+      {/* Step 5: Guest Count, Budget & Notes */}
       {step === 5 && (
         <div className="space-y-5">
           <h2 className="font-editorial text-3xl text-[#F6F1E7]">
@@ -707,71 +715,6 @@ export function BookingWizard({
               </select>
             </div>
           </div>
-        </div>
-      )}
-
-      {/* Step 6: Mandatory Name & Phone Number */}
-      {step === 6 && (
-        <div className="space-y-4">
-          <h2 className="font-editorial text-3xl text-[#F6F1E7]">
-            Your Name &amp; Contact Number
-          </h2>
-          <p className="text-xs text-[#F6F1E7]/65">
-            Your name and UK phone number are required so our team can confirm
-            availability directly and send your booking summary to WhatsApp.
-          </p>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                Full Name *
-              </label>
-              <input
-                required
-                value={contactName}
-                onChange={(e) => setContactName(e.target.value)}
-                placeholder="Your full name"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                UK Phone / WhatsApp Number *
-              </label>
-              <input
-                required
-                value={phone}
-                onChange={(e) => setPhone(e.target.value)}
-                placeholder="e.g. 07411 496767 or +44 7411 496767"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                Email Address (Optional)
-              </label>
-              <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="you@example.co.uk"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-            <div>
-              <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
-                Company / Family Name (Optional)
-              </label>
-              <input
-                value={companyName}
-                onChange={(e) => setCompanyName(e.target.value)}
-                placeholder="Organisation or family name"
-                className="min-h-[48px] w-full rounded-lg border border-white/15 bg-[#0E0D0C] px-4 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
-              />
-            </div>
-          </div>
 
           <div>
             <label className="mb-1.5 block text-xs text-[#F6F1E7]/70">
@@ -781,20 +724,25 @@ export function BookingWizard({
               rows={3}
               value={requirements}
               onChange={(e) => setRequirements(e.target.value)}
-              placeholder="Performance timings, music notes, or venue details..."
+              placeholder="Performance timings, music notes, or special requests..."
               className="w-full rounded-lg border border-white/15 bg-[#0E0D0C] p-3.5 text-sm text-[#F6F1E7] focus:border-[#C8A45D] focus:outline-none"
             />
           </div>
         </div>
       )}
 
-      {/* Step 7: Review & Direct WhatsApp Submission */}
-      {step === 7 && (
+      {/* Step 6: Review & Submit to WhatsApp */}
+      {step === 6 && (
         <div className="space-y-5">
           <h2 className="font-editorial text-3xl text-[#F6F1E7]">
             Review &amp; Send to WhatsApp
           </h2>
           <div className="space-y-2.5 rounded-xl border border-white/10 bg-[#0E0D0C] p-5 text-sm text-[#F6F1E7]">
+            <p>
+              <strong className="text-[#C8A45D]">Customer:</strong> {contactName}{" "}
+              &bull; {phone}
+              {email ? ` • ${email}` : ""}
+            </p>
             <p>
               <strong className="text-[#C8A45D]">Services:</strong>{" "}
               {selectedServices.join(", ")}
@@ -807,17 +755,8 @@ export function BookingWizard({
               {formatUkDate(eventDate)} &bull; {activeTimeSlot}
             </p>
             <p>
-              <strong className="text-[#C8A45D]">Location:</strong> {location}
-              {postcode ? ` (${postcode.toUpperCase()})` : ""}
-            </p>
-            <p>
               <strong className="text-[#C8A45D]">Guests &amp; Budget:</strong>{" "}
               {guestCount} &bull; {budgetGbp}
-            </p>
-            <p>
-              <strong className="text-[#C8A45D]">Customer:</strong> {contactName}{" "}
-              &bull; {phone}
-              {email ? ` • ${email}` : ""}
             </p>
             {requirements && (
               <p>
@@ -855,7 +794,7 @@ export function BookingWizard({
           <div />
         )}
 
-        {step < 7 ? (
+        {step < 6 ? (
           <button
             type="button"
             onClick={nextStep}
@@ -877,10 +816,7 @@ export function BookingWizard({
                 Preparing WhatsApp...
               </>
             ) : (
-              <>
-                <MessageCircle className="h-4 w-4" />
-                Submit &amp; Send on WhatsApp
-              </>
+              <>Submit &amp; Send on WhatsApp</>
             )}
           </button>
         )}
