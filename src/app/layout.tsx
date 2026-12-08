@@ -5,6 +5,7 @@ import { readStore } from "@/lib/store";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { MobileStickyCTA } from "@/components/MobileStickyCTA";
+import { FloatingContactDock } from "@/components/FloatingContactDock";
 import { CookieConsent } from "@/components/CookieConsent";
 
 const cormorant = Cormorant_Garamond({
@@ -127,7 +128,11 @@ export default async function RootLayout({
         />
         <MobileStickyCTA
           phone={store.settings.phone}
-          whatsappNumber={store.settings.whatsappNumber}
+          whatsappNumber={store.settings.whatsappNumber || store.settings.phone}
+        />
+        <FloatingContactDock
+          phone={store.settings.phone}
+          whatsappNumber={store.settings.whatsappNumber || store.settings.phone}
         />
         <CookieConsent />
       </body>

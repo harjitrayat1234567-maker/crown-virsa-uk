@@ -36,6 +36,8 @@ export default async function BookPage({
         <div className="mt-10">
           <BookingWizard
             services={store.services}
+            whatsappNumber={store.settings.whatsappNumber || store.settings.phone}
+            phone={store.settings.phone}
             initialServiceSlug={params.service}
             initialType={params.type}
             initialLocation={params.location}

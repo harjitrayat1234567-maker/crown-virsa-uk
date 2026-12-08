@@ -6,7 +6,7 @@ export const INITIAL_STORE: SiteStore = {
     tagline: "Authentic Punjabi Entertainment • United Kingdom",
     founderName: "Harjit Singh",
     phone: "+44-7411496767",
-    whatsappNumber: "",
+    whatsappNumber: "+44-7411496767",
     email: "contact@punjabbhangracrew.com",
     corporateEmail: "contact@punjabbhangracrew.com",
     officeAddress: "United Kingdom (Nationwide Event Coverage)",

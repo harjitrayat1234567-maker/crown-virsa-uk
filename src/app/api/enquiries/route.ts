@@ -76,9 +76,15 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       );
     }
-    if (!contactName || !isValidEmail(email)) {
+    if (!contactName) {
       return NextResponse.json(
-        { error: "Please provide your name and a valid email address." },
+        { error: "Please provide your full name." },
+        { status: 400 }
+      );
+    }
+    if (email && !isValidEmail(email)) {
+      return NextResponse.json(
+        { error: "Please enter a valid email address." },
         { status: 400 }
       );
     }
