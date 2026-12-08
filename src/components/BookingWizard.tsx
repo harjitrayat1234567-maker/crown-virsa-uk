@@ -294,7 +294,7 @@ export function BookingWizard({
                   key={srv.slug}
                   type="button"
                   onClick={() => toggleService(srv.title)}
-                  className={`flex min-h-[64px] items-center justify-between rounded-xl border p-4 text-left transition-all ${
+                  className={`flex min-h-[64px] items-center justify-between gap-3 rounded-xl border p-4 text-left transition-all ${
                     checked
                       ? "border-[#D4AF37] bg-[#D4AF37]/15 text-[#F8F5EE]"
                       : "border-white/12 bg-[#0B0B0D]/70 text-[#F8F5EE]/80 hover:border-[#D4AF37]/45"

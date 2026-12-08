@@ -51,15 +51,23 @@ export function AdminDashboardClient() {
   const [toast, setToast] = useState("");
 
   async function loadStore() {
-    const res = await fetch("/api/admin/store");
-    if (res.status === 401) {
+    const authRes = await fetch("/api/admin/login");
+    if (!authRes.ok) {
       setAuthenticated(false);
       return;
     }
+    const authData = await authRes.json();
+    if (!authData.authenticated) {
+      setAuthenticated(false);
+      return;
+    }
+    const res = await fetch("/api/admin/store");
     if (res.ok) {
       const data = (await res.json()) as SiteStore;
       setStore(data);
       setAuthenticated(true);
+    } else {
+      setAuthenticated(false);
     }
   }
 
@@ -133,11 +141,17 @@ export function AdminDashboardClient() {
 
         <form onSubmit={handleLogin} className="mt-6 space-y-4">
           <div>
-            <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+            <label
+              htmlFor="admin-passphrase"
+              className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+            >
               Administrator Passphrase
             </label>
             <input
+              id="admin-passphrase"
+              name="password"
               type="password"
+              autoComplete="current-password"
               required
               value={password}
               onChange={(e) => setPassword(e.target.value)}

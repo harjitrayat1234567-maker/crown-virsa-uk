@@ -100,10 +100,15 @@ export function CorporateEnquiryForm() {
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+          <label
+            htmlFor="corp-company"
+            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+          >
             Company / Organisation *
           </label>
           <input
+            id="corp-company"
+            name="companyName"
             required
             value={companyName}
             onChange={(e) => setCompanyName(e.target.value)}
@@ -112,10 +117,15 @@ export function CorporateEnquiryForm() {
           />
         </div>
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+          <label
+            htmlFor="corp-contact"
+            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+          >
             Contact Person *
           </label>
           <input
+            id="corp-contact"
+            name="contactName"
             required
             value={contactName}
             onChange={(e) => setContactName(e.target.value)}
@@ -127,10 +137,15 @@ export function CorporateEnquiryForm() {
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+          <label
+            htmlFor="corp-email"
+            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+          >
             Business Email *
           </label>
           <input
+            id="corp-email"
+            name="email"
             type="email"
             required
             value={email}
@@ -140,10 +155,15 @@ export function CorporateEnquiryForm() {
           />
         </div>
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70">
+          <label
+            htmlFor="corp-phone"
+            className="mb-1.5 block text-xs uppercase tracking-[0.14em] text-[#F8F5EE]/70"
+          >
             UK Phone Number *
           </label>
           <input
+            id="corp-phone"
+            name="phone"
             required
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
