@@ -31,31 +31,31 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Solo Punjabi Dhol Player",
           "50–120 Guests",
           "Grand Entrance Fanfare + 15–20 min DJ Dancefloor Set",
-          "From £350",
+          "From £250",
         ],
         [
           "Synchronised Dhol Duo (2 Drummers)",
           "120–280 Guests",
           "Call-and-Response Baraat / Couple Entrance + Dancefloor Takeover",
-          "From £650",
+          "From £450",
         ],
         [
           "Full Dhol Quartet (4 Drummers)",
           "280–500+ Guests",
           "Morning Baraat & Milni + High-Impact Evening Reception Sets",
-          "From £1,200",
+          "From £850",
         ],
         [
           "Corporate Bhangra Workshop",
           "10–150+ Colleagues",
           "30–90 min Cultural Intro, Rhythm Breakdown & Group Finale",
-          "From £550 – £890",
+          "From £250 – £890",
         ],
         [
           "4-Dancer Bhangra Troupe Showcase",
           "Up to 180 Guests",
           "10–12 min Costumed Stage Show + Interactive Crowd Invite",
-          "From £950",
+          "From £250 – £950",
         ],
         [
           "6 Bhangra Dancers + Live Dhol",
@@ -67,13 +67,13 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Traditional Wedding Band Baja",
           "100–450+ Guests",
           "45–90 min 100% Mobile Acoustic Brass & Dhol Baraat Procession",
-          "From £1,350 – £2,100",
+          "From £250 – £2,100",
         ],
         [
           "Live Punjabi / Sufi Vocalist",
           "60–350+ Guests",
           "Acoustic Drinks/Mehndi Duo or Headline Vocal + Live Dhol Set",
-          "From £750 – £1,450",
+          "From £250 – £1,450",
         ],
       ],
     },
@@ -84,7 +84,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Unlike generic entertainment directories that add 20%–35% agency commission on top of artist fees, booking directly with an established UK crew keeps pricing transparent. Four practical variables shape a fixed GBP quote:",
         ],
         bullets: [
-          "Ensemble Cast Size: Moving from a solo Dhol player (£350+) to a 6-dancer Bhangra troupe with live Dhol (£1,450+) scales costume coordination, rehearsal formations, and vehicle logistics.",
+          "Ensemble Cast Size: Moving from a solo appearance (starting from £250) to a 6-dancer Bhangra troupe with live Dhol (£1,450+) scales costume coordination, rehearsal formations, and vehicle logistics.",
           "Time on Site & Split Cues: A focused evening couple entrance within a 60–90 minute arrival-to-finish window costs less than an all-day booking covering a 9:30 AM Baraat and an 8:30 PM reception entrance.",
           "Travel Distance from Derby (DE24): East and West Midlands bookings (Derby, Nottingham, Burton upon Trent, Leicester, Loughborough, Birmingham, Stoke-on-Trent) benefit from minimal travel overhead, while London, Manchester, Leeds, Bristol, or Scottish bookings include straightforward round-trip mileage.",
           "Peak Season Dates: Saturday summer wedding dates (May–September) and peak corporate Diwali weeks (October–November) carry highest demand across the UK.",
@@ -151,7 +151,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "1 Solo Dhol Player",
           "50–120 guests, home Jaggo, boutique hotel entrance",
           "Focused rhythmic punch & nimble movement through tables",
-          "From £350",
+          "From £250",
         ],
         [
           "2 Synchronised Dhol Players",
@@ -240,13 +240,13 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Conference Keynote Energiser",
           "15–30 minutes",
           "Yes — standing right by auditorium seats",
-          "From £550",
+          "From £250",
         ],
         [
           "Team-Building Bhangra Workshop",
           "45–60 minutes",
           "Yes — meeting suite, atrium or hotel room",
-          "From £550 – £680",
+          "From £450 – £680",
         ],
         [
           "Workshop + Live Punjabi Dhol Immersion",
@@ -343,7 +343,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "1-to-1 or Couple First-Dance Coaching",
           "Engaged couples & solo learners across the Midlands",
           "Custom song choreography, posture, entrances & timing",
-          "From £140 per tailored session",
+          "From £250 per tailored session",
         ],
         [
           "Family & Bridal Sangeet Choreography Block",
@@ -444,7 +444,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       {
         question: "How much does Wedding Band Baja hire cost in the UK?",
         answer:
-          "Heritage Band Baja (brass musicians + live Dhol players in matching ceremonial uniforms) starts from £1,350, expanded Grand Procession ensembles from £2,100, and full Band Baja + Bhangra Dancers from £2,950.",
+          "Heritage Band Baja (brass musicians + live Dhol players in matching ceremonial uniforms) starts from £250–£1,350 depending on lineup and duration, expanded Grand Procession ensembles from £2,100, and full Band Baja + Bhangra Dancers from £2,950.",
       },
       {
         question: "What repertoire does your Band Baja perform?",
@@ -692,7 +692,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
           "Matching vocal instrumentation to the time of day prevents listener fatigue and complements your wedding DJ:",
         ],
         bullets: [
-          "Drinks Reception & Dinner Service (Acoustic Sufi & Folk Duo — From £750): Soulful unplugged classics (Nusrat Fateh Ali Khan tributes, timeless Punjabi folk, romantic Bollywood acoustic ballads) at conversation-friendly volume.",
+          "Drinks Reception & Dinner Service (Acoustic Sufi & Folk Duo — From £250–£750): Soulful unplugged classics (Nusrat Fateh Ali Khan tributes, timeless Punjabi folk, romantic Bollywood acoustic ballads) at conversation-friendly volume.",
           "Pre-Dinner or Post-Cake Headline Set (Lead Vocalist + Live Dhol — From £1,450): 45 minutes of upbeat Punjabi anthems, Boliyan, and crowd singalongs that pull every table onto the dancefloor before handing straight to your DJ.",
           "Full Concert Evening Ensemble (From £2,800): Multi-piece live musicianship for grand ballrooms, charity galas, and cultural concerts.",
         ],

@@ -381,7 +381,7 @@ export default async function WeddingsPage() {
                       Jaggo Entrance / Couple Arrival + Dancefloor Set
                     </td>
                     <td className="px-5 py-4 font-semibold text-[#C8A45D]">
-                      From £350 – £750
+                      From £250 – £750
                     </td>
                   </tr>
                   <tr>

@@ -348,7 +348,14 @@ export function Footer({ settings, services, locations }: FooterProps) {
               punjabbhangracrew.com). All rights reserved.
             </p>
             <p className="font-medium text-[#C8A45D]">
-              Created by coderwithcloud
+              <a
+                href="https://www.codeorbit.cloud/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[#C8A45D]/50 underline-offset-4 transition-colors hover:text-[#dcc084] hover:decoration-[#dcc084]"
+              >
+                Created by CodeOrbit.cloud
+              </a>
             </p>
           </div>
 

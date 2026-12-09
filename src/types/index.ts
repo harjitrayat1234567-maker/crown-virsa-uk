@@ -68,6 +68,7 @@ export type GalleryCategory =
   | "Weddings"
   | "Dhol Performances"
   | "Bhangra Performances"
+  | "Bhangra Classes"
   | "Live Singing"
   | "Workshops"
   | "Band Baja";

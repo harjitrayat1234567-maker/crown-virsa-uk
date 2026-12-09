@@ -39,7 +39,7 @@ function buildLocation(spec: RawCitySpec): LocationItem {
     faqs: [
       {
         question: `How much does it cost to hire Dhol players or Bhangra dancers in ${spec.city}?`,
-        answer: `Guide pricing in ${spec.city} starts from £350 for a solo Punjabi Dhol player, from £650 for a synchronised Dhol duo, from £550 for a corporate Bhangra workshop, from £950 for a 4-dancer Bhangra troupe, and from £1,350 for a traditional Band Baja ensemble. Exact GBP quotes include any travel from our Derby (DE24) base and are confirmed directly on WhatsApp (+44-7411496767).`,
+        answer: `All Punjab Bhangra Crew packages in ${spec.city} start from £250. Guide pricing includes solo Punjabi Dhol players from £250, synchronised Dhol duos from £450, corporate Bhangra workshops from £250, live Punjabi singers from £250, Bhangra dance troupes from £250, and traditional Band Baja ensembles from £250+. Exact GBP quotes include any travel from our Derby (DE24) base and are confirmed directly on WhatsApp (+44-7411496767).`,
       },
       {
         question: `Which areas and neighbourhoods around ${spec.city} do you cover?`,

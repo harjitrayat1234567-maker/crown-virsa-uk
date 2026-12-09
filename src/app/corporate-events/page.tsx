@@ -32,7 +32,7 @@ const CORPORATE_STATS = [
   { label: "Workshop Duration", value: "30–90 Mins" },
   { label: "Live Show Option", value: "10–15 Mins" },
   { label: "Experience Needed", value: "0 Dance Exp" },
-  { label: "Google Rating", value: "5.0 ★ (42)" },
+  { label: "Guide Price", value: "From £250" },
 ];
 
 const CELEBRATION_FORMATS = [
@@ -186,7 +186,7 @@ const CORPORATE_FAQS = [
   {
     question: "How much does a corporate Bhangra workshop cost in the UK?",
     answer:
-      "Guide UK pricing starts from £550 for a workplace facilitator icebreaker, from £890 for our flagship Corporate Workshop + Live Dhol Immersion, and from £950–£1,450+ for a multi-dancer Live Bhangra Show + Workshop. Fixed GBP quotes are issued directly based on location, date, and cast size.",
+      "Guide UK pricing starts from £250 for workplace Bhangra icebreakers, from £550 for extended team-building sessions, from £890 for our Corporate Workshop + Live Dhol Immersion, and from £1,450+ for a multi-dancer Live Bhangra Show + Workshop. Fixed GBP quotes are issued directly based on location, date, and cast size.",
   },
   {
     question:
@@ -219,7 +219,7 @@ export default async function CorporateEventsPage() {
         "@type": "Offer",
         name: "Workplace Bhangra Icebreaker Workshop",
         priceCurrency: "GBP",
-        price: "550",
+        price: "250",
       },
       {
         "@type": "Offer",
@@ -451,7 +451,7 @@ export default async function CorporateEventsPage() {
                       Boardroom / Meeting Suite + Speaker Playback
                     </td>
                     <td className="px-5 py-4 font-semibold text-[#C8A45D]">
-                      From £550
+                      From £250
                     </td>
                   </tr>
                   <tr>
@@ -493,7 +493,7 @@ export default async function CorporateEventsPage() {
                       Sports Hall / Drama Studio + Sound System
                     </td>
                     <td className="px-5 py-4 font-semibold text-[#C8A45D]">
-                      From £680
+                      From £450
                     </td>
                   </tr>
                 </tbody>

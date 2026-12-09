@@ -39,9 +39,9 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Dhol Players",
       tagline:
         "Commanding acoustic percussion for wedding entrances, Baraats, receptions and cultural events",
-      heroImage: "/images/authentic/8c3ff814-2a68-4d2f-894d-fcd3ce2a06d4.jpg",
+      heroImage: "/images/drive/dhol-crew-drums.jpg",
       heroAlt:
-        "Punjabi dhol player performing in tailored traditional attire at a UK evening celebration",
+        "Punjab Bhangra Crew Dhol players in traditional Punjabi turbans with Dhol drums",
       intro:
         "The dhol is the heartbeat of Punjabi celebration. Our percussionists bring authentic rhythmic authority, theatrical timing, and warm crowd rapport to wedding entrances, corporate galas, and cultural gatherings across the UK.",
       description: [
@@ -84,7 +84,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "dhol-solo",
           name: "Solo Dhol Appearance",
-          priceFromGbp: 350,
+          priceFromGbp: 250,
           duration: "Confirmed to your schedule",
           summary:
             "Guide option for a grand entrance and dancefloor percussion set.",
@@ -97,7 +97,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "dhol-duo",
           name: "Synchronised Dhol Duo",
-          priceFromGbp: 650,
+          priceFromGbp: 450,
           duration: "Confirmed to your schedule",
           summary:
             "Two coordinated dhol players for wedding receptions and corporate openings.",
@@ -111,7 +111,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "dhol-ensemble",
           name: "Full Dhol Ensemble",
-          priceFromGbp: 1200,
+          priceFromGbp: 850,
           duration: "Full-event coverage",
           summary:
             "Multi-drummer formation for grand Baraats and large-scale galas.",
@@ -138,7 +138,7 @@ export const INITIAL_STORE: SiteStore = {
           question:
             "How many Dhol players should we hire for 150 to 300 wedding guests?",
           answer:
-            "1 Dhol player suits intimate gatherings of 50–120 guests (from £350), 2 synchronised Dhol players create symmetrical impact for 120–280 guests (from £650), and 4 Dhol players deliver full ceremonial power for 280–500+ guest Baraats and banquets (from £1,200).",
+            "1 Dhol player suits intimate gatherings of 50–120 guests (starting from £250), 2 synchronised Dhol players create symmetrical impact for 120–280 guests (from £450), and 4 Dhol players deliver full ceremonial power for 280–500+ guest Baraats and banquets (from £850).",
         },
         {
           question:
@@ -154,7 +154,7 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Hire Punjabi Dhol Players UK | Weddings, Baraats & Events (From £350)",
+        "Hire Punjabi Dhol Players UK | Weddings, Baraats & Events (From £250)",
       seoDescription:
         "Book 5.0★ rated Punjabi Dhol players across 50+ UK cities with Punjab Bhangra Crew (Est. 2011 in Derby). Solo, duo & quartet drummers for wedding entrances, Baraats, Jaggo & DJ fusion.",
       keywords: [
@@ -171,9 +171,9 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Bhangra Classes",
       tagline:
         "Welcoming, technique-led Bhangra tuition for beginners, wedding parties, and community groups",
-      heroImage: "/images/authentic/29a81c23-c42d-45e5-ba87-f78731b8832f.jpg",
+      heroImage: "/images/drive/class-studio-action.jpg",
       heroAlt:
-        "Participants learning Bhangra dance steps in a sunlit contemporary UK dance studio",
+        "Adults and children learning Bhangra dance steps together in a bright Derby studio",
       intro:
         "Bhangra is at its best when everyone feels invited into the rhythm. Our Bhangra Dance Classes offer structured, joyful tuition across foundational footwork, shoulder movement, and authentic Punjabi musicality.",
       description: [
@@ -216,7 +216,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "class-private",
           name: "Private Coaching Session",
-          priceFromGbp: 140,
+          priceFromGbp: 250,
           duration: "Per tailored session",
           summary: "Focused one-to-one or couple choreography tuition.",
           includes: [
@@ -267,7 +267,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           question: "Can you choreograph a family or couple surprise for a UK wedding Sangeet?",
           answer:
-            "Yes. Private coaching starts from £140 per session and multi-session Sangeet Choreography Blocks start from £490, including custom song timing, stage formations, and practice video notes.",
+            "Yes. Private choreography packages start from £250 and multi-session Sangeet Choreography Blocks start from £490, including custom song timing, stage formations, and practice video notes.",
         },
         {
           question: "Do you offer hybrid or Zoom rehearsals for relatives living outside the Midlands?",
@@ -292,9 +292,9 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Live Singing",
       tagline:
         "Soulful Punjabi, Sufi, folk, and celebratory vocals tailored to your event atmosphere",
-      heroImage: "/images/authentic/a96c02ae-8081-45d9-8038-67eb6b7f2400.jpg",
+      heroImage: "/images/drive/live-singing-portrait.jpg",
       heroAlt:
-        "Punjabi vocalist singing on an intimate warmly lit stage with live acoustic accompaniment",
+        "Punjabi vocalist in traditional embroidered vest and turban performing live",
       intro:
         "Live vocal performance brings unmistakable warmth and emotional depth to an occasion. Our singers bridge timeless Punjabi folk and Sufi melodies with upbeat celebratory favourites.",
       description: [
@@ -337,7 +337,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "singing-acoustic",
           name: "Intimate Acoustic Duo",
-          priceFromGbp: 750,
+          priceFromGbp: 250,
           duration: "Confirmed to your schedule",
           summary:
             "Refined live vocals and acoustic backing for receptions and dinners.",
@@ -350,7 +350,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "singing-showcase",
           name: "Headline Vocal & Dhol Set",
-          priceFromGbp: 1450,
+          priceFromGbp: 750,
           duration: "Confirmed to your schedule",
           summary:
             "Upbeat live vocal performance integrated with live dhol rhythm.",
@@ -364,7 +364,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "singing-band",
           name: "Full Live Ensemble",
-          priceFromGbp: 2800,
+          priceFromGbp: 1450,
           duration: "Full evening programme",
           summary:
             "Complete live band experience for large receptions and galas.",
@@ -414,9 +414,9 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Bhangra Performances",
       tagline:
         "Disciplined formations, traditional costumes, and joyful Punjabi energy on every stage",
-      heroImage: "/images/authentic/c064c5e8-970a-46f3-ad0f-ea8c61e63725.jpg",
+      heroImage: "/images/drive/perf-diwali-saaps.jpg",
       heroAlt:
-        "Punjab Bhangra Crew dancers gathered together in colourful traditional Punjabi costumes after a live stage performance",
+        "Punjab Bhangra Crew dancers performing live on stage in purple and mint wardis with saaps",
       intro:
         "At the core of Punjab Bhangra Crew is collective Bhangra performance — vibrant traditional attire, synchronised footwork, and infectious energy that brings entire rooms together.",
       description: [
@@ -459,12 +459,12 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "perf-quartet",
           name: "Crew Quartet Showcase",
-          priceFromGbp: 950,
+          priceFromGbp: 250,
           duration: "Confirmed to your schedule",
           summary:
-            "Four Bhangra performers delivering a crisp, high-energy showcase.",
+            "Bhangra performers delivering a crisp, high-energy showcase.",
           includes: [
-            "4 Bhangra Performers",
+            "Bhangra Performers (scaled to venue)",
             "Traditional Punjabi costumes",
             "Optional guest dancefloor invite",
           ],
@@ -472,7 +472,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "perf-sextet",
           name: "Featured Crew & Live Dhol",
-          priceFromGbp: 1450,
+          priceFromGbp: 950,
           duration: "Confirmed to your schedule",
           summary:
             "Six performers paired with live dhol percussion for maximum impact.",
@@ -486,7 +486,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "perf-gala",
           name: "Full Festival & Gala Cast",
-          priceFromGbp: 2200,
+          priceFromGbp: 1450,
           duration: "Confirmed to your schedule",
           summary:
             "Expanded cast for large stages, festivals, and multi-moment programmes.",
@@ -536,9 +536,9 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Bhangra Workshops",
       tagline:
         "Interactive team-building, cultural awareness, and educational Bhangra workshops",
-      heroImage: "/images/authentic/e2a5042a-795c-43e1-94fd-2b79e3b85300.jpg",
+      heroImage: "/images/drive/workshop-london-ballroom.jpg",
       heroAlt:
-        "Diverse corporate team participating joyfully in an interactive Bhangra workshop",
+        "Punjab Bhangra Crew team and workshop hosts in a grand UK ballroom",
       intro:
         "Our Bhangra Workshops turn passive audiences into active participants. Designed for UK workplaces, universities, schools, and cultural programmes, every session blends accessible movement with genuine Punjabi cultural storytelling.",
       description: [
@@ -581,7 +581,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "work-energiser",
           name: "Workplace Icebreaker",
-          priceFromGbp: 550,
+          priceFromGbp: 250,
           duration: "Confirmed to your brief",
           summary:
             "Interactive corporate or university workshop for team engagement.",
@@ -608,7 +608,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "work-education",
           name: "Education & Community Day",
-          priceFromGbp: 680,
+          priceFromGbp: 450,
           duration: "Multi-session day",
           summary:
             "Sequential workshops for schools, colleges, and community centres.",
@@ -638,7 +638,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           question: "How much does a corporate or school Bhangra workshop cost in the UK?",
           answer:
-            "Workplace Icebreaker workshops start from £550, multi-session School/Education days from £680, and Corporate Workshop + Live Punjabi Dhol Immersion sessions from £890.",
+            "Workplace Icebreaker workshops start from £250, multi-session School/Education days from £450, and Corporate Workshop + Live Punjabi Dhol Immersion sessions from £890.",
         },
       ],
       seoTitle:
@@ -658,9 +658,9 @@ export const INITIAL_STORE: SiteStore = {
       shortTitle: "Band Baja",
       tagline:
         "Festive brass, ceremonial dhol, and joyous Baraat processions across the United Kingdom",
-      heroImage: "/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg",
+      heroImage: "/images/drive/band-baja-baraat-horse.jpg",
       heroAlt:
-        "Traditional Band Baja brass musicians and dhol players leading a wedding Baraat outside a British manor house",
+        "Traditional Band Baja brass musicians and dhol players leading a wedding Baraat with a white horse in the UK",
       intro:
         "The morning Baraat sets the emotional tone for an entire wedding day. Our Band Baja ensembles bring ceremonial brass, live dhol percussion, and celebratory warmth to British country estates, Gurdwaras, and city hotel forecourts.",
       description: [
@@ -702,7 +702,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "band-classic",
           name: "Heritage Band Baja",
-          priceFromGbp: 1350,
+          priceFromGbp: 250,
           duration: "Confirmed to your schedule",
           summary: "Ceremonial brass and dhol ensemble for the morning Baraat.",
           includes: [
@@ -714,7 +714,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "band-royal",
           name: "Grand Procession Ensemble",
-          priceFromGbp: 2100,
+          priceFromGbp: 1350,
           duration: "Confirmed to your schedule",
           summary:
             "Expanded Band Baja and dhol section for grand estate weddings.",
@@ -728,7 +728,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           id: "band-ultimate",
           name: "Band Baja & Bhangra Crew",
-          priceFromGbp: 2950,
+          priceFromGbp: 2100,
           duration: "Morning & reception options",
           summary:
             "Ceremonial Band Baja paired with live Bhangra dancers.",
@@ -753,7 +753,7 @@ export const INITIAL_STORE: SiteStore = {
         {
           question: "How much does Wedding Band Baja hire cost in the UK?",
           answer:
-            "Heritage Band Baja (brass musicians + live Dhol in ceremonial uniforms) starts from £1,350, expanded Grand Procession ensembles from £2,100, and Band Baja + costumed Bhangra Dancers from £2,950.",
+            "Band Baja & Baraat bookings start from £250 (scaled to musician count and duration), Heritage ensembles from £1,350, and Band Baja + costumed Bhangra Dancers from £2,100.",
         },
         {
           question: "How early should we enquire for summer UK wedding dates?",
@@ -871,47 +871,179 @@ export const INITIAL_STORE: SiteStore = {
     },
     {
       id: "gal-supp-1",
-      title: "Dhol Entrance (Editorial Visual)",
+      title: "Punjabi Dhol Crew with Drums",
       category: "Dhol Performances",
       mediaType: "image",
-      src: "/images/authentic/8c3ff814-2a68-4d2f-894d-fcd3ce2a06d4.jpg",
-      alt: "Promotional editorial visual of a Punjabi dhol performer in black velvet bandhgala",
-      location: "UK Editorial Visual",
-      aspect: "tall",
-      isAuthentic: false,
+      src: "/images/drive/dhol-crew-drums.jpg",
+      alt: "Punjab Bhangra Crew Dhol players in traditional Punjabi turbans with Dhol drums",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-1b",
+      title: "Four Punjabi Performers in Traditional Vests",
+      category: "Dhol Performances",
+      mediaType: "image",
+      src: "/images/drive/dhol-four-performers.jpg",
+      alt: "Four Punjab Bhangra Crew performers in maroon vests and traditional turbans",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
     },
     {
       id: "gal-supp-2",
-      title: "Corporate Workshop (Editorial Visual)",
+      title: "Interactive London Ballroom Workshop & Show",
       category: "Workshops",
       mediaType: "image",
-      src: "/images/authentic/e2a5042a-795c-43e1-94fd-2b79e3b85300.jpg",
-      alt: "Promotional editorial visual of an interactive corporate Bhangra workshop",
-      location: "UK Editorial Visual",
-      aspect: "square",
-      isAuthentic: false,
+      src: "/images/drive/workshop-london-ballroom.jpg",
+      alt: "Punjab Bhangra Crew and Dhol players in a grand London ballroom",
+      location: "London, UK",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-2b",
+      title: "Corporate Cultural Event & Live Dhol",
+      category: "Workshops",
+      mediaType: "image",
+      src: "/images/drive/workshop-corporate-dhol-1.jpg",
+      alt: "Corporate cultural celebration and interactive Dhol session with UK staff",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-2c",
+      title: "Corporate Team Engagement with Dhol",
+      category: "Workshops",
+      mediaType: "image",
+      src: "/images/drive/workshop-corporate-dhol-2.jpg",
+      alt: "Corporate employees celebrating with Punjab Bhangra Crew Dhol players",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-class-1",
+      title: "Weekly Bhangra Class Studio Session",
+      category: "Bhangra Classes",
+      mediaType: "image",
+      src: "/images/drive/class-studio-action.jpg",
+      alt: "Adults and children dancing Bhangra together in our Derby studio class",
+      location: "Derby, UK",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-class-2",
+      title: "Derby Bhangra Class Students & Instructors",
+      category: "Bhangra Classes",
+      mediaType: "image",
+      src: "/images/drive/class-studio-group.jpg",
+      alt: "Group photo of Bhangra class students and instructors in Derby studio",
+      location: "Derby, UK",
+      aspect: "wide",
+      isAuthentic: true,
     },
     {
       id: "gal-supp-3",
-      title: "Live Vocal Showcase (Editorial Visual)",
+      title: "Live Punjabi Vocalist Performance",
       category: "Live Singing",
       mediaType: "image",
-      src: "/images/authentic/a96c02ae-8081-45d9-8038-67eb6b7f2400.jpg",
-      alt: "Promotional editorial visual of a Punjabi live vocalist on stage",
-      location: "UK Editorial Visual",
+      src: "/images/drive/live-singing-portrait.jpg",
+      alt: "Punjab Bhangra Crew live Punjabi vocalist in traditional embroidered vest and turban",
+      location: "United Kingdom",
       aspect: "tall",
-      isAuthentic: false,
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-3b",
+      title: "Traditional Vocal & Ceremonial Trio",
+      category: "Live Singing",
+      mediaType: "image",
+      src: "/images/drive/perf-turban-trio.jpg",
+      alt: "Three Punjab Bhangra Crew performers in gold and teal attire at a UK wedding",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
     },
     {
       id: "gal-supp-4",
-      title: "Manor Baraat & Band Baja (Editorial Visual)",
+      title: "Traditional Band Baja & Baraat Horse Procession",
       category: "Band Baja",
       mediaType: "image",
-      src: "/images/authentic/ce02467e-8a5d-40f8-91b0-a498c46c24c2.jpg",
-      alt: "Promotional editorial visual of traditional Band Baja outside an English manor",
-      location: "UK Editorial Visual",
+      src: "/images/drive/band-baja-baraat-horse.jpg",
+      alt: "Traditional Band Baja brass musicians and Dhol players leading a UK wedding Baraat horse",
+      location: "United Kingdom",
       aspect: "wide",
-      isAuthentic: false,
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-4b",
+      title: "Ceremonial Brass & Dhol Band Baja Crew",
+      category: "Band Baja",
+      mediaType: "image",
+      src: "/images/drive/band-baja-blue.jpg",
+      alt: "Band Baja brass musicians and Dhol players in light blue ceremonial uniforms",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-4c",
+      title: "Maroon Vest Band Baja Procession",
+      category: "Band Baja",
+      mediaType: "image",
+      src: "/images/drive/band-baja-maroon.jpg",
+      alt: "Band Baja brass and Dhol musicians marching outdoors in maroon vests",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-4d",
+      title: "Navy & Gold Band Baja Ensemble",
+      category: "Band Baja",
+      mediaType: "image",
+      src: "/images/drive/band-baja-navy.jpg",
+      alt: "Band Baja musicians in navy and gold vests with trumpets and Dhols",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-perf-1",
+      title: "Diwali Festival Stage Show with Saaps",
+      category: "Bhangra Performances",
+      mediaType: "image",
+      src: "/images/drive/perf-diwali-saaps.jpg",
+      alt: "Four Punjab Bhangra Crew dancers holding saaps at a UK Diwali festival",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-perf-2",
+      title: "High-Energy Stage Jump at Diwali",
+      category: "Bhangra Performances",
+      mediaType: "image",
+      src: "/images/drive/perf-diwali-jump.jpg",
+      alt: "Punjab Bhangra Crew dancers jumping on stage in traditional purple wardis",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
+    },
+    {
+      id: "gal-supp-perf-3",
+      title: "Full Festival Stage Bhangra Formation",
+      category: "Bhangra Performances",
+      mediaType: "image",
+      src: "/images/drive/perf-diwali-stage-wide.jpg",
+      alt: "Wide stage shot of Punjab Bhangra Crew performing at a UK festival",
+      location: "United Kingdom",
+      aspect: "wide",
+      isAuthentic: true,
     },
   ],
   testimonials: [
@@ -1029,7 +1161,7 @@ export const INITIAL_STORE: SiteStore = {
       category: "General",
       question: "How much does it cost to hire Dhol players or Bhangra dancers in the UK?",
       answer:
-        "Guide UK pricing starts from £350 for a solo Punjabi Dhol player, from £650 for a synchronised Dhol duo, from £550 for an interactive corporate Bhangra workshop, from £750 for live Punjabi/Sufi vocals, from £950 for a 4-dancer Bhangra troupe, and from £1,350 for a traditional wedding Band Baja procession.",
+        "All Punjab Bhangra Crew services start from £250 in the UK — including solo Punjabi Dhol players, private Bhangra choreography, corporate workshops, live Punjabi singers, Bhangra dance troupes, and Band Baja bookings, with larger ensembles scaling to your guest count and running order.",
     },
     {
       id: "faq-3",

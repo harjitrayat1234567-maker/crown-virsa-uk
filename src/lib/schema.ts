@@ -155,29 +155,43 @@ export function buildVideoGallerySchema() {
       name: "Punjab Bhangra Crew — Live Bhangra Stage Performance UK",
       description:
         "Authentic live Bhangra dance troupe performance with traditional Punjabi costumes and dhol energy in the United Kingdom.",
-      thumbnailUrl: `${SITE_URL}/images/video-thumbs/1.jpg`,
-      contentUrl: `${SITE_URL}/videos/authentic/performance-1.mp4`,
+      thumbnailUrl: `${SITE_URL}/images/drive/thumb-bhangra-performances.jpg`,
+      contentUrl: `${SITE_URL}/videos/drive/bhangra-performances.mp4`,
     },
     {
       name: "Punjab Bhangra Crew — Live Punjabi Dhol Players & Rhythm UK",
       description:
         "Live acoustic Punjabi dhol drumming and Bhangra celebration showcase for UK weddings and events.",
-      thumbnailUrl: `${SITE_URL}/images/video-thumbs/2.jpg`,
-      contentUrl: `${SITE_URL}/videos/authentic/performance-2.mp4`,
+      thumbnailUrl: `${SITE_URL}/images/drive/thumb-dhol-players.jpg`,
+      contentUrl: `${SITE_URL}/videos/drive/dhol-players.mp4`,
     },
     {
-      name: "Punjab Bhangra Crew — UK Wedding Baraat & Reception Celebration",
+      name: "Punjab Bhangra Crew — Traditional Band Baja & Baraat Procession UK",
       description:
-        "High-energy Punjabi wedding entertainment, dhol entrances, and crowd interaction across the UK.",
-      thumbnailUrl: `${SITE_URL}/images/video-thumbs/3.jpg`,
-      contentUrl: `${SITE_URL}/videos/authentic/performance-3.mp4`,
+        "Outdoor brass Band Baja and Dhol Baraat arrival for UK weddings.",
+      thumbnailUrl: `${SITE_URL}/images/drive/thumb-band-baja.jpg`,
+      contentUrl: `${SITE_URL}/videos/drive/band-baja.mp4`,
     },
     {
-      name: "Punjab Bhangra Crew — Group Bhangra Workshop & Event Energy",
+      name: "Punjab Bhangra Crew — Interactive Bhangra Workshop & Event Energy",
       description:
-        "Interactive group Bhangra showcase and live cultural entertainment in the United Kingdom.",
-      thumbnailUrl: `${SITE_URL}/images/video-thumbs/4.jpg`,
-      contentUrl: `${SITE_URL}/videos/authentic/performance-4.mp4`,
+        "Interactive group Bhangra workshop and live cultural entertainment in the United Kingdom.",
+      thumbnailUrl: `${SITE_URL}/images/drive/thumb-bhangra-workshops.jpg`,
+      contentUrl: `${SITE_URL}/videos/drive/bhangra-workshops.mp4`,
+    },
+    {
+      name: "Punjab Bhangra Crew — Weekly Derby Bhangra Dance Classes",
+      description:
+        "Studio Bhangra dance class session for adults, beginners and children in Derby, UK.",
+      thumbnailUrl: `${SITE_URL}/images/drive/thumb-bhangra-classes.jpg`,
+      contentUrl: `${SITE_URL}/videos/drive/bhangra-classes.mp4`,
+    },
+    {
+      name: "Punjab Bhangra Crew — Live Punjabi Singing & Folk Vocals UK",
+      description:
+        "Live Punjabi folk and celebratory singing performance in the United Kingdom.",
+      thumbnailUrl: `${SITE_URL}/images/drive/thumb-live-singing.jpg`,
+      contentUrl: `${SITE_URL}/videos/drive/live-singing.mp4`,
     },
   ];
 

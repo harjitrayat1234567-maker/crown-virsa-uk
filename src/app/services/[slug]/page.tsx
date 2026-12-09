@@ -33,19 +33,19 @@ const SERVICE_SIZING_TABLES: Record<
         scale: "50–120 Guests (Intimate Reception, Jaggo or Surprise Entrance)",
         lineup: "1 Professional Dhol Player",
         format: "15–20 min Grand Entrance + Live DJ Dancefloor Set",
-        guideGbp: "From £350",
+        guideGbp: "From £250",
       },
       {
         scale: "120–280 Guests (Hotel Ballroom Wedding, Baraat or Gala Opening)",
         lineup: "2 Synchronised Dhol Players",
         format: "Call-and-response Baraat / Couple Entrance + DJ Fusion Sets",
-        guideGbp: "From £650",
+        guideGbp: "From £450",
       },
       {
         scale: "280–500+ Guests (Country Estate Baraat, Milni & Grand Banquet)",
         lineup: "4 Dhol Players (Full Ensemble)",
         format: "Morning Baraat & Milni Fanfare + Evening Reception Takeover",
-        guideGbp: "From £1,200",
+        guideGbp: "From £850",
       },
     ],
   },
@@ -57,19 +57,19 @@ const SERVICE_SIZING_TABLES: Record<
         scale: "Up to 150 Guests (Boutique Hotel Reception, Sangeet or Dinner)",
         lineup: "4 Bhangra Dancers in Traditional Wardis",
         format: "10–12 min Choreographed Stage Show + Guest Dancefloor Invite",
-        guideGbp: "From £950",
+        guideGbp: "From £250",
       },
       {
         scale: "150–350 Guests (Grand Wedding Reception or Corporate Awards)",
         lineup: "6 Bhangra Dancers + 1–2 Live Dhol Players",
         format: "VIP / Couple Entrance + High-Impact Set + Interactive Finale",
-        guideGbp: "From £1,450",
+        guideGbp: "From £950",
       },
       {
         scale: "350+ Guests (Festival Main Stage, Arena Gala or Multi-Set Day)",
         lineup: "8–12+ Bhangra Performers + Live Dhol Section",
         format: "Multi-formation Headline Production Tailored to Stage Specs",
-        guideGbp: "From £2,200",
+        guideGbp: "From £1,450",
       },
     ],
   },
@@ -81,7 +81,7 @@ const SERVICE_SIZING_TABLES: Record<
         scale: "10–40 Participants (Office Atrium, Away Day or Conference Room)",
         lineup: "Lead Workshop Facilitator + Assistant",
         format: "30–60 min Cultural Intro, Step Breakdown & Group Routine",
-        guideGbp: "From £550",
+        guideGbp: "From £250",
       },
       {
         scale: "40–150+ Delegates (Diwali Celebration, Conference or Town Hall)",
@@ -93,7 +93,7 @@ const SERVICE_SIZING_TABLES: Record<
         scale: "Schools, Colleges & Universities (Multi-Class Enrichment Day)",
         lineup: "Specialist Cultural Dance Educator (+ Optional Dhol)",
         format: "Sequential Key-Stage / Society Sessions Across Timetable",
-        guideGbp: "From £680",
+        guideGbp: "From £450",
       },
     ],
   },
@@ -112,7 +112,7 @@ const SERVICE_SIZING_TABLES: Record<
         scale: "1-to-1, Couple First Dance or Small Family Coaching",
         lineup: "Dedicated Bhangra Choreographer",
         format: "60–90 min Custom Song Breakdown, Posture & Musical Timing",
-        guideGbp: "From £140",
+        guideGbp: "From £250",
       },
       {
         scale: "Bridal Party & Family Sangeet / Jaggo Routine Block",
@@ -130,19 +130,19 @@ const SERVICE_SIZING_TABLES: Record<
         scale: "Intimate-to-Medium Groom Baraat & Gurdwara / Hotel Forecourt",
         lineup: "Heritage Band Baja (Brass Musicians + Dhol Players)",
         format: "45–60 min 100% Mobile Acoustic Procession & Milni Fanfare",
-        guideGbp: "From £1,350",
+        guideGbp: "From £250",
       },
       {
         scale: "Country Manor Driveway & Grand Estate Baraat Arrival",
         lineup: "Expanded Brass Horn Section + Synchronised Dhol Players",
         format: "60–90 min Full Processional Route + Ceremonial Welcome",
-        guideGbp: "From £2,100",
+        guideGbp: "From £1,350",
       },
       {
         scale: "Royal Baraat Showstopper (Brass, Dhol & Live Bhangra Dancers)",
         lineup: "Full Band Baja Ensemble + Costumed Bhangra Troupe",
         format: "Procession + Choreographed Courtyard Showcase + Reception Option",
-        guideGbp: "From £2,950",
+        guideGbp: "From £2,100",
       },
     ],
   },
@@ -154,19 +154,19 @@ const SERVICE_SIZING_TABLES: Record<
         scale: "Drinks Reception, Mehndi Night or Intimate Private Dinner",
         lineup: "Lead Punjabi / Sufi Vocalist + Acoustic Accompanist",
         format: "2 x 45 min Soulful Folk, Sufi & Unplugged Celebratory Sets",
-        guideGbp: "From £750",
+        guideGbp: "From £250",
       },
       {
         scale: "Sangeet, Jaggo Night or Wedding Reception Headline Set",
         lineup: "Lead Punjabi Vocalist + Live Dhol Percussionist",
         format: "High-Energy Anthems, Boliyan, Couple Dedication & DJ Handover",
-        guideGbp: "From £1,450",
+        guideGbp: "From £750",
       },
       {
         scale: "Large Ballroom Reception, Concert Gala or Festival Stage",
         lineup: "Lead Vocalist + Full Live Musical Band & Dhol",
         format: "Full Evening Live Concert Programme with Stage Sound Liaison",
-        guideGbp: "From £2,800",
+        guideGbp: "From £1,450",
       },
     ],
   },
@@ -230,8 +230,8 @@ export default async function ServicePage({
 
   const serviceGallery = store.gallery.filter((g) => {
     if (slug === "dhol-players") return g.category === "Dhol Performances";
-    if (slug === "bhangra-classes" || slug === "bhangra-workshops")
-      return g.category === "Workshops";
+    if (slug === "bhangra-classes") return g.category === "Bhangra Classes";
+    if (slug === "bhangra-workshops") return g.category === "Workshops";
     if (slug === "live-singing") return g.category === "Live Singing";
     if (slug === "bhangra-performances")
       return g.category === "Bhangra Performances";
@@ -241,28 +241,28 @@ export default async function ServicePage({
 
   const serviceVideoMap: Record<string, { src: string; poster: string }> = {
     "dhol-players": {
-      src: "/videos/authentic/performance-2.mp4",
-      poster: "/images/video-thumbs/2.jpg",
+      src: "/videos/drive/dhol-players.mp4",
+      poster: "/images/drive/thumb-dhol-players.jpg",
     },
     "bhangra-performances": {
-      src: "/videos/authentic/performance-1.mp4",
-      poster: "/images/authentic/c064c5e8-970a-46f3-ad0f-ea8c61e63725.jpg",
+      src: "/videos/drive/bhangra-performances.mp4",
+      poster: "/images/drive/thumb-bhangra-performances.jpg",
     },
     "bhangra-workshops": {
-      src: "/videos/authentic/performance-4.mp4",
-      poster: "/images/video-thumbs/4.jpg",
+      src: "/videos/drive/bhangra-workshops.mp4",
+      poster: "/images/drive/thumb-bhangra-workshops.jpg",
     },
     "band-baja": {
-      src: "/videos/authentic/performance-3.mp4",
-      poster: "/images/video-thumbs/3.jpg",
+      src: "/videos/drive/band-baja.mp4",
+      poster: "/images/drive/thumb-band-baja.jpg",
     },
     "bhangra-classes": {
-      src: "/videos/authentic/performance-1.mp4",
-      poster: "/images/video-thumbs/1.jpg",
+      src: "/videos/drive/bhangra-classes.mp4",
+      poster: "/images/drive/thumb-bhangra-classes.jpg",
     },
     "live-singing": {
-      src: "/videos/authentic/performance-2.mp4",
-      poster: "/images/video-thumbs/2.jpg",
+      src: "/videos/drive/live-singing.mp4",
+      poster: "/images/drive/thumb-live-singing.jpg",
     },
   };
 

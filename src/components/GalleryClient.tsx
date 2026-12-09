@@ -11,6 +11,7 @@ const CATEGORIES: GalleryCategory[] = [
   "Bhangra Performances",
   "Weddings",
   "Dhol Performances",
+  "Bhangra Classes",
   "Live Singing",
   "Workshops",
   "Band Baja",

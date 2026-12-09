@@ -171,10 +171,10 @@ export default async function LocationDetailPage({
             </div>
             <div className="rounded-2xl border border-white/10 bg-[#171513] px-4 py-3.5">
               <dt className="text-[10px] uppercase tracking-[0.14em] text-[#F6F1E7]/60">
-                Dhol Guide Price
+                Starting Price
               </dt>
               <dd className="mt-1 font-editorial text-2xl text-[#C8A45D]">
-                From £350
+                From £250
               </dd>
             </div>
             <div className="rounded-2xl border border-white/10 bg-[#171513] px-4 py-3.5">
