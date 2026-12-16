@@ -154,15 +154,22 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Hire Punjabi Dhol Players UK | Weddings, Baraats & Events (From £250)",
+        "Dhol Players UK & Near Me (From £250) | 5.0★ Wedding, Baraat & DJ Fusion",
       seoDescription:
-        "Book 5.0★ rated Punjabi Dhol players across 50+ UK cities with Punjab Bhangra Crew (Est. 2011 in Derby). Solo, duo & quartet drummers for wedding entrances, Baraats, Jaggo & DJ fusion.",
+        "Book 5.0★ Punjabi Dhol players near you across Birmingham, Manchester, Glasgow, Coventry, Wolverhampton & London from £250. Sikh & Punjabi wedding DJ fusion, Baraats & Jaggo. Call +44-7411496767.",
       keywords: [
+        "dhol players",
+        "dhol players near me",
+        "dhol players birmingham",
+        "dhol players glasgow",
+        "dhol players manchester",
+        "dhol players wolverhampton",
+        "dhol players coventry",
+        "sikh wedding dj",
+        "punjabi wedding dj",
+        "bhangra dj coventry",
+        "bhangra dj birmingham",
         "Dhol Players UK",
-        "Hire Dhol Players UK",
-        "Wedding Dhol Players UK",
-        "Dhol Players Derby",
-        "Punjabi Dhol Drummers UK",
       ],
     },
     {
@@ -175,7 +182,7 @@ export const INITIAL_STORE: SiteStore = {
       heroAlt:
         "Adults and children learning Bhangra dance steps together in a bright Derby studio",
       intro:
-        "Bhangra is at its best when everyone feels invited into the rhythm. Our Bhangra Dance Classes offer structured, joyful tuition across foundational footwork, shoulder movement, and authentic Punjabi musicality.",
+        "Bhangra is at its best when everyone feels invited into the rhythm. Whether you searched for Bhangra classes near me, Punjabi dance classes, Bhangra & Giddha classes, or learn Dhol lessons, our weekly Derby sessions and Midlands/UK workshops welcome beginners, kids, and wedding parties.",
       description: [
         "Whether you are stepping onto a dancefloor for the first time or preparing a celebratory family routine for an upcoming Sangeet, our classes break down traditional folk steps into clear, approachable sequences.",
         "Sessions focus on posture, rhythmic timing with the dhol beat, and expressive upper-body energy so participants build genuine confidence rather than simply memorising counts. We cater to complete beginners, couples preparing a first dance, bridal parties, and community groups.",
@@ -274,16 +281,33 @@ export const INITIAL_STORE: SiteStore = {
           answer:
             "Yes. We combine in-person Midlands studio rehearsals with recorded reference videos or Zoom check-ins so out-of-town bridesmaids and family members can learn the exact same routine.",
         },
+        {
+          question: "Do you offer Bhangra, Giddha, and Punjabi Dhol classes near me for beginners?",
+          answer:
+            "Yes. Our Derby HQ weekly Tuesday sessions and UK-wide private group classes cover foundational Bhangra, Giddha folk rhythm, and beginner Punjabi Dhol timing (learn Dhol basics) for adults, kids, and families across Derby, Birmingham, Coventry, Slough, Southall, East London, and Wolverhampton.",
+        },
       ],
       seoTitle:
-        "Bhangra Dance Classes Derby & Private Wedding Choreography UK",
+        "Bhangra, Giddha & Dhol Classes Near Me UK (From £250) | 5.0★ Derby & UK",
       seoDescription:
-        "Join 5.0★ rated weekly Tuesday Bhangra dance classes in Derby (adults, beginners & children) or book private UK wedding Sangeet choreography with Punjab Bhangra Crew (Est. 2011).",
+        "Join 5.0★ Bhangra classes near you, Punjabi dance & Giddha classes, and learn Dhol lessons across Derby, Birmingham, Coventry, Slough, Southall, East London & Wolverhampton. Call +44-7411496767.",
       keywords: [
-        "Bhangra Classes Derby",
-        "Bhangra Dance Classes UK",
-        "Wedding Sangeet Choreography UK",
-        "Kids Bhangra Classes Derby",
+        "bhangra classes near me",
+        "bhangra dance classes",
+        "bhangra dance classes near me",
+        "punjabi dance classes near me",
+        "giddha classes near me",
+        "bhangra giddha classes near me",
+        "punjabi dhol classes near me",
+        "learn dhol near me",
+        "dhol classes near me",
+        "bhangra classes birmingham",
+        "bhangra classes slough",
+        "coventry bhangra classes",
+        "bhangra classes southall",
+        "bhangra classes wolverhampton",
+        "bhangra classes coventry",
+        "bhangra classes in east london",
       ],
     },
     {
@@ -398,14 +422,16 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Hire Live Punjabi & Sufi Singers UK | Weddings, Jaggo & Sangeets",
+        "Hire Punjabi Singer UK (From £250) | 5.0★ Wedding, Jaggo & Sufi Vocals",
       seoDescription:
-        "Book authentic live Punjabi singers, Boliyan folk vocalists, and acoustic Sufi duos across 50+ UK cities with Punjab Bhangra Crew (Est. 2011, 5.0★ rated).",
+        "Hire a 5.0★ live Punjabi singer, Boliyan vocalist & acoustic Sufi duo across the UK from £250 for weddings, Jaggo, Mehndi & Sangeet nights. Call +44-7411496767 for instant availability.",
       keywords: [
+        "hire punjabi singer",
         "Live Punjabi Singers UK",
         "Sufi Singers UK Wedding",
         "Jaggo and Boliyan Singers UK",
         "Asian Wedding Singers UK",
+        "punjabi wedding entertainment",
       ],
     },
     {
@@ -520,14 +546,23 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Hire Bhangra Dancers UK | Wedding & Event Troupe (Est. 2011)",
+        "Bhangra Dancers for Hire UK (From £250) | 5.0★ Leeds, Bradford, Birmingham & London",
       seoDescription:
-        "Hire 5.0★ rated Bhangra dancers in traditional Punjabi wardis across 50+ UK cities with Punjab Bhangra Crew. 4-to-12+ performer troupes with live Dhol for weddings, galas & festivals.",
+        "Hire 5.0★ Bhangra dancers for weddings, receptions & events from £250 across Leeds, Bradford, Coventry, Birmingham, Glasgow, Wolverhampton, Slough, Leicester, Luton & London. Call +44-7411496767.",
       keywords: [
-        "Hire Bhangra Dancers UK",
-        "Bhangra Dance Troupe UK",
-        "Bhangra Entertainment UK",
-        "Wedding Bhangra Dancers UK",
+        "bhangra dancers for hire",
+        "bhangra dancers leeds",
+        "bhangra dancers bradford",
+        "bhangra dancers coventry",
+        "bhangra dancers glasgow",
+        "bhangra dancers wolverhampton",
+        "bhangra dancers slough",
+        "bhangra dancers leicester",
+        "bhangra dancers luton",
+        "bhangra dance london",
+        "bhangra dancers birmingham",
+        "bhangra dancers manchester",
+        "bhangra group near me",
       ],
     },
     {
@@ -548,11 +583,11 @@ export const INITIAL_STORE: SiteStore = {
       ],
       suitableEvents: [
         "Corporate Team-Building and Away Days",
+        "Indian Drumming Workshops for Schools & Colleges",
         "Workplace Diwali and Cultural Awareness Events",
         "Diversity, Equity and Inclusion (DEI) Programmes",
-        "Conference Icebreakers and Energisers",
+        "Bollywood & Bhangra Dance Workshops (Wolverhampton, Midlands & UK)",
         "University Societies and Freshers Weeks",
-        "Schools and Community Enrichment Days",
       ],
       performanceOptions: [
         {
@@ -642,10 +677,12 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Corporate Bhangra Workshops UK | Diwali, Team Building & Schools",
+        "Corporate Bhangra & Indian Drumming Workshops for Schools UK (From £250)",
       seoDescription:
-        "Book 5.0★ rated interactive Bhangra workshops across the UK (from £550). Zero dance experience needed — built for corporate team building, workplace Diwali, Vaisakhi, SAHM, conferences & schools.",
+        "Book 5.0★ Bhangra workshops, Indian drumming workshops for schools, and Bollywood/Bhangra corporate team building across Wolverhampton, Birmingham, London & UK from £250. Call +44-7411496767.",
       keywords: [
+        "indian drumming workshops for schools",
+        "bollywood dance workshops wolverhampton",
         "Corporate Bhangra Workshops UK",
         "Diwali Corporate Workshop UK",
         "South Asian Heritage Month Workshop",
@@ -762,10 +799,12 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Hire Wedding Band Baja UK | Traditional Brass & Dhol Baraat Processions",
+        "Punjabi Wedding Entertainment & Bhangra Band Baja UK (From £250) | 5.0★",
       seoDescription:
-        "Book 100% mobile acoustic Indian wedding Band Baja (ceremonial brass + Punjabi Dhol players, from £1,350) for Sikh, Hindu & Punjabi Baraat and Milni processions across 50+ UK cities.",
+        "Hire a 5.0★ Bhangra band near you & mobile acoustic Band Baja for Sikh, Hindu & Punjabi wedding Baraats and Milni across the UK from £250. Call +44-7411496767 for instant quote.",
       keywords: [
+        "bhangra band near me",
+        "punjabi wedding entertainment",
         "Band Baja UK",
         "Wedding Band Baja UK",
         "Indian Wedding Brass Band UK",

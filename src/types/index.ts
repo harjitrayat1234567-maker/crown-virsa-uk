@@ -56,6 +56,7 @@ export interface LocationItem {
   travelNote: string;
   seoTitle: string;
   seoDescription: string;
+  extraKeywords?: string[];
   suburbs?: string[];
   popularVenues?: string[];
   nearbySlugs?: string[];

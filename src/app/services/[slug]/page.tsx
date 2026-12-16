@@ -388,10 +388,21 @@ export default async function ServicePage({
               </Link>
               <a
                 href={telHref}
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#C8A45D]/50 bg-[#171513] px-6 py-3 text-xs font-semibold text-[#F6F1E7] hover:border-[#C8A45D]"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-[#C8A45D] bg-[#171513] px-6 py-3 text-xs font-semibold text-[#C8A45D] hover:bg-[#C8A45D] hover:text-[#0E0D0C]"
               >
-                <Phone className="h-3.5 w-3.5 text-[#C8A45D]" />
-                {store.settings.phone}
+                <Phone className="h-3.5 w-3.5" />
+                Call {store.settings.phone}
+              </a>
+              <a
+                href={`https://wa.me/447411496767?text=${encodeURIComponent(
+                  `Hi Punjab Bhangra Crew, I would like a quote for ${service.title} (from £250).`
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-emerald-400/50 bg-emerald-500/10 px-6 py-3 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/20"
+              >
+                WhatsApp Direct
+                <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
             </div>
           </div>

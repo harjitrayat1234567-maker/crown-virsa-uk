@@ -10,6 +10,9 @@ interface RawCitySpec {
   popularVenues: string[];
   nearbySlugs: string[];
   extraHighlight?: string;
+  extraKeywords?: string[];
+  customSeoTitle?: string;
+  customSeoDescription?: string;
 }
 
 function buildLocation(spec: RawCitySpec): LocationItem {
@@ -21,18 +24,23 @@ function buildLocation(spec: RawCitySpec): LocationItem {
     city: spec.city,
     region: spec.region,
     active: true,
-    headline: `Bhangra Dancers, Dhol Players & Wedding Entertainment in ${spec.city}`,
+    headline: `Bhangra Dancers, Dhol Players & Bhangra Classes in ${spec.city} (From £250)`,
     description: spec.customIntro,
     highlights: [
-      `Authentic Punjabi Dhol players, Bhangra dancers & Band Baja across ${spec.city} (${suburbsSample})`,
-      `Asian weddings, Baraat & Milni entrances, Jaggo & Boliyan nights, and DJ-Dhol fusion sets`,
+      `Authentic Punjabi Dhol players, Bhangra dancers for hire & Band Baja across ${spec.city} (${suburbsSample})`,
+      `Sikh & Punjabi wedding entertainment, Baraat & Milni entrances, Jaggo, Boliyan & Live Dhol x Wedding DJ fusion`,
       spec.extraHighlight ||
-        `Interactive corporate Bhangra workshops for ${spec.city} workplaces, Diwali events, schools & universities`,
-      `5.0 ★ rated across 42 Google Reviews • Established UK crew since 2011`,
+        `Bhangra & Giddha classes, Indian drumming workshops for schools & corporate Diwali events across ${spec.city}`,
+      `Starting from £250 • 5.0 ★ (42 Google Reviews) • Call +44-7411496767`,
     ],
     travelNote: spec.travelNote,
-    seoTitle: `Dhol Players & Bhangra Dancers ${spec.city} | Wedding & Corporate`,
-    seoDescription: `Hire 5.0★ rated Punjabi Dhol players, Bhangra dancers, Band Baja, live singers & corporate Bhangra workshops in ${spec.city} (${spec.region}). Est. 2011 — instant WhatsApp quotes.`,
+    seoTitle:
+      spec.customSeoTitle ||
+      `Bhangra Dancers & Dhol Players ${spec.city} (From £250) | 5.0★ Crew`,
+    seoDescription:
+      spec.customSeoDescription ||
+      `Hire 5.0★ Bhangra dancers, Dhol players, Bhangra classes & Punjabi wedding DJ fusion in ${spec.city} (${spec.region}) from £250. Instant quotes — call +44-7411496767.`,
+    extraKeywords: spec.extraKeywords,
     suburbs: spec.suburbs,
     popularVenues: spec.popularVenues,
     nearbySlugs: spec.nearbySlugs,
@@ -97,7 +105,19 @@ const RAW_CITIES: RawCitySpec[] = [
       "stoke-on-trent",
     ],
     extraHighlight:
-      "Weekly Tuesday Bhangra dance classes in Derby covering Baithkan, Dhamal, folk footwork & private Sangeet choreography",
+      "Weekly Tuesday Bhangra & Giddha classes in Derby, learn Dhol lessons & Asian wedding marquee Derby performances",
+    extraKeywords: [
+      "asian wedding marquee derby",
+      "bhangra classes derby",
+      "bhangra classes near me",
+      "giddha classes near me",
+      "learn dhol near me",
+      "dhol classes near me",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers, Classes & Asian Wedding Marquee Derby (From £250) | 5.0★",
+    customSeoDescription:
+      "5.0★ Derby HQ: weekly Bhangra & Giddha classes, Dhol players for Asian wedding marquees in Derby, Band Baja & Sikh/Punjabi DJ fusion from £250. Call +44-7411496767.",
   },
   {
     slug: "nottingham",
@@ -127,6 +147,18 @@ const RAW_CITIES: RawCitySpec[] = [
       "Wollaton Hall & Deer Park",
       "Kelham Hall & Country Park",
     ],
+    extraHighlight:
+      "Performing at top Indian wedding venues in Nottingham (Colwick Hall, Goosedale, Wollaton Hall) with Live Dhol & Bhangra DJ fusion",
+    extraKeywords: [
+      "indian wedding venues in nottingham",
+      "dhol players nottingham",
+      "bhangra dancers nottingham",
+      "punjabi wedding entertainment nottingham",
+    ],
+    customSeoTitle:
+      "Nottingham Dhol Players & Indian Wedding Entertainment (From £250) | 5.0★",
+    customSeoDescription:
+      "Book 5.0★ Dhol players & Bhangra dancers for Indian wedding venues in Nottingham (Colwick Hall, Goosedale, Kelham Hall) from £250. Call +44-7411496767.",
     nearbySlugs: [
       "derby",
       "loughborough",
@@ -163,6 +195,13 @@ const RAW_CITIES: RawCitySpec[] = [
       "The Empire Banqueting Hall",
       "Leicester Marriott Hotel",
     ],
+    extraKeywords: [
+      "bhangra dancers leicester",
+      "dhol players leicester",
+      "punjabi wedding entertainment leicester",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers & Dhol Players Leicester (From £250) | 5.0★ Wedding Crew",
     nearbySlugs: [
       "loughborough",
       "derby",
@@ -369,6 +408,19 @@ const RAW_CITIES: RawCitySpec[] = [
       "The Belfry Hotel & Resort",
       "Piccadilly Banqueting Suite",
     ],
+    extraHighlight:
+      "Dhol players Birmingham, Bhangra classes Birmingham, Bhangra DJ Birmingham fusion & Sikh wedding DJ sets",
+    extraKeywords: [
+      "dhol players birmingham",
+      "bhangra classes birmingham",
+      "bhangra dj birmingham",
+      "bhangra dancers birmingham",
+      "punjabi dance classes birmingham",
+    ],
+    customSeoTitle:
+      "Dhol Players, Bhangra Dancers & Classes Birmingham (From £250) | 5.0★",
+    customSeoDescription:
+      "Hire 5.0★ Dhol players Birmingham, Bhangra dancers, Bhangra classes Birmingham & Bhangra DJ Birmingham fusion from £250. Instant quote: call +44-7411496767.",
     nearbySlugs: [
       "solihull",
       "wolverhampton",
@@ -402,6 +454,18 @@ const RAW_CITIES: RawCitySpec[] = [
       "Pendrell Hall Country House",
       "Park Hall Hotel & Spa",
     ],
+    extraHighlight:
+      "Bhangra dancers Wolverhampton, Dhol players Wolverhampton, Bhangra classes & Bollywood dance workshops Wolverhampton",
+    extraKeywords: [
+      "bhangra dancers wolverhampton",
+      "dhol players wolverhampton",
+      "bhangra classes wolverhampton",
+      "bollywood dance workshops wolverhampton",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers, Dhol & Bollywood Workshops Wolverhampton (From £250)",
+    customSeoDescription:
+      "Book 5.0★ Bhangra dancers Wolverhampton, Dhol players, Bhangra classes & Bollywood dance workshops Wolverhampton from £250. Call +44-7411496767.",
     nearbySlugs: [
       "walsall",
       "dudley",
@@ -435,6 +499,19 @@ const RAW_CITIES: RawCitySpec[] = [
       "Warwick Conferences (University of Warwick)",
       "Nailcote Hall Hotel",
     ],
+    extraHighlight:
+      "Bhangra dancers Coventry, Coventry Bhangra classes, Bhangra DJ Coventry fusion & Dhol players Coventry",
+    extraKeywords: [
+      "bhangra dancers coventry",
+      "coventry bhangra classes",
+      "bhangra classes coventry",
+      "bhangra dj coventry",
+      "dhol players coventry",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers, Dhol & Bhangra Classes Coventry (From £250) | 5.0★",
+    customSeoDescription:
+      "Hire 5.0★ Bhangra dancers Coventry, Dhol players Coventry, Bhangra DJ Coventry fusion & Coventry Bhangra classes from £250. Call +44-7411496767.",
     nearbySlugs: [
       "leamington-spa",
       "solihull",
@@ -760,6 +837,14 @@ const RAW_CITIES: RawCitySpec[] = [
       "Syon Park & Conservatory",
       "The Landmark London",
     ],
+    extraKeywords: [
+      "bhangra dance london",
+      "bhangra dancers london",
+      "dhol players london",
+      "bhangra classes london",
+    ],
+    customSeoTitle:
+      "Bhangra Dance London, Dhol Players & Classes (From £250) | 5.0★ Crew",
     nearbySlugs: ["wembley", "southall", "ilford", "harrow", "croydon"],
   },
   {
@@ -786,6 +871,15 @@ const RAW_CITIES: RawCitySpec[] = [
       "The Himalaya Palace Suites",
       "West London Banqueting Corridors",
     ],
+    extraHighlight:
+      "Bhangra classes Southall, Gurdwara Baraat Dhol players, Band Baja & Jaggo/Boliyan entertainment",
+    extraKeywords: [
+      "bhangra classes southall",
+      "dhol players southall",
+      "bhangra dancers southall",
+    ],
+    customSeoTitle:
+      "Bhangra Classes, Dhol Players & Band Baja Southall (From £250) | 5.0★",
     nearbySlugs: ["hayes", "hounslow", "ealing", "wembley", "slough"],
   },
   {
@@ -842,6 +936,15 @@ const RAW_CITIES: RawCitySpec[] = [
     ].map((v) =>
       v.startsWith("chak89") ? "ariya & Redbridge Banqueting Suites".replace("ariya", "Ariya") : v
     ),
+    extraHighlight:
+      "Bhangra classes in East London (Ilford, Redbridge & Stratford) plus wedding Baraat Dhol players & Band Baja",
+    extraKeywords: [
+      "bhangra classes in east london",
+      "bhangra dancers east london",
+      "dhol players ilford",
+    ],
+    customSeoTitle:
+      "Bhangra Classes in East London & Ilford Dhol Players (From £250) | 5.0★",
     nearbySlugs: ["romford", "london", "wembley", "croydon"],
   },
   {
@@ -1026,6 +1129,15 @@ const RAW_CITIES: RawCitySpec[] = [
       "Copthorne Hotel Slough-Windsor",
       "pinewood Hotel (Wexham)".replace("pinewood", "The Pinewood"),
     ],
+    extraHighlight:
+      "Bhangra dancers Slough, Bhangra classes Slough, Gurdwara Baraat Dhol players & corporate Diwali workshops",
+    extraKeywords: [
+      "bhangra dancers slough",
+      "bhangra classes slough",
+      "dhol players slough",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers, Dhol & Bhangra Classes Slough (From £250) | 5.0★",
     nearbySlugs: ["windsor", "reading", "hayes", "southall", "high-wycombe"],
   },
   {
@@ -1132,6 +1244,13 @@ const RAW_CITIES: RawCitySpec[] = [
       "Putteridge Bury",
       "Venue 360 & Bedfordshire Banqueting Suites",
     ],
+    extraKeywords: [
+      "bhangra dancers luton",
+      "dhol players luton",
+      "bhangra classes luton",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers & Dhol Players Luton (From £250) | 5.0★ Wedding Crew",
     nearbySlugs: [
       "st-albans",
       "watford",
@@ -1347,6 +1466,13 @@ const RAW_CITIES: RawCitySpec[] = [
       "Tatton Park (Knutsford, Cheshire)",
       "Sheridan Suite Manchester",
     ],
+    extraKeywords: [
+      "dhol players manchester",
+      "bhangra dancers manchester",
+      "bhangra classes manchester",
+    ],
+    customSeoTitle:
+      "Dhol Players & Bhangra Dancers Manchester (From £250) | 5.0★ Crew",
     nearbySlugs: [
       "stockport",
       "bolton",
@@ -1510,6 +1636,15 @@ const RAW_CITIES: RawCitySpec[] = [
       "Royal Armouries New Dock Hall",
       "Rudding Park (Harrogate nearby)",
     ],
+    extraKeywords: [
+      "bhangra dancers leeds",
+      "dhol players leeds",
+      "bhangra classes leeds",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers Leeds & Dhol Players (From £250) | 5.0★ Crew",
+    customSeoDescription:
+      "Book 5.0★ Bhangra dancers Leeds, Punjabi Dhol players, Band Baja & Sikh/Punjabi wedding DJ fusion from £250 across Leeds & West Yorkshire. Call +44-7411496767.",
     nearbySlugs: ["bradford", "huddersfield", "york", "sheffield", "newcastle"],
   },
   {
@@ -1537,6 +1672,15 @@ const RAW_CITIES: RawCitySpec[] = [
       "Rio Grande Banqueting Suite",
       "Hollins Hall Hotel & Country Club",
     ],
+    extraKeywords: [
+      "bhangra dancers bradford",
+      "dhol players bradford",
+      "asian wedding entertainment bradford",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers Bradford & Dhol Players (From £250) | 5.0★ Crew",
+    customSeoDescription:
+      "Hire 5.0★ Bhangra dancers Bradford, Dhol players & Band Baja for West Yorkshire weddings & events from £250. Instant quotes — call +44-7411496767.",
     nearbySlugs: ["leeds", "huddersfield", "blackburn", "sheffield", "york"],
   },
   {
@@ -1727,6 +1871,15 @@ const RAW_CITIES: RawCitySpec[] = [
       "Mar Hall Golf & Spa Resort",
       "Cameron House on Loch Lomond",
     ],
+    extraKeywords: [
+      "bhangra dancers glasgow",
+      "dhol players glasgow",
+      "punjabi wedding entertainment glasgow",
+    ],
+    customSeoTitle:
+      "Bhangra Dancers & Dhol Players Glasgow (From £250) | 5.0★ Crew",
+    customSeoDescription:
+      "Hire 5.0★ Bhangra dancers Glasgow & Punjabi Dhol players for Scottish Asian weddings, Baraats & receptions from £250. Call +44-7411496767.",
     nearbySlugs: ["edinburgh", "newcastle", "preston", "manchester"],
   },
   {
