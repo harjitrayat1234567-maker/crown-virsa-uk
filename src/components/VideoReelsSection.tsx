@@ -60,9 +60,9 @@ const EXPERIENCE_VIDEOS: ExperienceVideoItem[] = [
     id: "real-6",
     serviceTitle: "Live Singing",
     serviceSlug: "live-singing",
-    caption: "Live Punjabi Vocals (With Audio)",
-    poster: "/images/drive/thumb-live-singing.jpg",
-    videoSrc: "/videos/drive/live-singing.mp4",
+    caption: "Live Punjabi Folk & Tumbi Vocals (With Audio)",
+    poster: "/images/drive/thumb-live-singing-showcase.jpg",
+    videoSrc: "/videos/drive/live-singing-showcase.mp4",
   },
 ];
 

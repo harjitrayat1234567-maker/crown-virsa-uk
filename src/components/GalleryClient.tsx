@@ -104,6 +104,11 @@ export function GalleryClient({ items }: { items: GalleryItem[] }) {
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
+                style={
+                  item.objectPosition
+                    ? { objectPosition: item.objectPosition }
+                    : undefined
+                }
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#252525]/80 via-transparent to-transparent opacity-85" />
               <span className="absolute top-3.5 right-3.5 flex h-9 w-9 items-center justify-center rounded-full bg-[#0E0D0C]/85 text-[#F6F1E7] opacity-0 transition-opacity group-hover:opacity-100">

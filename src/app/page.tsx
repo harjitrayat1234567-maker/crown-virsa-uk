@@ -159,6 +159,11 @@ export default async function HomePage() {
                       fill
                       sizes="(max-width: 768px) 80vw, 33vw"
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      style={
+                        service.heroObjectPosition
+                          ? { objectPosition: service.heroObjectPosition }
+                          : undefined
+                      }
                     />
                     <span className="absolute top-3.5 left-3.5 rounded-full border border-white/20 bg-[#0E0D0C]/75 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#C8A45D] backdrop-blur-md">
                       0{index + 1} &bull; From {formatGbp(startingPrice)}
@@ -285,6 +290,11 @@ export default async function HomePage() {
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  style={
+                    item.objectPosition
+                      ? { objectPosition: item.objectPosition }
+                      : undefined
+                  }
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0E0D0C]/85 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4 text-[#F6F1E7]">

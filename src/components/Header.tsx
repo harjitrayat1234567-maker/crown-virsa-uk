@@ -210,6 +210,11 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                           fill
                           sizes="80px"
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
+                          style={
+                            srv.heroObjectPosition
+                              ? { objectPosition: srv.heroObjectPosition }
+                              : undefined
+                          }
                         />
                       </div>
                       <div className="min-w-0">
@@ -302,6 +307,11 @@ export function Header({ brandName, phone, services }: HeaderProps) {
                             fill
                             sizes="176px"
                             className="object-cover"
+                            style={
+                              srv.heroObjectPosition
+                                ? { objectPosition: srv.heroObjectPosition }
+                                : undefined
+                            }
                           />
                         </div>
                         <span className="p-3 font-editorial text-base text-[#F6F1E7]">

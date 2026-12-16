@@ -261,8 +261,8 @@ export default async function ServicePage({
       poster: "/images/drive/thumb-bhangra-classes.jpg",
     },
     "live-singing": {
-      src: "/videos/drive/live-singing.mp4",
-      poster: "/images/drive/thumb-live-singing.jpg",
+      src: "/videos/drive/live-singing-showcase.mp4",
+      poster: "/images/drive/thumb-live-singing-showcase.jpg",
     },
   };
 
@@ -416,6 +416,11 @@ export default async function ServicePage({
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
+                style={
+                  service.heroObjectPosition
+                    ? { objectPosition: service.heroObjectPosition }
+                    : undefined
+                }
               />
             </div>
           </div>
@@ -611,14 +616,14 @@ export default async function ServicePage({
                 <p className="eyebrow mb-3 text-[#C8A45D]">
                   Live Audio Performance Preview
                 </p>
-                <div className="overflow-hidden rounded-2xl border border-[#C8A45D]/30 bg-[#1A1816] editorial-shadow">
+                <div className="overflow-hidden rounded-2xl border border-[#C8A45D]/30 bg-[#0E0D0C] editorial-shadow">
                   <video
                     src={serviceVideo.src}
                     poster={serviceVideo.poster}
                     controls
                     playsInline
-                    preload="none"
-                    className="aspect-[9/14] max-h-[460px] w-full object-cover"
+                    preload="metadata"
+                    className="mx-auto aspect-[9/16] max-h-[520px] w-full object-contain"
                   />
                 </div>
               </div>
@@ -645,6 +650,11 @@ export default async function ServicePage({
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover"
+                      style={
+                        g.objectPosition
+                          ? { objectPosition: g.objectPosition }
+                          : undefined
+                      }
                     />
                   </div>
                 ))}
@@ -711,6 +721,11 @@ export default async function ServicePage({
                     fill
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    style={
+                      rel.heroObjectPosition
+                        ? { objectPosition: rel.heroObjectPosition }
+                        : undefined
+                    }
                   />
                 </div>
                 <div className="p-5">

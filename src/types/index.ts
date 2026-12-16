@@ -30,6 +30,7 @@ export interface ServiceItem {
   tagline: string;
   heroImage: string;
   heroAlt: string;
+  heroObjectPosition?: string;
   intro: string;
   description: string[];
   suitableEvents: string[];
@@ -84,6 +85,7 @@ export interface GalleryItem {
   alt: string;
   location: string;
   aspect: "tall" | "wide" | "square";
+  objectPosition?: string;
   featured?: boolean;
   isAuthentic?: boolean;
 }

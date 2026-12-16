@@ -189,9 +189,9 @@ export function buildVideoGallerySchema() {
     {
       name: "Punjab Bhangra Crew — Live Punjabi Singing & Folk Vocals UK",
       description:
-        "Live Punjabi folk and celebratory singing performance in the United Kingdom.",
-      thumbnailUrl: `${SITE_URL}/images/drive/thumb-live-singing.jpg`,
-      contentUrl: `${SITE_URL}/videos/drive/live-singing.mp4`,
+        "Live Punjabi folk and celebratory singing performance with Tumbi and Dhol in the United Kingdom.",
+      thumbnailUrl: `${SITE_URL}/images/drive/thumb-live-singing-showcase.jpg`,
+      contentUrl: `${SITE_URL}/videos/drive/live-singing-showcase.mp4`,
     },
   ];
 

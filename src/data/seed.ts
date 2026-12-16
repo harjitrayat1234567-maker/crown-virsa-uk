@@ -319,6 +319,7 @@ export const INITIAL_STORE: SiteStore = {
       heroImage: "/images/drive/live-singing-portrait.jpg",
       heroAlt:
         "Punjabi vocalist in traditional embroidered vest and turban performing live",
+      heroObjectPosition: "50% 8%",
       intro:
         "Live vocal performance brings unmistakable warmth and emotional depth to an occasion. Our singers bridge timeless Punjabi folk and Sufi melodies with upbeat celebratory favourites.",
       description: [
@@ -994,6 +995,7 @@ export const INITIAL_STORE: SiteStore = {
       alt: "Punjab Bhangra Crew live Punjabi vocalist in traditional embroidered vest and turban",
       location: "United Kingdom",
       aspect: "tall",
+      objectPosition: "50% 8%",
       isAuthentic: true,
     },
     {
