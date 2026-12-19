@@ -11,7 +11,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { Reveal } from "@/components/MotionPrimitives";
 import { ServiceSlug } from "@/types";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 const SERVICE_SIZING_TABLES: Record<
   ServiceSlug,

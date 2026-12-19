@@ -37,23 +37,35 @@ export const metadata: Metadata = {
   keywords: [
     "Punjab Bhangra Crew",
     "bhangra classes near me",
+    "bhangra class near me",
     "punjabi dance classes near me",
     "bhangra dance classes near me",
+    "bhangra dancing classes near me",
     "bhangra dancers for hire",
+    "bhangra dancers for hire near me",
     "punjabi wedding entertainment",
     "dhol players near me",
+    "dhol player cost",
     "bhangra band near me",
     "hire punjabi singer",
+    "punjabi singers for weddings london",
+    "top punjabi singer provider in southall",
+    "punjabi concert management in wembley",
+    "bollywood event organizer in southall",
+    "indian entertainment company near harrow",
     "sikh wedding dj",
     "punjabi wedding dj",
     "punjabi dhol classes near me",
     "learn dhol near me",
     "dhol classes near me",
+    "dhol lessons near me",
+    "dhol training near me",
     "giddha classes near me",
     "bhangra giddha classes near me",
     "indian drumming workshops for schools",
     "bhangra group near me",
     "punjabi club near me",
+    "punjabi clubs near me",
     "bhangra dancers leeds",
     "bhangra dancers bradford",
     "bhangra dancers coventry",
@@ -68,6 +80,7 @@ export const metadata: Metadata = {
     "bhangra classes southall",
     "bhangra dance london",
     "bhangra classes in east london",
+    "asian wedding venues derby",
     "indian wedding venues in nottingham",
     "asian wedding marquee derby",
     "bollywood dance workshops wolverhampton",
@@ -103,7 +116,7 @@ export const metadata: Metadata = {
   },
 };
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default async function RootLayout({
   children,

@@ -558,7 +558,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     published: true,
     content: [
       "Ask any Punjabi family which night of a UK wedding week creates the most unfiltered joy and laughter, and nine times out of ten the answer is the Jaggo and Sangeet. When the decorated brass Gaggar (Jaggo pot) lights up, the Dhol drops into a rolling folk groove, and aunts, uncles, and cousins trade playful Punjabi Boliyan in the centre of the circle, three generations unite.",
-      "Highlighted directly by long-standing clients in our 5.0★ Google Reviews ('__KEEP_REVIEW_2011__... Highly recommend for wedding events, jaggo, bolliyan'), Punjab Bhangra Crew specialises in keeping this heritage alive across UK homes, marquees, and banqueting suites.",
+      "Highlighted directly by long-standing clients in our 5.0★ Google Reviews ('Established since 2011... Highly recommend for wedding events, jaggo, bolliyan'), Punjab Bhangra Crew specialises in keeping this heritage alive across UK homes, marquees, and banqueting suites.",
     ],
     sections: [
       {

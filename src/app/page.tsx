@@ -12,7 +12,7 @@ import { GoogleReviewsSection } from "@/components/GoogleReviewsSection";
 import { FAQAccordion } from "@/components/FAQAccordion";
 import { Reveal } from "@/components/MotionPrimitives";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default async function HomePage() {
   const store = await readStore();

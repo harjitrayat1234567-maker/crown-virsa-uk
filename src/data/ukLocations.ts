@@ -105,8 +105,9 @@ const RAW_CITIES: RawCitySpec[] = [
       "stoke-on-trent",
     ],
     extraHighlight:
-      "Weekly Tuesday Bhangra & Giddha classes in Derby, learn Dhol lessons & Asian wedding marquee Derby performances",
+      "Weekly Tuesday Bhangra & Giddha classes in Derby, learn Dhol lessons & Asian wedding venues & marquee Derby performances",
     extraKeywords: [
+      "asian wedding venues derby",
       "asian wedding marquee derby",
       "bhangra classes derby",
       "bhangra classes near me",
@@ -115,7 +116,7 @@ const RAW_CITIES: RawCitySpec[] = [
       "dhol classes near me",
     ],
     customSeoTitle:
-      "Bhangra Dancers, Classes & Asian Wedding Marquee Derby (From £250) | 5.0★",
+      "Bhangra Dancers, Classes & Asian Wedding Venues Derby (From £250) | 5.0★",
     customSeoDescription:
       "5.0★ Derby HQ: weekly Bhangra & Giddha classes, Dhol players for Asian wedding marquees in Derby, Band Baja & Sikh/Punjabi DJ fusion from £250. Call +44-7411496767.",
   },
@@ -641,6 +642,13 @@ const RAW_CITIES: RawCitySpec[] = [
       v.startsWith("forays") ? "Sandwell Park & Smethwick Banqueting Suites" : v
     ),
     nearbySlugs: ["birmingham", "walsall", "dudley", "wolverhampton"],
+    extraHighlight:
+      "Jago party entertainment & venues in West Bromwich, Smethwick & Sandwell plus Dhol players and Bhangra dancers",
+    extraKeywords: [
+      "jago party venues in west bromwich",
+      "dhol players west bromwich",
+      "bhangra dancers west bromwich",
+    ],
   },
   {
     slug: "dudley",
@@ -816,7 +824,7 @@ const RAW_CITIES: RawCitySpec[] = [
     travelNote:
       "Nationwide UK touring crew — regular weekend weddings & weekday corporate workshops across Central & Greater London.",
     customIntro:
-      "Punjab Bhangra Crew tours into Central and Greater London every week for Mayfair and Park Lane hotel weddings, Canary Wharf and City corporate Diwali & DEI Bhangra workshops, conference energisers, and grand Asian banqueting receptions.",
+      "Punjab Bhangra Crew tours into Central and Greater London every week for Mayfair and Park Lane hotel weddings, Canary Wharf and City corporate Diwali & DEI Bhangra workshops, live Punjabi & Bollywood wedding singers in London, conference energisers, and grand Asian banqueting receptions.",
     suburbs: [
       "Mayfair & Park Lane",
       "City of London",
@@ -837,14 +845,20 @@ const RAW_CITIES: RawCitySpec[] = [
       "Syon Park & Conservatory",
       "The Landmark London",
     ],
+    extraHighlight:
+      "Hire Punjabi singers for weddings in London, Bollywood singers, Bhangra dancers, Dhol players & classes across Greater London",
     extraKeywords: [
       "bhangra dance london",
       "bhangra dancers london",
       "dhol players london",
       "bhangra classes london",
+      "punjabi singers for weddings london",
+      "hire punjabi singers london",
+      "punjabi singer provider london",
+      "hire bollywood singers london",
     ],
     customSeoTitle:
-      "Bhangra Dance London, Dhol Players & Classes (From £250) | 5.0★ Crew",
+      "Punjabi Singers for Weddings London, Bhangra Dancers & Dhol (From £250) | 5.0★",
     nearbySlugs: ["wembley", "southall", "ilford", "harrow", "croydon"],
   },
   {
@@ -854,7 +868,7 @@ const RAW_CITIES: RawCitySpec[] = [
     travelNote:
       "Full West London coverage — tailored for Gurdwara arrivals, Jaggo nights & family celebrations.",
     customIntro:
-      "Known across Britain as Little Punjab, Southall demands true Punjabi folk authenticity. Punjab Bhangra Crew brings traditional Punjabi wardis, Gurdwara Baraat Band Baja, thunderous Milni Dhol players, and live Jaggo & Boliyan performers across Southall and Ealing.",
+      "Known across Britain as Little Punjab, Southall demands true Punjabi folk authenticity. As a trusted Punjabi singer provider, Indian artist management, and Bollywood event organizer in Southall, Punjab Bhangra Crew brings Punjabi & Hindi live show singers, Gurdwara Baraat Band Baja, thunderous Milni Dhol players, Bhangra classes, and live Jaggo & Boliyan performers across Southall and Ealing.",
     suburbs: [
       "Southall Broadway",
       "Southall Green",
@@ -872,14 +886,24 @@ const RAW_CITIES: RawCitySpec[] = [
       "West London Banqueting Corridors",
     ],
     extraHighlight:
-      "Bhangra classes Southall, Gurdwara Baraat Dhol players, Band Baja & Jaggo/Boliyan entertainment",
+      "Top Punjabi singer provider in Southall, Bollywood & Hindi wedding singers, Indian artist management, concert organizer, Bhangra classes Southall & Dhol players",
     extraKeywords: [
       "bhangra classes southall",
       "dhol players southall",
       "bhangra dancers southall",
+      "top punjabi singer provider in southall",
+      "punjabi singer provider southall",
+      "punjabi singer provider near southall",
+      "punjabi singers for events southall",
+      "punjabi concert organizer southall",
+      "bollywood event organizer in southall",
+      "bollywood wedding singers southall",
+      "bollywood singers provides southall",
+      "hindi singers for live shows southall",
+      "indian artist management southall",
     ],
     customSeoTitle:
-      "Bhangra Classes, Dhol Players & Band Baja Southall (From £250) | 5.0★",
+      "Punjabi Singer Provider, Concert Organizer & Bhangra Classes Southall (£250+) | 5.0★",
     nearbySlugs: ["hayes", "hounslow", "ealing", "wembley", "slough"],
   },
   {
@@ -889,7 +913,7 @@ const RAW_CITIES: RawCitySpec[] = [
     travelNote:
       "Direct M1 South arrival right into Brent & North West London.",
     customIntro:
-      "With direct M1 access from our Midlands base into North West London, Punjab Bhangra Crew delivers synchronised Dhol duos and quartets, Band Baja processions, and 4-to-10 dancer Bhangra stage shows for Wembley's premier Asian wedding venues.",
+      "With direct M1 access from our Midlands base into North West London, Punjab Bhangra Crew acts as a full-service desi event company in Wembley — delivering Punjabi concert management, Punjabi, Bollywood & Hindi wedding singers, synchronised Dhol duos, Band Baja processions, and 4-to-10 dancer Bhangra stage shows for Wembley's premier Asian wedding venues.",
     suburbs: [
       "Wembley Park",
       "Alperton",
@@ -908,6 +932,18 @@ const RAW_CITIES: RawCitySpec[] = [
       "Kadwa Patidar Centre (nearby)",
     ],
     nearbySlugs: ["harrow", "ealing", "southall", "london", "watford"],
+    extraHighlight:
+      "Punjabi concert management in Wembley, Punjabi & Bollywood wedding singers, desi event company Wembley & Dhol players",
+    extraKeywords: [
+      "punjabi concert management in wembley",
+      "punjabi singers for weddings wembley",
+      "desi event company wembley",
+      "bollywood event singers wembley",
+      "bollywood singer provider wembley",
+      "hindi singer provider wembley",
+    ],
+    customSeoTitle:
+      "Punjabi Singers, Concert Management & Desi Event Company Wembley (£250+) | 5.0★",
   },
   {
     slug: "ilford",
@@ -937,11 +973,12 @@ const RAW_CITIES: RawCitySpec[] = [
       v.startsWith("chak89") ? "ariya & Redbridge Banqueting Suites".replace("ariya", "Ariya") : v
     ),
     extraHighlight:
-      "Bhangra classes in East London (Ilford, Redbridge & Stratford) plus wedding Baraat Dhol players & Band Baja",
+      "Bhangra classes in East London (Ilford, Redbridge & Stratford), Punjabi singer provider Ilford, wedding Baraat Dhol players & Band Baja",
     extraKeywords: [
       "bhangra classes in east london",
       "bhangra dancers east london",
       "dhol players ilford",
+      "punjabi singer provider ilford",
     ],
     customSeoTitle:
       "Bhangra Classes in East London & Ilford Dhol Players (From £250) | 5.0★",
@@ -954,7 +991,7 @@ const RAW_CITIES: RawCitySpec[] = [
     travelNote:
       "Direct M1 South access to Harrow, Stanmore & Pinner.",
     customIntro:
-      "Providing refined Asian wedding entertainment across Harrow, Stanmore, and Pinner — from Hindu Jaan Band Baja and Sikh Baraat Dhol players to Sangeet choreography and Bhangra stage performances.",
+      "Providing refined Asian wedding entertainment across Harrow, Stanmore, and Pinner — as an Indian entertainment company near Harrow offering Indian & Bollywood wedding singers, Bollywood concert organization, Hindu Jaan Band Baja, Sikh Baraat Dhol players, Sangeet choreography, and Bhangra stage performances.",
     suburbs: [
       "Stanmore",
       "Pinner",
@@ -973,6 +1010,16 @@ const RAW_CITIES: RawCitySpec[] = [
       "Harrow School Speech Room & Grounds",
     ],
     nearbySlugs: ["wembley", "watford", "ealing", "southall", "st-albans"],
+    extraHighlight:
+      "Indian entertainment company near Harrow, hire Indian singers for weddings in Harrow & Bollywood concert organizer",
+    extraKeywords: [
+      "indian entertainment company near harrow",
+      "indian singer for weddings in harrow",
+      "hire indian singers harrow",
+      "bollywood concert organizer harrow",
+    ],
+    customSeoTitle:
+      "Indian Singers, Bollywood Event Organizer & Bhangra Harrow (£250+) | 5.0★",
   },
   {
     slug: "hounslow",
@@ -1000,6 +1047,13 @@ const RAW_CITIES: RawCitySpec[] = [
       "Twickenham Stadium Suites",
     ],
     nearbySlugs: ["southall", "hayes", "slough", "windsor", "ealing"],
+    extraHighlight:
+      "Punjabi singers for live shows in Hounslow, Heathrow wedding Dhol players, Band Baja & Bhangra dancers",
+    extraKeywords: [
+      "punjabi singers for live shows hounslow",
+      "dhol players hounslow",
+      "bhangra dancers hounslow",
+    ],
   },
   {
     slug: "hayes",
@@ -1130,11 +1184,12 @@ const RAW_CITIES: RawCitySpec[] = [
       "pinewood Hotel (Wexham)".replace("pinewood", "The Pinewood"),
     ],
     extraHighlight:
-      "Bhangra dancers Slough, Bhangra classes Slough, Gurdwara Baraat Dhol players & corporate Diwali workshops",
+      "Bhangra dancers Slough, Bhangra classes Slough, desi event planner Slough, Gurdwara Baraat Dhol players & corporate Diwali workshops",
     extraKeywords: [
       "bhangra dancers slough",
       "bhangra classes slough",
       "dhol players slough",
+      "desi event planner slough",
     ],
     customSeoTitle:
       "Bhangra Dancers, Dhol & Bhangra Classes Slough (From £250) | 5.0★",
