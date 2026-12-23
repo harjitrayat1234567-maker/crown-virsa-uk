@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/locations" },
 };
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 function groupLocations(locations: LocationItem[]) {
   const groups: { title: string; subtitle: string; items: LocationItem[] }[] = [

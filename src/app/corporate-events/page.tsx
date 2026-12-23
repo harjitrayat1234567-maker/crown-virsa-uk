@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/corporate-events" },
 };
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 const CORPORATE_STATS = [
   { label: "Established UK Crew", value: "Since 2011" },

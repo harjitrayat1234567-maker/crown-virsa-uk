@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/weddings" },
 };
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 const WEDDING_STATS = [
   { label: "Trusted UK Crew", value: "Since 2011" },

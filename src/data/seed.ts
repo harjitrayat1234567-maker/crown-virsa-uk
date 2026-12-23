@@ -154,7 +154,7 @@ export const INITIAL_STORE: SiteStore = {
         },
       ],
       seoTitle:
-        "Dhol Players UK & Near Me (From £250) | 5.0★ Wedding, Baraat & DJ Fusion",
+        "Dhol Players UK & Near Me — Cost From £250 | 5.0★ Wedding, Baraat & DJ Fusion",
       seoDescription:
         "Book 5.0★ Punjabi Dhol players near you across Birmingham, Manchester, Glasgow, Coventry, Wolverhampton & London from £250. Sikh & Punjabi wedding DJ fusion, Baraats & Jaggo. Call +44-7411496767.",
       keywords: [
@@ -187,7 +187,7 @@ export const INITIAL_STORE: SiteStore = {
       heroAlt:
         "Adults and children learning Bhangra dance steps together in a bright Derby studio",
       intro:
-        "Bhangra is at its best when everyone feels invited into the rhythm. Whether you searched for Bhangra classes near me, Punjabi dance classes, Bhangra & Giddha classes, or learn Dhol lessons, our weekly Derby sessions and Midlands/UK workshops welcome beginners, kids, and wedding parties.",
+        "Bhangra is at its best when everyone feels invited into the rhythm. Join our weekly Tuesday Derby studio classes (adults, beginners & children) OR book private, home, wedding Sangeet & live online Zoom Bhangra, Giddha and Dhol classes anywhere in the UK — including Birmingham, Coventry, Wolverhampton, Slough, Southall, East London & nationwide (from £250).",
       description: [
         "Whether you are stepping onto a dancefloor for the first time or preparing a celebratory family routine for an upcoming Sangeet, our classes break down traditional folk steps into clear, approachable sequences.",
         "Sessions focus on posture, rhythmic timing with the dhol beat, and expressive upper-body energy so participants build genuine confidence rather than simply memorising counts. We cater to complete beginners, couples preparing a first dance, bridal parties, and community groups.",

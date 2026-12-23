@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/gallery" },
 };
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default async function GalleryPage() {
   const store = await readStore();

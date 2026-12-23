@@ -23,6 +23,7 @@ interface BookingWizardProps {
   phone?: string;
   initialServiceSlug?: string;
   initialType?: string;
+  initialLocation?: string;
 }
 
 const EVENT_TYPES = [
@@ -82,6 +83,7 @@ export function BookingWizard({
   phone: agencyPhone = "+44-7411496767",
   initialServiceSlug,
   initialType,
+  initialLocation,
 }: BookingWizardProps) {
   const preselectedService = services.find((s) => s.slug === initialServiceSlug);
 
@@ -185,6 +187,7 @@ export function BookingWizard({
       email ? `Email: ${email}` : null,
       companyName ? `Company / Family: ${companyName}` : null,
       `Services: ${selectedServices.join(", ")}`,
+      initialLocation ? `City / Location: ${initialLocation}` : null,
       `Event Type: ${eventType}`,
       `Event Date: ${formatUkDate(eventDate)}`,
       `Time Slot: ${activeTimeSlot}`,
@@ -273,7 +276,7 @@ export function BookingWizard({
           eventType,
           eventDate,
           preferredTime: activeTimeSlot,
-          location: "UK Event",
+          location: initialLocation || "UK Event",
           postcode: "",
           guestCount: "To be discussed",
           budgetGbp: "Direct Quote",
@@ -295,7 +298,10 @@ export function BookingWizard({
           acknowledgementNote: data.acknowledgementNote,
           waUrl,
         });
-        window.open(waUrl, "_blank", "noopener,noreferrer");
+        const popup = window.open(waUrl, "_blank", "noopener,noreferrer");
+        if (!popup) {
+          window.location.assign(waUrl);
+        }
       }
     } catch {
       setError("Network error while submitting enquiry.");

@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -13,6 +14,7 @@ import { readStore } from "@/lib/store";
 import { buildBreadcrumbSchema, SITE_URL } from "@/lib/schema";
 import { formatGbp } from "@/lib/validation";
 import { FAQAccordion } from "@/components/FAQAccordion";
+import { GoogleReviewsSection } from "@/components/GoogleReviewsSection";
 
 export const revalidate = 3600;
 
@@ -341,8 +343,86 @@ export default async function LocationDetailPage({
         </div>
       </section>
 
-      {/* 4. City-Specific FAQs (#171513) */}
-      <section className="border-y border-white/10 bg-[#171513] py-16 text-[#F6F1E7] sm:py-20">
+      {/* 4. Real Performance Photos, Live Audio Video & 5.0★ Reviews (#171513) */}
+      <section className="border-t border-white/10 bg-[#171513] py-16 text-[#F6F1E7] sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <p className="eyebrow text-[#C8A45D]">
+                Authentic UK Performances
+              </p>
+              <h2 className="display-section mt-2 text-[#F6F1E7]">
+                See Punjab Bhangra Crew in Action
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-[#F6F1E7]/75 sm:text-base">
+                Every {loc.city} booking includes traditional Punjabi wardis,
+                live acoustic Dhol timing, and coordinated formations — never
+                stock performers.
+              </p>
+              <div className="mt-6 grid grid-cols-2 gap-4">
+                {[
+                  {
+                    src: "/images/drive/dhol-crew-drums.jpg",
+                    alt: `Punjab Bhangra Crew Dhol players available in ${loc.city}`,
+                  },
+                  {
+                    src: "/images/drive/perf-diwali-stage-wide.jpg",
+                    alt: `Live Bhangra dance troupe stage performance for ${loc.city} events`,
+                  },
+                  {
+                    src: "/images/drive/band-baja-baraat-horse.jpg",
+                    alt: `Traditional wedding Band Baja and Baraat in ${loc.city}`,
+                  },
+                  {
+                    src: "/images/drive/workshop-london-ballroom.jpg",
+                    alt: `Corporate and wedding Bhangra entertainment near ${loc.city}`,
+                  },
+                ].map((photo) => (
+                  <div
+                    key={photo.src}
+                    className="relative aspect-[3/2] overflow-hidden rounded-2xl border border-white/10 bg-[#0E0D0C]"
+                  >
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes="(max-width: 768px) 50vw, 28vw"
+                      className="object-cover"
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <p className="eyebrow mb-3 text-[#C8A45D]">
+                Live Audio Preview (With Sound)
+              </p>
+              <div className="overflow-hidden rounded-2xl border border-[#C8A45D]/35 bg-[#0E0D0C] editorial-shadow">
+                <video
+                  src="/videos/drive/bhangra-performances.mp4"
+                  poster="/images/drive/thumb-bhangra-performances.jpg"
+                  controls
+                  playsInline
+                  preload="none"
+                  className="mx-auto aspect-[9/16] max-h-[480px] w-full object-contain"
+                />
+              </div>
+            </div>
+          </div>
+
+          <GoogleReviewsSection
+            initialReviews={store.testimonials}
+            gmbUrl={
+              store.settings.googleMapsUrl ||
+              "https://maps.app.goo.gl/TU35cLSbDCaHLckX9"
+            }
+          />
+        </div>
+      </section>
+
+      {/* 5. City-Specific FAQs (#0E0D0C) */}
+      <section className="border-y border-white/10 bg-[#0E0D0C] py-16 text-[#F6F1E7] sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-10">
           <p className="eyebrow text-[#C8A45D]">{loc.city} Booking Guide</p>
           <h2 className="display-section mt-2 mb-8 text-[#F6F1E7]">

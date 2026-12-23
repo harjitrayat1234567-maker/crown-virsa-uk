@@ -9,7 +9,7 @@ import { buildBreadcrumbSchema, SITE_URL } from "@/lib/schema";
 import { formatUkDate } from "@/lib/validation";
 import { FAQAccordion } from "@/components/FAQAccordion";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export async function generateMetadata({
   params,

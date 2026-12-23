@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/journal" },
 };
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export default async function JournalPage() {
   const store = await readStore();
